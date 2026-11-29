@@ -1,0 +1,17 @@
+{
+  "id": "e7a160dc-b868-47cf-9f9f-503058c6cad3",
+  "source": "wrangler",
+  "strategy": "percentage",
+  "author_email": "anoom@qq.com",
+  "annotations": {
+    "workers/message": "IPCECE DNSBL V43: final reviewed source to production",
+    "workers/triggered_by": "deployment"
+  },
+  "versions": [
+    {
+      "version_id": "1529282c-e9b0-4be0-bc29-b4b75673e7db",
+      "percentage": 100
+    }
+  ],
+  "created_on": "2026-11-29T12:35:39.026982Z"
+}

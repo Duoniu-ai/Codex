@@ -1,0 +1,29 @@
+✔ zero TTL skips the cache write and still returns the upstream value (1.829076ms)
+✔ all six DNSBL sources clean yields a complete clean verdict (26.084499ms)
+✔ one listed source dominates clean and unknown DNSBL sources (3.175798ms)
+✔ partial unknown DNSBL sources yield unknown rather than clean (1.187546ms)
+✔ all six unknown DNSBL sources stay unknown (1.651287ms)
+✔ DoH HTTP failures are unknown (0.77504ms)
+✔ DNS Status other than 0 or 3 is unknown (0.746356ms)
+✔ restricted 127.255.255.x answers are unknown (0.738077ms)
+✔ malformed DNSBL answers are unknown (0.74296ms)
+✔ a valid A record remains listed (0.744299ms)
+✔ a non-A record carrying 127.0.0.2 is unknown (0.622855ms)
+✔ an Answer missing type is unknown (0.530251ms)
+✔ invalid Answer RR types are not cached as valid DNSBL results (0.978103ms)
+✔ complete IPv4 fusion DNSBL results are cached for 86400 seconds (1.797056ms)
+✔ partial IPv4 fusion DNSBL results are cached for 3600 seconds (1.248808ms)
+✔ zero-known IPv4 fusion DNSBL results are not cached (1.905967ms)
+✔ /blacklist does not cache a partial DNSBL result (0.926981ms)
+✔ fusion and blacklist cache keys contain the same DNSBL schema parameter (2.088148ms)
+✔ non-DNSBL cache types retain their V43 key (1.042876ms)
+✔ old untagged V43 and new DNSBL schema keys are isolated (0.982954ms)
+✔ V43 rollback still reads its original untagged v1 cache key (2.23731ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.430317

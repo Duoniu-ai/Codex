@@ -1,0 +1,19 @@
+PASS source hash _worker.js 988c751041b92ee5ab48832ad0563507375d312029b28a6a02ce5a340875c652
+PASS source hash lib/ip-cache.js 28b73d797f9ea05ddd679bb909e10aacbfd06d498a3cd6d7d651580440af7ae1
+PASS production config target ipcece-api / api.ipcece.com / production
+PASS final source syntax and DNSBL tests 21/21
+PASS fresh production dry-run build and source-map trace
+PASS deployment command exit 0 and Cloudflare version 1529282c-e9b0-4be0-bc29-b4b75673e7db
+PASS deployment e7a160dc-b868-47cf-9f9f-503058c6cad3 routes 100% to 1529282c-e9b0-4be0-bc29-b4b75673e7db
+PASS final fresh Cloudflare status still routes 100% to the new version
+PASS new deployment appears in Cloudflare deployment history
+PASS deployed bindings unchanged in scope: ADS_DB, ADS_MEDIA, AD_STATS_SALT, AD_STATS_SALT_VERSION, DEFAULT_DOH_PROVIDER, ENVIRONMENT, PUBLIC_SITE_URL, REPORTS
+PASS binding set unchanged versus previous production 56c1bf03-41fd-479f-9159-5739d00565e6
+PASS partial /blacklist remains MISS with TTL 0 on repeated request
+PASS /blacklist aggregate unknown result and counts
+PASS final fresh /blacklist smoke remains unknown, MISS, TTL 0
+PASS DNSBL source tri-state observed: clean, listed, unknown
+PASS partial fusion cache MISS 3600 -> HIT 3600, upstream 1 -> 0
+PASS fusion DNSBL verdict remains unknown before and after cache hit
+PASS basic /myip endpoint returned HTTP 200
+RESULT=PASS IPCECE DNSBL V43 production deployment and read-only verification

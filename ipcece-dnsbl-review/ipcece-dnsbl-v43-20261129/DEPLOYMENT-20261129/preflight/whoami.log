@@ -1,0 +1,12 @@
+
+ ⛅️ wrangler 4.152.0
+────────────────────
+Getting User settings...
+👋 You are logged in with an User API Token. Unable to retrieve email for this user. Are you missing the `User->User Details->Read` permission?
+ℹ️  The API Token is read from the CLOUDFLARE_API_TOKEN environment variable.
+┌────────────────────────┬──────────────────────────────────┐
+│ Account Name           │ Account ID                       │
+├────────────────────────┼──────────────────────────────────┤
+│ Anoom@qq.com's Account │ e87991d0709787dd73796cb3636ba0d5 │
+└────────────────────────┴──────────────────────────────────┘
+🔓 To see token permissions visit https://dash.cloudflare.com/profile/api-tokens

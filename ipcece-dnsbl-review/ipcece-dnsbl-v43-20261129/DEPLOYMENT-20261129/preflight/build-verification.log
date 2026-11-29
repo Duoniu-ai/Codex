@@ -1,0 +1,9 @@
+PASS final input _worker.js 988c751041b92ee5ab48832ad0563507375d312029b28a6a02ce5a340875c652
+PASS final input lib/ip-cache.js 28b73d797f9ea05ddd679bb909e10aacbfd06d498a3cd6d7d651580440af7ae1
+PASS source map version=3 sources=12 sourcesContent=12 mappings=106250
+PASS bundle ends with //# sourceMappingURL=_worker.js.map
+PASS embedded final source _worker.js 988c751041b92ee5ab48832ad0563507375d312029b28a6a02ce5a340875c652
+PASS embedded final source lib/ip-cache.js 28b73d797f9ea05ddd679bb909e10aacbfd06d498a3cd6d7d651580440af7ae1
+PASS bundle contains and traces answer?.type !== 1 at bundle 3377:39 -> _worker.js:388:45
+PASS bundle contains and traces cacheable && valueTtlSeconds > 0 at bundle 3022:8 -> lib/ip-cache.js:225:8
+RESULT=PASS fresh production build contains the final source and both V43 DNSBL fixes

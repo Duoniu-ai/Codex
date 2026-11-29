@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ipcece-api",
+  "main": "_worker.js",
+  "compatibility_date": "2026-10-23",
+  "upload_source_maps": true,
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "ENVIRONMENT": "production",
+    "PUBLIC_SITE_URL": "https://www.ipcece.com",
+    "DEFAULT_DOH_PROVIDER": "cloudflare",
+    "AD_STATS_SALT_VERSION": "v1"
+  },
+  "d1_databases": [
+    {
+      "binding": "ADS_DB",
+      "database_name": "ipcece-ads",
+      "database_id": "1ded2689-7aaf-45ce-b611-d87bcd9f1c04",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "REPORTS",
+      "id": "14bf304bd611492aa1c0ed269b567bfc"
+    },
+    {
+      "binding": "ADS_MEDIA",
+      "id": "a05555cee34d4e4d8617269c0d56e40a"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "api.ipcece.com",
+      "custom_domain": true
+    }
+  ]
+}

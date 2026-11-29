@@ -1,0 +1,196 @@
+[
+  {
+    "id": "7d608e76-3760-421a-822e-3d7d77931d8f",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE verify closed bootstrap version at 0%; V35 stays 100%",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "84829ec7-0adf-4d29-94ce-26129ace5135",
+        "percentage": 100
+      },
+      {
+        "version_id": "360329f7-08ac-42a7-82ec-f5e87b30c4fa",
+        "percentage": 0
+      }
+    ],
+    "created_on": "2026-11-26T09:49:28.114027Z"
+  },
+  {
+    "id": "db6953a7-4028-41f7-aaf4-96225905a280",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE final restore: Version 35 only at 100% after admin bootstrap",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "84829ec7-0adf-4d29-94ce-26129ace5135",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-26T09:50:07.544514Z"
+  },
+  {
+    "id": "22ace3e2-0aac-419b-bd90-149c245b1015",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE advertise candidate V40: V35 100%, V40 0%",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "84829ec7-0adf-4d29-94ce-26129ace5135",
+        "percentage": 100
+      },
+      {
+        "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+        "percentage": 0
+      }
+    ],
+    "created_on": "2026-11-28T01:33:52.858477Z"
+  },
+  {
+    "id": "10987723-474d-4cd2-91fa-01e20d713a41",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE V40 canary stage 1 percent",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "84829ec7-0adf-4d29-94ce-26129ace5135",
+        "percentage": 99
+      },
+      {
+        "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+        "percentage": 1
+      }
+    ],
+    "created_on": "2026-11-28T07:34:07.294094Z"
+  },
+  {
+    "id": "b650b20c-8b3a-4602-a28c-94db94e6c724",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE V40 rollback: canary 1 percent request-volume gate not met",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "84829ec7-0adf-4d29-94ce-26129ace5135",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-28T08:04:29.235554Z"
+  },
+  {
+    "id": "d629b265-d2f5-4639-8b00-6d25135855a1",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE V40 formal API switch",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-28T11:52:31.484621Z"
+  },
+  {
+    "id": "252e71b2-1095-49bf-b387-1108881381f3",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE admin auth repair: canonical Base64URL codec; V40 retained at 0% for rollback",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+        "percentage": 0
+      },
+      {
+        "version_id": "616605fb-6f06-4831-a568-e11cc09ae4b4",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-28T15:00:01.39817Z"
+  },
+  {
+    "id": "a871e76e-6957-4f15-92b6-f2c247ad7f71",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE admin auth: V42 node:crypto PBKDF2 fallback at 100%; V40 retained at 0% for rollback",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+        "percentage": 0
+      },
+      {
+        "version_id": "d9f304f4-93e6-4f24-b465-c1c526de2f24",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-28T15:33:52.58155Z"
+  },
+  {
+    "id": "077f2c95-79d6-43aa-8d48-2ca814061b8c",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE admin auth: V43 pure-JS PBKDF2 fallback at 100%; V40 retained at 0% for rollback",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+        "percentage": 0
+      },
+      {
+        "version_id": "56c1bf03-41fd-479f-9159-5739d00565e6",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-28T15:39:05.378891Z"
+  },
+  {
+    "id": "e7a160dc-b868-47cf-9f9f-503058c6cad3",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "anoom@qq.com",
+    "annotations": {
+      "workers/message": "IPCECE DNSBL V43: final reviewed source to production",
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "1529282c-e9b0-4be0-bc29-b4b75673e7db",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-29T12:35:39.026982Z"
+  }
+]

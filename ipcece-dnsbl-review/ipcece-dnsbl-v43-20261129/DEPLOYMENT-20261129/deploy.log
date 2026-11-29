@@ -1,0 +1,36 @@
+
+ ⛅️ wrangler 4.152.0
+────────────────────
+╭  WARNING  Your last deployment has multiple versions. To progress that deployment use "wrangler versions deploy" instead.
+│
+├ Your last deployment has 2 version(s):
+│
+│ (0%) c53e8ff1-20a1-4655-9457-88a6754e1e9f
+│       Created:  2026-11-28T01:32:49.342405Z
+│           Tag:  ipcece-advertise-20261128T011351Z
+│       Message:  IPCECE ad candidate a26c0942; upload at 0% only
+│
+│ (100%) 56c1bf03-41fd-479f-9159-5739d00565e6
+│       Created:  2026-11-28T15:38:49.140908Z
+│           Tag:  ipcece-auth-purejs-pbkdf2-20261128
+│       Message:  IPCECE admin auth: pure-JS PBKDF2 fallback preserves 210000 iterations under Workers limit
+│
+├ "wrangler deploy" will upload a new version and deploy it globally immediately.
+Are you sure you want to continue?
+│ yes 
+│
+Total Upload: 153.59 KiB / gzip: 35.70 KiB
+Your Worker has access to the following bindings:
+Binding                                                           Resource                  
+env.REPORTS (14bf304bd611492aa1c0ed269b567bfc)                    KV Namespace              
+env.ADS_MEDIA (a05555cee34d4e4d8617269c0d56e40a)                  KV Namespace              
+env.ADS_DB (ipcece-ads)                                           D1 Database               
+env.ENVIRONMENT ("production")                                    Environment Variable      
+env.PUBLIC_SITE_URL ("https://www.ipcece.com")                    Environment Variable      
+env.DEFAULT_DOH_PROVIDER ("cloudflare")                           Environment Variable      
+env.AD_STATS_SALT_VERSION ("v1")                                  Environment Variable      
+
+Uploaded ipcece-api (12.73 sec)
+Deployed ipcece-api triggers (4.57 sec)
+  api.ipcece.com (custom domain)
+Current Version ID: 1529282c-e9b0-4be0-bc29-b4b75673e7db

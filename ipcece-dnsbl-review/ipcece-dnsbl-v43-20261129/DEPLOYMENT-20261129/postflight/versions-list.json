@@ -1,0 +1,158 @@
+[
+  {
+    "id": "84829ec7-0adf-4d29-94ce-26129ace5135",
+    "number": 35,
+    "metadata": {
+      "created_on": "2026-08-15T05:04:24.392905Z",
+      "source": "dash",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/triggered_by": "upload"
+    }
+  },
+  {
+    "id": "e2d92255-026e-4cb6-90c0-b2a72b2394d4",
+    "number": 36,
+    "metadata": {
+      "created_on": "2026-11-25T07:17:54.730125Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": false
+    },
+    "annotations": {
+      "workers/triggered_by": "secret"
+    }
+  },
+  {
+    "id": "6047b2bf-66f7-44a8-a758-836510de0a6f",
+    "number": 37,
+    "metadata": {
+      "created_on": "2026-11-25T11:07:57.92115Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "Upload frozen IPCECE advertise candidate ipcece-advertise-20261125T103855Z; keep Version 35 at 100% and this version out of deployment traffic",
+      "workers/tag": "ipcece-advertise-20261125T103855Z",
+      "workers/triggered_by": "version_upload"
+    }
+  },
+  {
+    "id": "cf44fe46-44a2-4928-b7a0-7846d85ea48f",
+    "number": 38,
+    "metadata": {
+      "created_on": "2026-11-26T09:47:43.388609Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE temporary admin bootstrap secret version; do not deploy traffic",
+      "workers/tag": "ipcece-admin-bootstrap-token",
+      "workers/triggered_by": "create_version_api"
+    }
+  },
+  {
+    "id": "360329f7-08ac-42a7-82ec-f5e87b30c4fa",
+    "number": 39,
+    "metadata": {
+      "created_on": "2026-11-26T09:48:58.588271Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE close temporary admin bootstrap entry; do not deploy traffic",
+      "workers/tag": "ipcece-admin-bootstrap-closed",
+      "workers/triggered_by": "create_version_api"
+    }
+  },
+  {
+    "id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+    "number": 40,
+    "metadata": {
+      "created_on": "2026-11-28T01:32:49.342405Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE ad candidate a26c0942; upload at 0% only",
+      "workers/tag": "ipcece-advertise-20261128T011351Z",
+      "workers/triggered_by": "version_upload"
+    }
+  },
+  {
+    "id": "616605fb-6f06-4831-a568-e11cc09ae4b4",
+    "number": 41,
+    "metadata": {
+      "created_on": "2026-11-28T14:59:35.274864Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE admin auth: share canonical Base64URL password hash codec",
+      "workers/tag": "ipcece-admin-auth-base64url-20261128",
+      "workers/triggered_by": "version_upload"
+    }
+  },
+  {
+    "id": "d9f304f4-93e6-4f24-b465-c1c526de2f24",
+    "number": 42,
+    "metadata": {
+      "created_on": "2026-11-28T15:33:05.551878Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE admin auth: use node:crypto PBKDF2 fallback for production iteration limit",
+      "workers/tag": "ipcece-auth-node-pbkdf2-20261128",
+      "workers/triggered_by": "version_upload"
+    }
+  },
+  {
+    "id": "56c1bf03-41fd-479f-9159-5739d00565e6",
+    "number": 43,
+    "metadata": {
+      "created_on": "2026-11-28T15:38:49.140908Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE admin auth: pure-JS PBKDF2 fallback preserves 210000 iterations under Workers limit",
+      "workers/tag": "ipcece-auth-purejs-pbkdf2-20261128",
+      "workers/triggered_by": "version_upload"
+    }
+  },
+  {
+    "id": "1529282c-e9b0-4be0-bc29-b4b75673e7db",
+    "number": 44,
+    "metadata": {
+      "created_on": "2026-11-29T12:35:34.507901Z",
+      "source": "wrangler",
+      "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+      "author_email": "anoom@qq.com",
+      "has_preview": true
+    },
+    "annotations": {
+      "workers/message": "IPCECE DNSBL V43: final reviewed source to production",
+      "workers/tag": "ipcece-dnsbl-v43-20261129",
+      "workers/triggered_by": "version_upload"
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "id": "077f2c95-79d6-43aa-8d48-2ca814061b8c",
+  "source": "wrangler",
+  "strategy": "percentage",
+  "author_email": "anoom@qq.com",
+  "annotations": {
+    "workers/message": "IPCECE admin auth: V43 pure-JS PBKDF2 fallback at 100%; V40 retained at 0% for rollback",
+    "workers/triggered_by": "deployment"
+  },
+  "versions": [
+    {
+      "version_id": "c53e8ff1-20a1-4655-9457-88a6754e1e9f",
+      "percentage": 0
+    },
+    {
+      "version_id": "56c1bf03-41fd-479f-9159-5739d00565e6",
+      "percentage": 100
+    }
+  ],
+  "created_on": "2026-11-28T15:39:05.378891Z"
+}

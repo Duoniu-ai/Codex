@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Sun, 29 Nov 2026 12:38:37 GMT
+content-type: application/json
+content-length: 1118
+access-control-allow-origin: *
+cache-control: no-store
+x-ip-cache: MISS
+x-ip-cache-hit-rate: 0.0000
+x-ip-cache-hits: 0
+x-ip-cache-misses: 1
+x-ip-cache-ttl: 0
+x-ip-database-calls: 0
+x-ip-upstream-calls: 1
+x-request-id: bf4810a3-cc03-4098-9521-cb2fec703331
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Elae61WLMjPoRXGKnIYaNxRx01B0%2FKgeFpCbHmqTae5KFXZqUdQN3z3Vsq0dbB6lMbXIcIwZnAGpu5F3Yy2DUWQedoNAC0gGdUgMaKP6drqiNN9OcquikGrFKS2QgqqIVHwRq71CGOJaids9tA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a621aba3999d2d8e-AMS
+alt-svc: h3=":443"; ma=86400
+

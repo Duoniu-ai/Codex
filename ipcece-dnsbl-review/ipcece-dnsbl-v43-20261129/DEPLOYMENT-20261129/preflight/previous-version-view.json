@@ -1,0 +1,71 @@
+{
+  "id": "56c1bf03-41fd-479f-9159-5739d00565e6",
+  "number": 43,
+  "metadata": {
+    "created_on": "2026-11-28T15:38:49.140908Z",
+    "source": "wrangler",
+    "author_id": "6a45c098b31d99cec6f6db2c7d1f7d34",
+    "author_email": "anoom@qq.com",
+    "has_preview": true
+  },
+  "annotations": {
+    "workers/message": "IPCECE admin auth: pure-JS PBKDF2 fallback preserves 210000 iterations under Workers limit",
+    "workers/tag": "ipcece-auth-purejs-pbkdf2-20261128",
+    "workers/triggered_by": "version_upload"
+  },
+  "resources": {
+    "script": {
+      "etag": "9a8aa23be95f658416138fedd7019ac5659e806182c802cc3701e45ab95b7d76",
+      "handlers": [
+        "fetch"
+      ],
+      "last_deployed_from": "wrangler"
+    },
+    "script_runtime": {
+      "compatibility_date": "2026-10-23",
+      "usage_model": "standard"
+    },
+    "bindings": [
+      {
+        "database_id": "1ded2689-7aaf-45ce-b611-d87bcd9f1c04",
+        "id": "1ded2689-7aaf-45ce-b611-d87bcd9f1c04",
+        "name": "ADS_DB",
+        "type": "d1"
+      },
+      {
+        "name": "ADS_MEDIA",
+        "namespace_id": "a05555cee34d4e4d8617269c0d56e40a",
+        "type": "kv_namespace"
+      },
+      {
+        "name": "AD_STATS_SALT",
+        "type": "secret_text"
+      },
+      {
+        "name": "AD_STATS_SALT_VERSION",
+        "text": "v1",
+        "type": "plain_text"
+      },
+      {
+        "name": "DEFAULT_DOH_PROVIDER",
+        "text": "cloudflare",
+        "type": "plain_text"
+      },
+      {
+        "name": "ENVIRONMENT",
+        "text": "production",
+        "type": "plain_text"
+      },
+      {
+        "name": "PUBLIC_SITE_URL",
+        "text": "https://www.ipcece.com",
+        "type": "plain_text"
+      },
+      {
+        "name": "REPORTS",
+        "namespace_id": "14bf304bd611492aa1c0ed269b567bfc",
+        "type": "kv_namespace"
+      }
+    ]
+  }
+}
