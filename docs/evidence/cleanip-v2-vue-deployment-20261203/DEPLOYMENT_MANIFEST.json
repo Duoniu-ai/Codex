@@ -1,0 +1,61 @@
+{
+  "status": "PASS_WITH_KNOWN_GAPS",
+  "verifiedAt": "2026-12-03T09:14:28Z",
+  "publicUrl": "http://158.220.75.243:3912",
+  "buildId": "58baab18-0670-4671-af1b-289868c89543",
+  "releasePath": "/srv/ipscopes-private-test/releases/ipscopes-v2-cleanip-58baab18-final-20261203T090047Z",
+  "sourceZip": {
+    "name": "cleanip全站复刻版_V2.zip",
+    "sha256": "c96ca37a44206f6238d8abd7205eb311e539ac1ee8285569cdbd21ebca411e37"
+  },
+  "artifact": {
+    "path": "builds/ipscopes-v2-cleanip-58baab18-final-20261203T090047Z/cleanip-v2-release.tar.gz",
+    "sha256": "7a3c4905607ed3b606b1e159d5bae52e846edf8ae0c78ae0d5f26b91c4aa9c84",
+    "clientJsBytes": 2821965
+  },
+  "services": {
+    "application": "ipscopes-private-test.service",
+    "authenticatedGateway": "ipscopes-private-auth.service",
+    "applicationListen": "127.0.0.1:3913",
+    "publicListen": "0.0.0.0:3912",
+    "nginxConfigSha256": "d3f6f5f27cb06022a14184d5100d92abe9a4322d0d6fbec69528ff1c2846fffb",
+    "nginxServiceBackup": "/etc/systemd/system/ipscopes-private-auth.service.node-backup-20261203T092700Z"
+  },
+  "rollbackReleases": [
+    "/srv/ipscopes-private-test/releases/ipscopes-v2-cleanip-5a242ae8-final-20261203T072806Z",
+    "/srv/ipscopes-private-test/releases/ipscopes-f55b6c4-private-test-20261203T050614Z"
+  ],
+  "accessProtection": {
+    "mode": "Basic Auth plus HttpOnly same-origin session cookie",
+    "unauthenticatedStatus": 401,
+    "unauthenticatedStaticStatus": 401,
+    "credentialFile": "/etc/ipscopes-private-test/htpasswd",
+    "credentialFileMode": "640 root:ipscopes-test"
+  },
+  "ga4": {
+    "enabled": false,
+    "ssrMatches": 0,
+    "browserRequests": 0
+  },
+  "resources": {
+    "declared": 147,
+    "zipVerified": 147,
+    "publicRuntimeRequested": 146,
+    "publicRuntimeHttp200": 146,
+    "byteExact": 145,
+    "transformed": 1,
+    "intentionallyExcluded": 1
+  },
+  "browserChecks": {
+    "structuralMatrix": "630/630 PASS",
+    "publicCoreChecks": "17/17 HTTP 200",
+    "homepageSearch": "PASS",
+    "headerNavigation": "PASS",
+    "browserToolHttp2": "PASS"
+  },
+  "knownGaps": [
+    "16 pages remain BLOCKED by product/business decisions",
+    "IPATLAS_DB_PASS is not configured in the private deployment; persistence/history surfaces remain degraded",
+    "First hydration under Basic Auth has variable latency; private test bundle disables nonessential JS obfuscation to reduce payload"
+  ]
+}

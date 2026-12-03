@@ -1,0 +1,602 @@
+{
+  "generatedAt": "2026-12-03T12:18:58.626Z",
+  "base": "http://127.0.0.1:3941",
+  "summary": {
+    "200": 71,
+    "301": 11,
+    "404": 1
+  },
+  "total": 83,
+  "failed": [
+    {
+      "route": "/visitors",
+      "englishUrl": "/en/visitors",
+      "initialStatus": 404,
+      "finalUrl": "/en/visitors",
+      "finalStatus": 404
+    }
+  ],
+  "rows": [
+    {
+      "route": "/",
+      "englishUrl": "/en",
+      "initialStatus": 200,
+      "finalUrl": "/en",
+      "finalStatus": 200
+    },
+    {
+      "route": "/1.1.1.1",
+      "englishUrl": "/en/1.1.1.1",
+      "initialStatus": 200,
+      "finalUrl": "/en/1.1.1.1",
+      "finalStatus": 200
+    },
+    {
+      "route": "/8.8.8.8",
+      "englishUrl": "/en/8.8.8.8",
+      "initialStatus": 200,
+      "finalUrl": "/en/8.8.8.8",
+      "finalStatus": 200
+    },
+    {
+      "route": "/about",
+      "englishUrl": "/en/about",
+      "initialStatus": 200,
+      "finalUrl": "/en/about",
+      "finalStatus": 200
+    },
+    {
+      "route": "/advertise",
+      "englishUrl": "/en/advertise",
+      "initialStatus": 200,
+      "finalUrl": "/en/advertise",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ai",
+      "englishUrl": "/en/ai",
+      "initialStatus": 200,
+      "finalUrl": "/en/ai",
+      "finalStatus": 200
+    },
+    {
+      "route": "/aliexpress",
+      "englishUrl": "/en/aliexpress",
+      "initialStatus": 200,
+      "finalUrl": "/en/aliexpress",
+      "finalStatus": 200
+    },
+    {
+      "route": "/amazon",
+      "englishUrl": "/en/amazon",
+      "initialStatus": 200,
+      "finalUrl": "/en/amazon",
+      "finalStatus": 200
+    },
+    {
+      "route": "/asn",
+      "englishUrl": "/en/asn",
+      "initialStatus": 200,
+      "finalUrl": "/en/asn",
+      "finalStatus": 200
+    },
+    {
+      "route": "/asn-graph",
+      "englishUrl": "/en/asn-graph",
+      "initialStatus": 301,
+      "finalUrl": "/en/asn/graph",
+      "finalStatus": 200
+    },
+    {
+      "route": "/asn-history",
+      "englishUrl": "/en/asn-history",
+      "initialStatus": 301,
+      "finalUrl": "/en/asn/history",
+      "finalStatus": 200
+    },
+    {
+      "route": "/asn/15169",
+      "englishUrl": "/en/asn/15169",
+      "initialStatus": 301,
+      "finalUrl": "/en/AS15169",
+      "finalStatus": 200
+    },
+    {
+      "route": "/asn/4134",
+      "englishUrl": "/en/asn/4134",
+      "initialStatus": 301,
+      "finalUrl": "/en/AS4134",
+      "finalStatus": 200
+    },
+    {
+      "route": "/assessment",
+      "englishUrl": "/en/assessment",
+      "initialStatus": 200,
+      "finalUrl": "/en/assessment",
+      "finalStatus": 200
+    },
+    {
+      "route": "/assessment?ip=8.8.8.8",
+      "englishUrl": "/en/assessment?ip=8.8.8.8",
+      "initialStatus": 200,
+      "finalUrl": "/en/assessment?ip=8.8.8.8",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools",
+      "englishUrl": "/en/browser-tools",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools/clientrects",
+      "englishUrl": "/en/browser-tools/clientrects",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools/clientrects",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools/content-filters",
+      "englishUrl": "/en/browser-tools/content-filters",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools/content-filters",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools/css",
+      "englishUrl": "/en/browser-tools/css",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools/css",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools/extensions",
+      "englishUrl": "/en/browser-tools/extensions",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools/extensions",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools/geolocation",
+      "englishUrl": "/en/browser-tools/geolocation",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools/geolocation",
+      "finalStatus": 200
+    },
+    {
+      "route": "/browser-tools/http2",
+      "englishUrl": "/en/browser-tools/http2",
+      "initialStatus": 200,
+      "finalUrl": "/en/browser-tools/http2",
+      "finalStatus": 200
+    },
+    {
+      "route": "/card",
+      "englishUrl": "/en/card",
+      "initialStatus": 200,
+      "finalUrl": "/en/card",
+      "finalStatus": 200
+    },
+    {
+      "route": "/changelog",
+      "englishUrl": "/en/changelog",
+      "initialStatus": 200,
+      "finalUrl": "/en/changelog",
+      "finalStatus": 200
+    },
+    {
+      "route": "/check",
+      "englishUrl": "/en/check",
+      "initialStatus": 200,
+      "finalUrl": "/en/check",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude",
+      "englishUrl": "/en/claude",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/china",
+      "englishUrl": "/en/claude/china",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/china",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/claudecode",
+      "englishUrl": "/en/claude/claudecode",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/claudecode",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/errors",
+      "englishUrl": "/en/claude/errors",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/errors",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/identity",
+      "englishUrl": "/en/claude/identity",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/identity",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/ipv6",
+      "englishUrl": "/en/claude/ipv6",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/ipv6",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/login",
+      "englishUrl": "/en/claude/login",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/login",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/site",
+      "englishUrl": "/en/claude/site",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/site",
+      "finalStatus": 200
+    },
+    {
+      "route": "/claude/status",
+      "englishUrl": "/en/claude/status",
+      "initialStatus": 200,
+      "finalUrl": "/en/claude/status",
+      "finalStatus": 200
+    },
+    {
+      "route": "/cloudflare",
+      "englishUrl": "/en/cloudflare",
+      "initialStatus": 200,
+      "finalUrl": "/en/cloudflare",
+      "finalStatus": 200
+    },
+    {
+      "route": "/codex",
+      "englishUrl": "/en/codex",
+      "initialStatus": 200,
+      "finalUrl": "/en/codex",
+      "finalStatus": 200
+    },
+    {
+      "route": "/dns",
+      "englishUrl": "/en/dns",
+      "initialStatus": 200,
+      "finalUrl": "/en/dns",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ebay",
+      "englishUrl": "/en/ebay",
+      "initialStatus": 200,
+      "finalUrl": "/en/ebay",
+      "finalStatus": 200
+    },
+    {
+      "route": "/facebook",
+      "englishUrl": "/en/facebook",
+      "initialStatus": 200,
+      "finalUrl": "/en/facebook",
+      "finalStatus": 200
+    },
+    {
+      "route": "/faq",
+      "englishUrl": "/en/faq",
+      "initialStatus": 200,
+      "finalUrl": "/en/faq",
+      "finalStatus": 200
+    },
+    {
+      "route": "/feedback",
+      "englishUrl": "/en/feedback",
+      "initialStatus": 200,
+      "finalUrl": "/en/feedback",
+      "finalStatus": 200
+    },
+    {
+      "route": "/fingerprint",
+      "englishUrl": "/en/fingerprint",
+      "initialStatus": 200,
+      "finalUrl": "/en/fingerprint",
+      "finalStatus": 200
+    },
+    {
+      "route": "/gemini",
+      "englishUrl": "/en/gemini",
+      "initialStatus": 200,
+      "finalUrl": "/en/gemini",
+      "finalStatus": 200
+    },
+    {
+      "route": "/geo",
+      "englishUrl": "/en/geo",
+      "initialStatus": 200,
+      "finalUrl": "/en/geo",
+      "finalStatus": 200
+    },
+    {
+      "route": "/headers",
+      "englishUrl": "/en/headers",
+      "initialStatus": 200,
+      "finalUrl": "/en/headers",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ip-calc",
+      "englishUrl": "/en/ip-calc",
+      "initialStatus": 301,
+      "finalUrl": "/en/ipcalc",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ip-leak",
+      "englishUrl": "/en/ip-leak",
+      "initialStatus": 301,
+      "finalUrl": "/en/ipleak",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ip-types",
+      "englishUrl": "/en/ip-types",
+      "initialStatus": 301,
+      "finalUrl": "/en/iptypes",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ipv6",
+      "englishUrl": "/en/ipv6",
+      "initialStatus": 200,
+      "finalUrl": "/en/ipv6",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge",
+      "englishUrl": "/en/knowledge",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/bgp-asn-routing-explained",
+      "englishUrl": "/en/knowledge/bgp-asn-routing-explained",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/bgp-asn-routing-explained",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/dns-resolution-walkthrough",
+      "englishUrl": "/en/knowledge/dns-resolution-walkthrough",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/dns-resolution-walkthrough",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/how-to-find-my-public-ip",
+      "englishUrl": "/en/knowledge/how-to-find-my-public-ip",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/how-to-find-my-public-ip",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/ipv6-complete-guide",
+      "englishUrl": "/en/knowledge/ipv6-complete-guide",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/ipv6-complete-guide",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/native-ip-vs-broadcast-ip",
+      "englishUrl": "/en/knowledge/native-ip-vs-broadcast-ip",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/native-ip-vs-broadcast-ip",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/private-ip-and-gateway",
+      "englishUrl": "/en/knowledge/private-ip-and-gateway",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/private-ip-and-gateway",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/public-dns-resolvers",
+      "englishUrl": "/en/knowledge/public-dns-resolvers",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/public-dns-resolvers",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/vpn-tracing-and-anti-tracking",
+      "englishUrl": "/en/knowledge/vpn-tracing-and-anti-tracking",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/vpn-tracing-and-anti-tracking",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/why-13-root-nameservers",
+      "englishUrl": "/en/knowledge/why-13-root-nameservers",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/why-13-root-nameservers",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/why-ai-tools-ban-your-ip",
+      "englishUrl": "/en/knowledge/why-ai-tools-ban-your-ip",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/why-ai-tools-ban-your-ip",
+      "finalStatus": 200
+    },
+    {
+      "route": "/knowledge/why-some-ips-have-no-asn",
+      "englishUrl": "/en/knowledge/why-some-ips-have-no-asn",
+      "initialStatus": 200,
+      "finalUrl": "/en/knowledge/why-some-ips-have-no-asn",
+      "finalStatus": 200
+    },
+    {
+      "route": "/lazada",
+      "englishUrl": "/en/lazada",
+      "initialStatus": 200,
+      "finalUrl": "/en/lazada",
+      "finalStatus": 200
+    },
+    {
+      "route": "/leak/guide",
+      "englishUrl": "/en/leak/guide",
+      "initialStatus": 200,
+      "finalUrl": "/en/leak/guide",
+      "finalStatus": 200
+    },
+    {
+      "route": "/my-ip",
+      "englishUrl": "/en/my-ip",
+      "initialStatus": 301,
+      "finalUrl": "/en/myip",
+      "finalStatus": 200
+    },
+    {
+      "route": "/net-check",
+      "englishUrl": "/en/net-check",
+      "initialStatus": 301,
+      "finalUrl": "/en/netcheck",
+      "finalStatus": 200
+    },
+    {
+      "route": "/openai",
+      "englishUrl": "/en/openai",
+      "initialStatus": 200,
+      "finalUrl": "/en/openai",
+      "finalStatus": 200
+    },
+    {
+      "route": "/outbound",
+      "englishUrl": "/en/outbound",
+      "initialStatus": 200,
+      "finalUrl": "/en/outbound",
+      "finalStatus": 200
+    },
+    {
+      "route": "/partners",
+      "englishUrl": "/en/partners",
+      "initialStatus": 200,
+      "finalUrl": "/en/partners",
+      "finalStatus": 200
+    },
+    {
+      "route": "/privacy",
+      "englishUrl": "/en/privacy",
+      "initialStatus": 200,
+      "finalUrl": "/en/privacy",
+      "finalStatus": 200
+    },
+    {
+      "route": "/pulse",
+      "englishUrl": "/en/pulse",
+      "initialStatus": 200,
+      "finalUrl": "/en/pulse",
+      "finalStatus": 200
+    },
+    {
+      "route": "/scoring",
+      "englishUrl": "/en/scoring",
+      "initialStatus": 200,
+      "finalUrl": "/en/scoring",
+      "finalStatus": 200
+    },
+    {
+      "route": "/shopee",
+      "englishUrl": "/en/shopee",
+      "initialStatus": 200,
+      "finalUrl": "/en/shopee",
+      "finalStatus": 200
+    },
+    {
+      "route": "/spam-test",
+      "englishUrl": "/en/spam-test",
+      "initialStatus": 301,
+      "finalUrl": "/en/spamtest",
+      "finalStatus": 200
+    },
+    {
+      "route": "/speedtest",
+      "englishUrl": "/en/speedtest",
+      "initialStatus": 200,
+      "finalUrl": "/en/speedtest",
+      "finalStatus": 200
+    },
+    {
+      "route": "/status",
+      "englishUrl": "/en/status",
+      "initialStatus": 200,
+      "finalUrl": "/en/status",
+      "finalStatus": 200
+    },
+    {
+      "route": "/temu",
+      "englishUrl": "/en/temu",
+      "initialStatus": 200,
+      "finalUrl": "/en/temu",
+      "finalStatus": 200
+    },
+    {
+      "route": "/terms",
+      "englishUrl": "/en/terms",
+      "initialStatus": 200,
+      "finalUrl": "/en/terms",
+      "finalStatus": 200
+    },
+    {
+      "route": "/tiktok",
+      "englishUrl": "/en/tiktok",
+      "initialStatus": 200,
+      "finalUrl": "/en/tiktok",
+      "finalStatus": 200
+    },
+    {
+      "route": "/tools",
+      "englishUrl": "/en/tools",
+      "initialStatus": 200,
+      "finalUrl": "/en/tools",
+      "finalStatus": 200
+    },
+    {
+      "route": "/top",
+      "englishUrl": "/en/top",
+      "initialStatus": 200,
+      "finalUrl": "/en/top",
+      "finalStatus": 200
+    },
+    {
+      "route": "/ua-parser",
+      "englishUrl": "/en/ua-parser",
+      "initialStatus": 301,
+      "finalUrl": "/en/uaparser",
+      "finalStatus": 200
+    },
+    {
+      "route": "/visitors",
+      "englishUrl": "/en/visitors",
+      "initialStatus": 404,
+      "finalUrl": "/en/visitors",
+      "finalStatus": 404
+    },
+    {
+      "route": "/whois",
+      "englishUrl": "/en/whois",
+      "initialStatus": 200,
+      "finalUrl": "/en/whois",
+      "finalStatus": 200
+    }
+  ]
+}

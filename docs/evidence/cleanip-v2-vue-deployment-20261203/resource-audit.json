@@ -1,0 +1,900 @@
+{
+  "summary": {
+    "declared": 147,
+    "zipVerified": 147,
+    "runtimeExact": 145,
+    "runtimeTransformed": 1,
+    "runtimeExcluded": 1,
+    "runtimeMissing": 0,
+    "categories": {
+      "component-css": 108,
+      "interaction-css": 1,
+      "font": 28,
+      "vendor": 10
+    }
+  },
+  "records": [
+    {
+      "source": "_nuxt/v6/ASNRadarPanel.Zn63KGyJ.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/AccountAuthDialog.DIwGocgW.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/AiCheckPage.C7vGPfNz.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/AsnPageLinkCard.Cg2GpIbz.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/AssessmentCard.DvbZ7cBl.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/BGPTopologyCard.CvsK6QHd.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/CSegmentNeighborCard.CoqnblrT.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ChatPanel.Cb21MhDn.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ChatWidget.BJlBIOh4.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/CheckFindings.1wSxkEYY.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/CommunityAvatar.Ba5SytW-.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/CommunityPageLayout.B0DzZMIl.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/CompanyRegistrationCard.DuxBwDXG.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ComplaintCard.Xw1oPOKU.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/CookieConsent.3uBU-FO2.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/DetailPage.DsH32bNt.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/DetectHero.Ctzcw4BF.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/FocusCheck.BeYhW2Z2.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/GeoAssocExplain.yw5bhuCs.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/GeoMap.CrjaBeLn.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/GeoSegmentHistoryCard.CqxAzoim.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/GeoVerifyBadge.Dn4kZwIj.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/GlobalTraceCard.BL1_yKn_.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/HumanVerifyDialog.DjnbuXow.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/IPAnalysisAssistant.Netw1JWA.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/IPResultCard.Dgxu6aeq.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/KnowledgeLink.BBu7pMfv.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/LeakTestPanel.CxYgS2Wk.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/Links.CUQIaOXn.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/LocalHistoryCard.CzaU-x6u.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/LocaleSuggest.Byzsdvk_.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/MultiSourceGeoCompare.rcv83hLA.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/NetworkStatusCard.BlOpoozV.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/OverviewIcon.dt8oMtiC.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/PageScrollbar.C-736riH.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/PlatformCheckPage.B8GVTul3.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/PointMap.DhjixUcf.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/PrefixHistoryCard.BE3Dpmt6.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/Stars.D7bhIy0Z.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/SubnetRdnsCard.C0CfhJzE.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/SubnetRegistryCard.D--3QfbC.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/SystemPageShell.tpPmkxJv.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ToolExplainer.JiHUtpeo.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/WHOISModal.Bcqp3vBk.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/_query_.Cam1knKO.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/about.QAvyl1oq.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/account.CTTUdthX.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/accountFormat.C1RuNJ62.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/advertise.DgTBeI4q.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/asn-graph.C8ObmL2-.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/asn-history.CmzYRAvy.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/bgp-asn-routing-explained.CQrG04iw.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/board.CLVTmg0C.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/card.D2dAJcRS.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/chat-world.Bi4n3jMB.svg",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/check.LCgY_ppe.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/china.BybyYQ2s.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/claude.DQCvQHQg.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/cloudflare.P6bsRKs3.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/complain.BrGwgdti.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/dns-resolution-walkthrough.D3kXrZjX.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/dns-tools.B7emjGB3.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/entry.BPS12fPS.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-transformed"
+    },
+    {
+      "source": "_nuxt/v6/faq.C3a1K-Cs.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/fingerprint.DWTpMxh3.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/guide.BmLe1jod.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/how-to-find-my-public-ip.B6Vc0nO3.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ip-calc.DMZrcE47.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ip-types.BVJeMEOh.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ipv6-complete-guide.D4DXMMmE.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/ipv6.DWig9N4p.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/knowledge.BjYxI-FT.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/knowledge.BmMKo2iE.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/leak.D3ozDaDl.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/mapbox-gl.B_NTfQKy.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/maplibre-gl.qvkd0SPb.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/mcp.B4q5mBEl.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/my-ip.DHevGB8D.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/native-ip-vs-broadcast-ip.CojX_ktD.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/network.MTiO1lei.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/officialExit.-kOUWbSP.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/outbound.CXSIJMHo.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/pages.BIAOndmr.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/partners.CjlQCiM8.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/presentation.CAF_V3KV.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/privacy.Df2SPmwS.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/private-ip-and-gateway.DxQ1mTKe.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/proxy.BNQjB73N.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/public-dns-resolvers.V4dTkXvj.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/residential.DLy-suSd.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/scoring.B6ozQs05.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/spam-test.CfbA2cY0.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/speedtest.CA9ckdW0.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/status.B-AVwLSU.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/status.lffv_zfm.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/top.BE-0y90B.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/traffic.Bgj3cgmC.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/useIntentExplainer.D6294UQP.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/useStackProbe.CXTMJQHv.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/viewerIp.BMs_7plO.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/visitors.BAAKoGj-.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/vpn-tracing-and-anti-tracking._JIm7-J4.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/vps.C9Ezs9qP.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/whois.DXPHFh5u.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/whoisQuery.AnW6BWSC.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/why-13-root-nameservers.DCiIknUZ.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/why-isp-ip-can-be-datacenter.BjTFKmXr.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "_nuxt/v6/why-some-ips-have-no-asn.DGCY9Hhx.css",
+      "category": "component-css",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "assets/replica.css",
+      "category": "interaction-css",
+      "zipOk": true,
+      "runtime": "excluded-script-coupled-ui"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/12ba4d2cb296ca482edf.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/2507802626a6cb16e4a7.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/2d7a54a434f21b445ab6.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/2d8ebd5a1c4855c251c0.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/300ecba22341aa51f2a7.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/30488c8189fae4826739.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/3a02ecb4e6dc00a6780d.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/3bef5cb92e29b517729b.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/3f43e613a4176decfb0a.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/4c1bd8a34683fb20ca7e.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/58b19dd708a67b36970d.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/5f178150d24e16e4ea66.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/7b4dce329fabb8a5c9be.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/807cfe0da0551aa9b6e6.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/843424acaed30e0976c0.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/87e29aa4c0167d61e518.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/94ebf7c75a20fe62b731.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/a09898ad621267e54df5.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/a716cc2041d84fb6b455.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/bb34d10502213e806c57.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/be35f711674d32eca0ca.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/c3e7728489ef8157a298.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/c80e9f764f186f39439c.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/d89da14318289b9615e9.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/da00c5cfce7b21985126.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/google-sans/v71-475a76b08787/google-sans.min.css",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/lxgw-wenkai/v1.530-412f159a9721-e4b09593/lxgw-wenkai-regular.woff2",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "fonts/lxgw-wenkai/v1.530-412f159a9721-e4b09593/lxgw-wenkai.css",
+      "category": "font",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/css/all.min.css",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/css/sharp-solid.min.css",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-brands-400.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-duotone-900.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-light-300.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-regular-400.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-sharp-solid-900.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-solid-900.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-thin-100.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    },
+    {
+      "source": "libs/fontawesome-pro/7.3.1/webfonts/fa-v4compatibility.woff2",
+      "category": "vendor",
+      "zipOk": true,
+      "runtime": "present-exact"
+    }
+  ]
+}

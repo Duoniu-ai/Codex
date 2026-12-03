@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-03T09:14:28.643Z",
+  "base": "http://158.220.75.243:3912",
+  "accessProtection": {
+    "unauthenticatedStatus": 401,
+    "unauthenticatedStaticStatus": 401
+  },
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 350725,
+      "durationMs": 1138,
+      "contentType": "text/html; charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/ai",
+      "status": 200,
+      "bytes": 21876,
+      "durationMs": 787,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/browser-tools",
+      "status": 200,
+      "bytes": 35568,
+      "durationMs": 296,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/browser-tools/http2",
+      "status": 200,
+      "bytes": 28616,
+      "durationMs": 2128,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/claude/china",
+      "status": 200,
+      "bytes": 28671,
+      "durationMs": 484,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/codex",
+      "status": 200,
+      "bytes": 24513,
+      "durationMs": 1988,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/visitors",
+      "status": 200,
+      "bytes": 23703,
+      "durationMs": 426,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/8.8.8.8",
+      "status": 200,
+      "bytes": 438509,
+      "durationMs": 34840,
+      "contentType": "text/html; charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/assessment?ip=8.8.8.8",
+      "status": 200,
+      "bytes": 456220,
+      "durationMs": 25943,
+      "contentType": "text/html; charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/asn/15169",
+      "status": 200,
+      "bytes": 35079,
+      "durationMs": 2169,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/dns",
+      "status": 200,
+      "bytes": 26483,
+      "durationMs": 832,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/whois",
+      "status": 200,
+      "bytes": 31421,
+      "durationMs": 1830,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/scoring",
+      "status": 200,
+      "bytes": 36192,
+      "durationMs": 943,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/status",
+      "status": 200,
+      "bytes": 232606,
+      "durationMs": 13024,
+      "contentType": "text/html;charset=utf-8",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/api/intel/version",
+      "status": 200,
+      "bytes": 99,
+      "durationMs": 503,
+      "contentType": "application/json",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/api/status",
+      "status": 200,
+      "bytes": 1665,
+      "durationMs": 2436,
+      "contentType": "application/json",
+      "ga4Matches": 0
+    },
+    {
+      "path": "/_nuxt/builds/latest.json",
+      "status": 200,
+      "bytes": 71,
+      "durationMs": 213,
+      "contentType": "application/json",
+      "ga4Matches": 0
+    }
+  ],
+  "mapTile": {
+    "status": 200,
+    "bytes": 124287,
+    "sha256": "c309546181fa5cdea551644cdf872af6caa2e93d36e09bad3a876616056371d2"
+  },
+  "buildId": "58baab18-0670-4671-af1b-289868c89543",
+  "finalRecheckAt": "2026-12-03T09:38:41.784Z",
+  "authMode": "Basic plus HttpOnly same-origin session cookie",
+  "allResourcesProtected": true
+}
