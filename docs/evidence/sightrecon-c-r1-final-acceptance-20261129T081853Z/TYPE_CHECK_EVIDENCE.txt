@@ -1,0 +1,440 @@
+R1 FINAL TYPE CHECK EVIDENCE
+Recorded command: 2026-11-29T08:18:26.102Z
+Working directory: /home/ubuntu/sightrecon-git8c-r1-safe-fetch-decompression-completion
+Node.js: 20.20.2
+Command: pnpm typecheck
+Exit code: 2
+Result: FAIL
+
+--- BEGIN COMPLETE COMBINED STDOUT/STDERR ---
+TEST_SHA_BEFORE=65d5e09a88c3100cbc9165174c1f2e83da1aa1884f99355de9d0affa31332d92  src/lib/security/safe-fetch.decoder-completion.test.ts
+
+> siteintel@0.1.0 pretypecheck /home/ubuntu/sightrecon-git8c-r1-safe-fetch-decompression-completion
+> node scripts/check-node-version.mjs
+
+[node-version] Node.js 20.20.2 OK
+
+> siteintel@0.1.0 typecheck /home/ubuntu/sightrecon-git8c-r1-safe-fetch-decompression-completion
+> tsc --noEmit -p tsconfig.typecheck.json
+
+scripts/audit/fact-legacy-quality-scan.ts(14,10): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.
+scripts/seed-technology-catalog.ts(15,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+scripts/seed-technology-catalog.ts(15,18): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.
+src/app/admin/data-quality/page.tsx(104,41): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(104,46): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(202,24): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(202,27): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(203,23): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(209,41): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(239,41): error TS7006: Parameter 'contradiction' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(276,28): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(276,31): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(277,27): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(299,41): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/admin/data-quality/page.tsx(397,40): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/admin/seo/page.tsx(203,25): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+src/app/api/export/[id]/route.test.ts(2,15): error TS2305: Module '"@prisma/client"' has no exported member 'ExportJob'.
+src/app/api/export/route.test.ts(2,15): error TS2305: Module '"@prisma/client"' has no exported member 'ExportJob'.
+src/app/api/insights/[id]/explain/route.ts(129,29): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/app/api/search/connections/route.ts(37,35): error TS7006: Parameter 'connection' implicitly has an 'any' type.
+src/app/api/v1/website-master/changes/route.ts(39,23): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/app/api/v1/website-master/route.ts(39,27): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/app/api/v1/website-master/sync-api.test.ts(50,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/app/dashboard/api/page.tsx(56,11): error TS7006: Parameter 'key' implicitly has an 'any' type.
+src/app/dashboard/api/page.tsx(57,14): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/app/dashboard/api/page.tsx(58,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/dashboard/api/page.tsx(58,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/dashboard/intelligence/action-plan/page.tsx(51,22): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+src/app/dashboard/intelligence/action-plan/page.tsx(97,34): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+src/app/dashboard/intelligence/ecommerce/page.tsx(52,22): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+src/app/dashboard/intelligence/ecommerce/page.tsx(136,32): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(47,35): error TS7006: Parameter 'monitor' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(62,46): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(65,68): error TS7006: Parameter 'counts' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(65,76): error TS7006: Parameter 'monitor' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(70,11): error TS7006: Parameter 'monitor' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(71,14): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(72,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(72,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(151,32): error TS7006: Parameter 'monitor' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(213,28): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/app/dashboard/monitoring/page.tsx(248,39): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(52,35): error TS7006: Parameter 'monitor' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(117,6): error TS7006: Parameter 'total' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(117,13): error TS7006: Parameter 'connection' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(121,11): error TS7006: Parameter 'monitor' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(122,14): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(123,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(123,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(232,30): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(291,46): error TS7006: Parameter 'investigation' implicitly has an 'any' type.
+src/app/dashboard/page.tsx(340,34): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/app/dashboard/reports/page.tsx(68,44): error TS7006: Parameter 'investigation' implicitly has an 'any' type.
+src/app/dashboard/reports/page.tsx(69,43): error TS7006: Parameter 'job' implicitly has an 'any' type.
+src/app/dashboard/reports/page.tsx(176,32): error TS7006: Parameter 'job' implicitly has an 'any' type.
+src/app/dashboard/reports/page.tsx(231,38): error TS7006: Parameter 'investigation' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(46,43): error TS7006: Parameter 'connection' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(48,6): error TS7006: Parameter 'total' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(48,13): error TS7006: Parameter 'property' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(52,6): error TS7006: Parameter 'total' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(52,13): error TS7006: Parameter 'property' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(53,44): error TS7006: Parameter 'submission' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(57,11): error TS7006: Parameter 'property' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(58,14): error TS7006: Parameter 'value' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(59,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(59,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(132,33): error TS7006: Parameter 'connection' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(148,48): error TS7006: Parameter 'property' implicitly has an 'any' type.
+src/app/dashboard/search/page.tsx(183,62): error TS7006: Parameter 'submission' implicitly has an 'any' type.
+src/app/dashboard/websites/page.tsx(119,55): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/app/page.tsx(41,42): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/app/page.tsx(58,37): error TS7006: Parameter 'example' implicitly has an 'any' type.
+src/app/page.tsx(58,46): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/app/report/page.tsx(119,29): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/app/search/page.tsx(61,33): error TS7006: Parameter 'connection' implicitly has an 'any' type.
+src/app/search/page.tsx(62,44): error TS7006: Parameter 'property' implicitly has an 'any' type.
+src/app/search/page.tsx(90,60): error TS7006: Parameter 'submission' implicitly has an 'any' type.
+src/app/sitemap.ts(67,34): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/app/sitemap.ts(110,40): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/app/sitemap.ts(141,47): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(141,82): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(154,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(155,11): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(178,40): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(178,75): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(185,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(189,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(190,11): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(197,42): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(197,77): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(203,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(207,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(208,11): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(222,44): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(222,79): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(229,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(230,11): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(243,39): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(243,74): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/app/sitemap.ts(250,14): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(251,11): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/app/sitemap.ts(274,26): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/admin/queries.ts(3,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/admin/queries.ts(120,49): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/lib/admin/queries.ts(121,33): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/admin/queries.ts(161,28): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/admin/queries.ts(178,45): error TS7006: Parameter 'g' implicitly has an 'any' type.
+src/lib/admin/queries.ts(179,43): error TS7006: Parameter 'g' implicitly has an 'any' type.
+src/lib/admin/queries.ts(201,24): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/admin/queries.ts(250,29): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/admin/queries.ts(264,25): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/admin/queries.ts(303,40): error TS7006: Parameter 'g' implicitly has an 'any' type.
+src/lib/admin/queries.ts(304,53): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/lib/admin/queries.ts(434,29): error TS7006: Parameter 'g' implicitly has an 'any' type.
+src/lib/admin/queries.ts(435,29): error TS7006: Parameter 'g' implicitly has an 'any' type.
+src/lib/contradictions.ts(39,39): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/contradictions.ts(43,24): error TS2345: Argument of type 'Map<unknown, unknown>' is not assignable to parameter of type 'Map<string, FactRow>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/contradictions.ts(90,65): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/lib/contradictions.ts(94,26): error TS7006: Parameter 'contradiction' implicitly has an 'any' type.
+src/lib/correlation.ts(57,51): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/correlation.ts(66,13): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/correlation.ts(67,16): error TS7006: Parameter 'type' implicitly has an 'any' type.
+src/lib/correlation.ts(68,59): error TS7006: Parameter 'type' implicitly has an 'any' type.
+src/lib/correlation.ts(68,102): error TS7006: Parameter 'f' implicitly has an 'any' type.
+src/lib/correlation.ts(70,39): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/correlation.ts(80,39): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/correlation.ts(89,37): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/correlation.ts(98,39): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/correlation.ts(108,39): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/correlation.ts(117,37): error TS7006: Parameter 'signal' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/discovery/candidates.ts(342,37): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(548,36): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(557,36): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(563,12): error TS7006: Parameter 'inv' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(569,16): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(569,19): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(879,18): error TS7006: Parameter 'rel' implicitly has an 'any' type.
+src/lib/discovery/candidates.ts(880,15): error TS7006: Parameter 'rel' implicitly has an 'any' type.
+src/lib/discovery/canonical-merge.ts(34,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/discovery/canonical-merge.ts(457,39): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/discovery/canonical-merge.ts(651,39): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/discovery/canonical-merge.ts(672,67): error TS18046: 'error' is of type 'unknown'.
+src/lib/discovery/collector.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/discovery/observability.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/discovery/observability.ts(489,47): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(497,42): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(497,47): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(499,11): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(504,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(504,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(505,37): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(510,65): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ apex: number; www: number; subdomain: number; unknown: number; }'.
+src/lib/discovery/observability.ts(640,27): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(641,28): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(651,7): error TS2322: Type '{}' is not assignable to type 'number'.
+src/lib/discovery/observability.ts(655,7): error TS2322: Type '{}' is not assignable to type 'number'.
+src/lib/discovery/observability.ts(674,34): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(713,37): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(717,33): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/discovery/observability.ts(723,29): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(172,50): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(187,23): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(200,76): error TS7006: Parameter 'relationship' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(202,43): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(202,50): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(240,51): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(245,41): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/lib/ecommerce/query.ts(247,54): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/entities.ts(121,36): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/export-db.test.ts(5,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/export-db.test.ts(431,35): error TS7006: Parameter 'j' implicitly has an 'any' type.
+src/lib/export.ts(2,15): error TS2305: Module '"@prisma/client"' has no exported member 'ExportJob'.
+src/lib/export.ts(195,37): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/health/phase7-runtime.integration.test.ts(3,10): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.
+src/lib/intelligence/adoption.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/intelligence/adoption.ts(424,20): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/adoption.ts(444,11): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/adoption.ts(472,8): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/adoption.ts(485,16): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/intelligence/adoption.ts(495,13): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/intelligence/change-feed.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/intelligence/change-feed.ts(305,46): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/intelligence/change-feed.ts(342,47): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/change-feed.ts(344,20): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/change-feed.ts(351,58): error TS2345: Argument of type 'Map<unknown, unknown>' is not assignable to parameter of type 'ReadonlyMap<string, string>'.
+  Types of property 'forEach' are incompatible.
+    Type '(callbackfn: (value: unknown, key: unknown, map: Map<unknown, unknown>) => void, thisArg?: any) => void' is not assignable to type '(callbackfn: (value: string, key: string, map: ReadonlyMap<string, string>) => void, thisArg?: any) => void'.
+      Types of parameters 'callbackfn' and 'callbackfn' are incompatible.
+        Types of parameters 'value' and 'value' are incompatible.
+          Type 'unknown' is not assignable to type 'string'.
+src/lib/intelligence/dossier.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/intelligence/dossier.ts(87,42): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(98,43): error TS7006: Parameter 'entity' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(100,23): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(239,5): error TS2322: Type 'unknown[]' is not assignable to type 'string[]'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/intelligence/dossier.ts(240,34): error TS7006: Parameter 'identity' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(241,31): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(414,62): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(418,50): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(436,76): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(473,47): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(474,49): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(475,31): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(489,41): error TS2345: Argument of type 'Map<unknown, unknown>' is not assignable to parameter of type 'ReadonlyMap<string, string>'.
+  Types of property 'forEach' are incompatible.
+    Type '(callbackfn: (value: unknown, key: unknown, map: Map<unknown, unknown>) => void, thisArg?: any) => void' is not assignable to type '(callbackfn: (value: string, key: string, map: ReadonlyMap<string, string>) => void, thisArg?: any) => void'.
+      Types of parameters 'callbackfn' and 'callbackfn' are incompatible.
+        Types of parameters 'value' and 'value' are incompatible.
+          Type 'unknown' is not assignable to type 'string'.
+src/lib/intelligence/dossier.ts(495,49): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(500,49): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(516,48): error TS7006: Parameter 'identity' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(521,42): error TS7006: Parameter 'alias' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(541,23): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(547,33): error TS7006: Parameter 'evidence' implicitly has an 'any' type.
+src/lib/intelligence/dossier.ts(575,47): error TS7006: Parameter 'snapshot' implicitly has an 'any' type.
+src/lib/intelligence/engine.test.ts(4,15): error TS2305: Module '"@prisma/client"' has no exported member 'Contradiction'.
+src/lib/intelligence/engine.test.ts(4,30): error TS2305: Module '"@prisma/client"' has no exported member 'Event'.
+src/lib/intelligence/engine.test.ts(4,37): error TS2305: Module '"@prisma/client"' has no exported member 'Insight'.
+src/lib/intelligence/engine.ts(6,15): error TS2305: Module '"@prisma/client"' has no exported member 'Contradiction'.
+src/lib/intelligence/engine.ts(6,30): error TS2305: Module '"@prisma/client"' has no exported member 'Event'.
+src/lib/intelligence/engine.ts(6,37): error TS2305: Module '"@prisma/client"' has no exported member 'Insight'.
+src/lib/intelligence/engine.ts(90,41): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/intelligence/engine.ts(91,42): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/intelligence/engine.ts(95,61): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, unknown>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/intelligence/engine.ts(101,53): error TS2345: Argument of type 'Map<unknown, unknown>' is not assignable to parameter of type 'Map<string, Event>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/intelligence/engine.ts(109,45): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/intelligence/engine.ts(150,6): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/intelligence/engine.ts(154,37): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/intelligence/list-builder.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/intelligence/list-builder.ts(405,27): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/intelligence/list-builder.ts(514,34): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/intelligence/list-builder.ts(533,8): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/intelligence/list-builder.ts(533,11): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/lib/intelligence/p0-data-correctness.integration.test.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/intelligence/relationship-explorer.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/intelligence/relationship-explorer.ts(394,27): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/intelligence/rules.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Event'.
+src/lib/intelligence/rules.ts(1,22): error TS2305: Module '"@prisma/client"' has no exported member 'Insight'.
+src/lib/master-event/events.test.ts(32,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/events.test.ts(54,26): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/lib/master-event/events.test.ts(57,34): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/events.test.ts(78,34): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/events.ts(8,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/master-event/events.ts(72,37): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/events.ts(90,40): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(65,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(83,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(98,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(111,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(117,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(128,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(141,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(156,34): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(170,34): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(191,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(198,34): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(210,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(220,24): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(221,24): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(230,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(237,28): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(238,28): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(248,34): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(251,27): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(255,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.test.ts(280,38): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/master-event/mutations.ts(19,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/master-event/mutations.ts(64,20): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/master-event/reader.ts(34,34): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/monitoring.ts(315,27): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/monitoring.ts(316,31): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/observation-repository.ts(47,22): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/lib/pipeline.ts(19,15): error TS2305: Module '"@prisma/client"' has no exported member 'Investigation'.
+src/lib/pipeline.ts(19,30): error TS2305: Module '"@prisma/client"' has no exported member 'Target'.
+src/lib/plan.ts(1,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/prisma.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'PrismaClient'.
+src/lib/prisma.ts(2,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/quota-db.test.ts(5,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/quota-db.test.ts(483,20): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/lib/quota-db.test.ts(773,26): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/quota.ts(2,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/quota.ts(718,45): error TS7006: Parameter 'tx' implicitly has an 'any' type.
+src/lib/related.ts(79,21): error TS2345: Argument of type '{ entityType: any; value: any; relationshipType: any; strength: number; }' is not assignable to parameter of type 'never'.
+src/lib/report.ts(137,57): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/report.ts(190,23): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/report.ts(207,26): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/report.ts(246,46): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/report.ts(288,41): error TS7006: Parameter 'contradiction' implicitly has an 'any' type.
+src/lib/report.ts(314,27): error TS7006: Parameter 'site' implicitly has an 'any' type.
+src/lib/report.ts(316,26): error TS7006: Parameter 'v' implicitly has an 'any' type.
+src/lib/report.ts(323,27): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/report.ts(333,35): error TS7006: Parameter 'raw' implicitly has an 'any' type.
+src/lib/report.ts(382,31): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+src/lib/report.ts(392,41): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/report.ts(449,35): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/report.ts(839,41): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/report.ts(846,29): error TS2339: Property 'firstSeenAt' does not exist on type '{}'.
+src/lib/report.ts(847,28): error TS2339: Property 'lastSeenAt' does not exist on type '{}'.
+src/lib/scrapling/importer.ts(227,12): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/scrapling/prisma-ledger.ts(1,10): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/search/insights.ts(42,39): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(49,39): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(50,32): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(51,36): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(52,38): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(55,54): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(59,48): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(72,50): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(74,18): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(76,15): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/insights.ts(84,40): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/search/report.ts(115,33): error TS7006: Parameter 'property' implicitly has an 'any' type.
+src/lib/search/report.ts(121,35): error TS7006: Parameter 'submission' implicitly has an 'any' type.
+src/lib/search/report.ts(129,31): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/search/report.ts(137,35): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/search/sync.ts(426,42): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/search/sync.ts(427,46): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/search/sync.ts(431,34): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/search/sync.ts(432,38): error TS7006: Parameter 'insight' implicitly has an 'any' type.
+src/lib/search/sync.ts(474,11): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/entity.ts(96,35): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/entity.ts(108,55): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/entity.ts(109,37): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/entity.ts(212,40): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(217,42): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(303,37): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/seo/entity.ts(376,30): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(422,11): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(423,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/seo/entity.ts(423,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/lib/seo/entity.ts(454,37): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/seo/entity.ts(527,30): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(531,32): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(561,37): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/seo/entity.ts(638,18): error TS18046: 'organizations' is of type 'unknown'.
+src/lib/seo/entity.ts(638,38): error TS7006: Parameter 'org' implicitly has an 'any' type.
+src/lib/seo/entity.ts(647,32): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(657,30): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(663,11): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(664,12): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/lib/seo/entity.ts(664,15): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/lib/seo/entity.ts(675,36): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(689,23): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+src/lib/seo/entity.ts(697,38): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/entity.ts(724,37): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(2,15): error TS2305: Module '"@prisma/client"' has no exported member 'Prisma'.
+src/lib/seo/sitemap-entities.ts(104,46): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(232,51): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(245,44): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(257,41): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(265,7): error TS2365: Operator '+=' cannot be applied to types 'number' and '{}'.
+src/lib/seo/sitemap-entities.ts(269,56): error TS2345: Argument of type '{}' is not assignable to parameter of type 'string'.
+src/lib/seo/sitemap-entities.ts(369,51): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(378,7): error TS2365: Operator '+=' cannot be applied to types 'number' and '{}'.
+src/lib/seo/sitemap-entities.ts(443,51): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(451,7): error TS2365: Operator '+=' cannot be applied to types 'number' and '{}'.
+src/lib/seo/sitemap-entities.ts(564,51): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(568,40): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/seo/sitemap-entities.ts(583,7): error TS2365: Operator '+=' cannot be applied to types 'number' and '{}'.
+src/lib/seo/technology.ts(75,14): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/technology.ts(76,11): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/technology.ts(81,14): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+src/lib/seo/technology.ts(89,32): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/seo/technology.ts(124,38): error TS7006: Parameter 'event' implicitly has an 'any' type.
+src/lib/technology/profile.ts(706,54): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/technology/profile.ts(711,53): error TS7006: Parameter 'domain' implicitly has an 'any' type.
+src/lib/technology/profile.ts(712,54): error TS7006: Parameter 'domain' implicitly has an 'any' type.
+src/lib/technology/profile.ts(717,53): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/technology/profile.ts(722,49): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/technology/profile.ts(725,56): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/technology/profile.ts(734,37): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/lib/technology/profile.ts(756,17): error TS2345: Argument of type '{}' is not assignable to parameter of type 'string'.
+src/lib/technology/profile.ts(766,94): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/technology/profile.ts(771,48): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/technology/profile.ts(778,48): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/technology/profile.ts(781,51): error TS7006: Parameter 'target' implicitly has an 'any' type.
+src/lib/technology/profile.ts(785,47): error TS7006: Parameter 'fact' implicitly has an 'any' type.
+src/lib/technology/profile.ts(792,9): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, string>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/technology/profile.ts(793,9): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, string>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/technology/profile.ts(796,9): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, string | null>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/technology/profile.ts(807,53): error TS7006: Parameter 'link' implicitly has an 'any' type.
+src/lib/technology/profile.ts(814,48): error TS2345: Argument of type 'Map<unknown, unknown>' is not assignable to parameter of type 'Map<string, string>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/technology/profile.ts(815,52): error TS2345: Argument of type 'Map<unknown, unknown>' is not assignable to parameter of type 'Map<string, string>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/value-gate-batch-loader.ts(144,34): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(145,47): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(146,49): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(245,50): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(246,35): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(259,35): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(263,35): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(270,44): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(272,50): error TS2339: Property 'normalized' does not exist on type '{}'.
+src/lib/value-gate-batch-loader.ts(273,50): error TS2339: Property 'normalized' does not exist on type '{}'.
+src/lib/value-gate-batch-loader.ts(296,35): error TS2345: Argument of type '{}' is not assignable to parameter of type 'string'.
+src/lib/value-gate-batch-loader.ts(330,36): error TS2345: Argument of type '{}' is not assignable to parameter of type 'string'.
+src/lib/value-gate-batch-loader.ts(353,34): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(357,34): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/lib/value-gate-batch-loader.ts(364,55): error TS2345: Argument of type '{}' is not assignable to parameter of type 'string'.
+src/lib/value-gate-batch-loader.ts(387,5): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, { id: string; domain: string; lastSeenAt: Date; }>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/value-gate-batch-loader.ts(388,5): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, string>'.
+  Type 'unknown' is not assignable to type 'string'.
+src/lib/value-gate-batch-loader.ts(398,5): error TS2322: Type 'Map<unknown, unknown>' is not assignable to type 'Map<string, string>'.
+  Type 'unknown' is not assignable to type 'string'.
+ ELIFECYCLE  Command failed with exit code 2.
+TYPECHECK_EXIT_CODE=2
+TEST_SHA_AFTER=65d5e09a88c3100cbc9165174c1f2e83da1aa1884f99355de9d0affa31332d92  src/lib/security/safe-fetch.decoder-completion.test.ts
+SOURCE_SHA_AFTER=b25cf80b8df2799b5a8ffd80882a6fc3e15819edb7401f6097b2249e96b44097  src/lib/security/safe-fetch.ts
+
+--- END COMPLETE COMBINED STDOUT/STDERR ---
