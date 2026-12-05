@@ -86,6 +86,7 @@ All six current worktree hashes equal the corresponding Git-8C `HEAD` blobs.
 | E01 | `/home/ubuntu/sightrecon-reports/phase-7r-git8c-r1-safe-fetch-decoder-completion-20261128T074912Z/SAFE_FETCH_DECODER_COMPLETION_FIX_PLAN.md` | `74659a573b7f2451712130d931ac45d19aaf72451ff469dd313dc0ebd0e0779d` | Read-only root-cause analysis and acceptance design |
 | E02 | `/home/ubuntu/sightrecon-reports/phase-7r-git8c-r1-safe-fetch-decoder-completion-20261128T074912Z/READ_ONLY_EVIDENCE.txt` | `f173dd334b4481ce5fbf6d5bb0a002ecc2ca4271b145758abadc556d2cbfcf41` | Baseline identity, Node stream contract, isolated probe |
 | E03 | `/home/ubuntu/sightrecon-reports/git-8c-r1-wp-workspace-preparation-20261128/GIT8C_R1_WP_WORKSPACE_AND_IMPLEMENTATION_PLAN.md` | `a1f0ca2029a364313a029f6e6be42ceb26f3e2ff8c9cda791515dd3c4f5b076c` | Isolated workspace identity and test requirements |
+| E04 | `/home/ubuntu/C-R1-G03B-Local-Proxy-Egress-Diagnostic-Report.md` | `494e290cfbe2d0b1bc380c2f287b854b3178e7f1d13874e23ee126fa1d93985b` | Independent-review-approved local SOCKS5/Xray egress diagnostic; BLOCKED / INCONCLUSIVE |
 
 ## F. Version-separation observations
 
