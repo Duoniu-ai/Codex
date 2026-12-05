@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-05T11:53:14.040Z",
+  "candidate": "http://127.0.0.1:3002",
+  "browserChannel": "chrome",
+  "viewport": "1280x900",
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "results": [
+    {
+      "name": "request headers can be copied as JSON",
+      "route": "/headers",
+      "status": "PASS",
+      "durationMs": 2384
+    }
+  ]
+}

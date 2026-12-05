@@ -1,0 +1,119 @@
+{
+  "generatedAt": "2026-12-05T11:46:45.845Z",
+  "candidate": "http://127.0.0.1:3002",
+  "browserChannel": "chrome",
+  "viewport": "1280x900",
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "results": [
+    {
+      "name": "ASN detail renders and switches topology relationships",
+      "route": "/asn/15169",
+      "status": "PASS",
+      "durationMs": 21396
+    },
+    {
+      "name": "IP card studio updates the real SVG preview",
+      "route": "/card",
+      "status": "PASS",
+      "durationMs": 2575
+    },
+    {
+      "name": "combined check completes all scan stages",
+      "route": "/check",
+      "status": "PASS",
+      "durationMs": 21524
+    },
+    {
+      "name": "Claude status history range can be switched",
+      "route": "/claude/status",
+      "status": "PASS",
+      "durationMs": 2907
+    },
+    {
+      "name": "Cloudflare scoring runs against current browser data",
+      "route": "/cloudflare",
+      "status": "PASS",
+      "durationMs": 5183
+    },
+    {
+      "name": "feedback form validates and uses public API data",
+      "route": "/feedback",
+      "status": "PASS",
+      "durationMs": 2099
+    },
+    {
+      "name": "fingerprint scan returns eight honest dimensions",
+      "route": "/fingerprint",
+      "status": "PASS",
+      "durationMs": 3924
+    },
+    {
+      "name": "Geo page traces the live IP profile and multi-source data",
+      "route": "/geo",
+      "status": "PASS",
+      "durationMs": 2765
+    },
+    {
+      "name": "request headers can be copied as JSON",
+      "route": "/headers",
+      "status": "PASS",
+      "durationMs": 2136
+    },
+    {
+      "name": "IP calculator computes network and host bounds",
+      "route": "/ipcalc",
+      "status": "PASS",
+      "durationMs": 2090
+    },
+    {
+      "name": "leak detector produces measured or explicit unknown rows",
+      "route": "/ipleak",
+      "status": "PASS",
+      "durationMs": 2119
+    },
+    {
+      "name": "IPv6 detector resolves both current address families",
+      "route": "/ipv6",
+      "status": "PASS",
+      "durationMs": 2042
+    },
+    {
+      "name": "nearby visitor scopes trigger real API-backed filters",
+      "route": "/nearby",
+      "status": "PASS",
+      "durationMs": 3103
+    },
+    {
+      "name": "status center filters services and opens service history",
+      "route": "/status",
+      "status": "PASS",
+      "durationMs": 3472
+    },
+    {
+      "name": "tools directory routes a universal lookup to the IP result",
+      "route": "/tools",
+      "status": "PASS",
+      "durationMs": 2102
+    },
+    {
+      "name": "UA parser loads, clears and restores the browser UA",
+      "route": "/uaparser",
+      "status": "PASS",
+      "durationMs": 2038
+    },
+    {
+      "name": "IP detail exposes live intelligence and copyable address",
+      "route": "/8.8.8.8",
+      "status": "PASS",
+      "durationMs": 7579
+    },
+    {
+      "name": "assessment detail sections remain expandable",
+      "route": "/assessment?ip=8.8.8.8",
+      "status": "PASS",
+      "durationMs": 1818
+    }
+  ]
+}
