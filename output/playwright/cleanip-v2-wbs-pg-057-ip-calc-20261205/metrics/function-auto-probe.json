@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "url": "http://127.0.0.1:3100/ipcalc",
+  "input": "218.0.87.0/24",
+  "resultCards": 4,
+  "pattern": "ipv4-third-octet-/24"
+}

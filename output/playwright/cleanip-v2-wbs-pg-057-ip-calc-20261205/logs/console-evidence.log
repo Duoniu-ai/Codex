@@ -1,0 +1,21 @@
+### Result
+Total messages: 6 (Errors: 0, Warnings: 2)
+Returning 2 messages for level "warning"
+
+[WARNING] %cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. 
+      background: #f39c12;
+      border-radius: 0.5em;
+      color: white;
+      font-weight: bold;
+      padding: 2px 0.5em;
+      
+  at useLocale (app/composables/useLocale.ts)
+  at app/middleware/en-locale.global.ts
+ @ http://127.0.0.1:3100/_nuxt/@fs/home/ubuntu/IPScopes/node_modules/consola/dist/browser.mjs?v=18be8bb4:48
+[WARNING] [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. @ http://127.0.0.1:3100/_nuxt/@fs/home/ubuntu/IPScopes/node_modules/nuxt/dist/app/composables/router.js?v=18be8bb4:12
+### Page
+- Page URL: http://127.0.0.1:3100/ipcalc?cidr=114.132.152.0/24
+- Page Title: CIDR 计算：IPv4 / IPv6 网络范围与掩码 - IPScopes
+- Console: 0 errors, 2 warnings
+### Events
+- New console entries: output/playwright/final-release-gates-20261113/console-2026-12-05T13-38-16-849Z.log#L13

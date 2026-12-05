@@ -1,0 +1,69 @@
+--- /tmp/wbs-pg-057-ipcalc-before.vue	2026-12-05 21:38:35.266967237 +0800
++++ app/pages/ipcalc.vue	2026-12-05 21:32:14.800913138 +0800
+@@ -41,15 +41,15 @@
+             <div class="text-sm font-mono font-bold text-[var(--color-ink)] mt-1">{{ result.cidr }}</div>
+           </div>
+           <div class="card px-4 py-3">
+-            <div class="text-xs text-[var(--color-text)] uppercase">{{ isEn ? 'Network address' : '网络地址' }}</div>
++            <div class="text-xs text-[var(--color-text)] uppercase"></div>
+             <div class="text-sm font-mono font-bold text-[var(--color-success)] mt-1">{{ result.network }}</div>
+           </div>
+           <div class="card px-4 py-3">
+-            <div class="text-xs text-[var(--color-text)] uppercase">{{ result.family === 4 ? (isEn ? 'Broadcast address' : '广播地址') : (isEn ? 'Last address' : '末端地址') }}</div>
++            <div class="text-xs text-[var(--color-text)] uppercase"></div>
+             <div class="text-sm font-mono font-bold text-[var(--color-danger)] mt-1">{{ result.last }}</div>
+           </div>
+           <div class="card px-4 py-3">
+-            <div class="text-xs text-[var(--color-text)] uppercase">{{ isEn ? 'Total addresses' : '总地址数' }}</div>
++            <div class="text-xs text-[var(--color-text)] uppercase"></div>
+             <div class="text-sm font-bold text-[var(--color-ink)] mt-1 tabular-nums">{{ result.totalText }}</div>
+           </div>
+         </div>
+@@ -57,17 +57,18 @@
+         <div class="card overflow-hidden">
+           <div class="flex items-center gap-2 p-4 pb-3 border-b border-[var(--color-border-solid)]">
+             <i class="fa-solid fa-list text-[var(--color-brand)] text-sm" aria-hidden="true" />
+-            <h3 class="text-sm font-bold text-[var(--color-ink)]">{{ isEn ? 'Details' : '详细信息' }}</h3>
++            <h3 class="text-sm font-bold text-[var(--color-ink)]"></h3>
+           </div>
+           <table class="w-full text-sm border-collapse">
+             <tbody>
+               <tr
+                 v-for="row in rows"
+                 :key="row.label"
++                :aria-label="row.label"
+                 class="border-t border-dashed border-[var(--color-border-solid)] first:border-t-0"
+               >
+-                <td class="px-4 py-2 text-[var(--color-text)] w-[200px] text-xs">{{ row.label }}</td>
+-                <td class="px-4 py-2 font-mono text-xs text-[var(--color-ink)] break-all">{{ row.value }}</td>
++                <td class="px-3 sm:px-4 py-2 text-[var(--color-text)] w-[116px] sm:w-[200px] text-xs"></td>
++                <td class="px-3 sm:px-4 py-2 font-mono text-xs text-[var(--color-ink)] break-all">{{ row.value }}</td>
+               </tr>
+             </tbody>
+           </table>
+@@ -234,7 +235,7 @@
+ .section-tools .mb-6{margin-bottom:calc(var(--spacing) * 6)}
+ .section-tools .flex{display:flex}
+ .section-tools .grid{display:grid}
+-.section-tools .w-\[200px\]{width:200px}
++.section-tools .w-\[116px\]{width:116px}
+ .section-tools .w-full{width:100%}
+ .section-tools .border-collapse{border-collapse:collapse}
+ .section-tools .grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}
+@@ -257,6 +258,7 @@
+ .section-tools .bg-\[var\(--color-danger-bg\)\],.section-tools .bg-\[var\(--color-danger-bg\)\]\/50{background-color:var(--color-danger-bg)}
+ .section-tools .p-4{padding:calc(var(--spacing) * 4)}
+ .section-tools .p-12{padding:calc(var(--spacing) * 12)}
++.section-tools .px-3{padding-inline:calc(var(--spacing) * 3)}
+ .section-tools .px-4{padding-inline:calc(var(--spacing) * 4)}
+ .section-tools .py-2{padding-block:calc(var(--spacing) * 2)}
+ .section-tools .py-3{padding-block:calc(var(--spacing) * 3)}
+@@ -279,7 +281,7 @@
+ .section-tools .tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal,) var(--tw-slashed-zero,) var(--tw-numeric-figure,) var(--tw-numeric-spacing,) var(--tw-numeric-fraction,)}
+ .section-tools .first\:border-t-0:first-child{border-top-style:var(--tw-border-style);border-top-width:0}
+ @media (hover:hover){.section-tools .hover\:border-\[var\(--color-brand\)\]:hover{border-color:var(--color-brand)}.section-tools .hover\:text-\[var\(--color-brand\)\]:hover{color:var(--color-brand)}}
+-@media (width>=640px){.section-tools .sm\:inline-flex{display:inline-flex}.section-tools .sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.section-tools .sm\:flex-row{flex-direction:row}.section-tools .sm\:flex-wrap{flex-wrap:wrap}.section-tools .sm\:items-center{align-items:center}.section-tools .sm\:justify-center{justify-content:center}}
++@media (width>=640px){.section-tools .sm\:inline-flex{display:inline-flex}.section-tools .sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.section-tools .sm\:flex-row{flex-direction:row}.section-tools .sm\:flex-wrap{flex-wrap:wrap}.section-tools .sm\:items-center{align-items:center}.section-tools .sm\:justify-center{justify-content:center}.section-tools .sm\:px-4{padding-inline:calc(var(--spacing) * 4)}.section-tools .sm\:w-\[200px\]{width:200px}}
+ @media (width>=1024px){.section-tools .lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+ .section-tools .badge{border-radius:var(--radius-sm);white-space:nowrap;align-items:center;gap:4px;padding:4px 12px;font-size:12px;font-weight:600;line-height:14px;display:inline-flex}
+ .section-tools .card{background:var(--color-card);border:1px solid var(--color-border);border-radius:var(--radius-md);transition:border-color .2s,box-shadow .2s;box-shadow:0 1px 2px #0000000a}

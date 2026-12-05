@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "title": "CIDR 计算：IPv4 / IPv6 网络范围与掩码 - IPScopes",
+  "h1": "IP / CIDR 计算器",
+  "h1Count": 1,
+  "overflow": 0,
+  "summaryLabels": [
+    "CIDR",
+    "",
+    "",
+    ""
+  ],
+  "summaryValues": [
+    "114.132.152.0/24",
+    "114.132.152.0",
+    "114.132.152.255",
+    "256"
+  ],
+  "detailTitle": "",
+  "rows": 11,
+  "labelCell": {
+    "width": "200px",
+    "padding": "8px 16px"
+  },
+  "input": {
+    "value": "114.132.152.0/24",
+    "fontSize": "14px",
+    "disabled": false
+  },
+  "order": [
+    "input",
+    "summary",
+    "detail"
+  ],
+  "page": {
+    "scrollWidth": 1440,
+    "scrollHeight": 1874,
+    "clientWidth": 1440
+  },
+  "screenshotsExpected": true
+}

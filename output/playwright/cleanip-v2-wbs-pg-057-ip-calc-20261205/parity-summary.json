@@ -1,0 +1,126 @@
+{
+  "task": "WBS-PG-057",
+  "status": "PASS",
+  "rows": [
+    {
+      "width": 1440,
+      "h1": true,
+      "overflow": true,
+      "summaryLabels": true,
+      "summaryValues": true,
+      "detailTitle": true,
+      "rowCount": true,
+      "fieldLabelsEmpty": true,
+      "cellWidth": true,
+      "cellPadding": true,
+      "inputFont": "14px",
+      "page": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 1874
+      },
+      "screenshot": "after/ipcalc-1440.png",
+      "reference": "reference/ip-calc-1440.png"
+    },
+    {
+      "width": 1280,
+      "h1": true,
+      "overflow": true,
+      "summaryLabels": true,
+      "summaryValues": true,
+      "detailTitle": true,
+      "rowCount": true,
+      "fieldLabelsEmpty": true,
+      "cellWidth": true,
+      "cellPadding": true,
+      "inputFont": "14px",
+      "page": {
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "scrollHeight": 1867
+      },
+      "screenshot": "after/ipcalc-1280.png",
+      "reference": "reference/ip-calc-1280.png"
+    },
+    {
+      "width": 1024,
+      "h1": true,
+      "overflow": true,
+      "summaryLabels": true,
+      "summaryValues": true,
+      "detailTitle": true,
+      "rowCount": true,
+      "fieldLabelsEmpty": true,
+      "cellWidth": true,
+      "cellPadding": true,
+      "inputFont": "14px",
+      "page": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "scrollHeight": 1733
+      },
+      "screenshot": "after/ipcalc-1024.png",
+      "reference": "reference/ip-calc-1024.png"
+    },
+    {
+      "width": 768,
+      "h1": true,
+      "overflow": true,
+      "summaryLabels": true,
+      "summaryValues": true,
+      "detailTitle": true,
+      "rowCount": true,
+      "fieldLabelsEmpty": true,
+      "cellWidth": true,
+      "cellPadding": true,
+      "inputFont": "14px",
+      "page": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "scrollHeight": 2471
+      },
+      "screenshot": "after/ipcalc-768.png",
+      "reference": "reference/ip-calc-768.png"
+    },
+    {
+      "width": 390,
+      "h1": true,
+      "overflow": true,
+      "summaryLabels": true,
+      "summaryValues": true,
+      "detailTitle": true,
+      "rowCount": true,
+      "fieldLabelsEmpty": true,
+      "cellWidth": true,
+      "cellPadding": true,
+      "inputFont": "16px",
+      "page": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 2394
+      },
+      "screenshot": "after/ipcalc-390.png",
+      "reference": "reference/ip-calc-390.png"
+    },
+    {
+      "width": 320,
+      "h1": true,
+      "overflow": true,
+      "summaryLabels": true,
+      "summaryValues": true,
+      "detailTitle": true,
+      "rowCount": true,
+      "fieldLabelsEmpty": true,
+      "cellWidth": true,
+      "cellPadding": true,
+      "inputFont": "16px",
+      "page": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "scrollHeight": 2472
+      },
+      "screenshot": "after/ipcalc-320.png",
+      "reference": "reference/ip-calc-320.png"
+    }
+  ]
+}

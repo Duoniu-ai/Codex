@@ -1,0 +1,49 @@
+{
+  "viewport": {
+    "width": 1024,
+    "height": 900
+  },
+  "h1": [
+    "IP / CIDR 计算器"
+  ],
+  "overflow": 0,
+  "summary": {
+    "count": 4,
+    "labels": [
+      "CIDR",
+      "",
+      "",
+      ""
+    ],
+    "values": [
+      "114.132.152.0/24",
+      "114.132.152.0",
+      "114.132.152.255",
+      "256"
+    ]
+  },
+  "detail": {
+    "title": "",
+    "headerHeight": 43
+  },
+  "table": {
+    "rows": 11,
+    "labelTexts": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "firstCell": {
+      "width": "200px",
+      "padding": "8px 16px"
+    }
+  }
+}
