@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-05T10:56:58.735Z",
+  "localBase": "http://127.0.0.1:3001",
+  "sourceCommit": "dffc3282ea014519133f73aa945e7c6ae8bb6045",
+  "remote3912": {
+    "reachable": false,
+    "error": "The operation was aborted due to timeout"
+  },
+  "database": {
+    "status": {
+      "ok": true,
+      "overall": "operational",
+      "history": {
+        "key": "history",
+        "label": "评分历史 / 数据落库（IPAtlas）",
+        "group": "数据层",
+        "checkedAt": "2026-12-05T10:56:51.039Z",
+        "status": "operational",
+        "latency": 9,
+        "detail": "写入能力未实测；持久化失败以结构化日志/计数观测",
+        "configured": true,
+        "reachable": true,
+        "writeCapability": "unverified"
+      }
+    },
+    "services": {
+      "ok": true,
+      "code": null,
+      "totals": {
+        "total": 51,
+        "operational": 41,
+        "degraded": 1,
+        "partial": 1,
+        "major": 0,
+        "maintenance": 1,
+        "unknown": 7,
+        "abnormal": 3
+      },
+      "collector": {
+        "default": "dev",
+        "lastSampleAt": "2026-12-05T10:56:40.878Z",
+        "lastDeterminedAt": "2026-12-05T10:56:40.878Z",
+        "staleMinutes": 0,
+        "stale": false,
+        "staleLimitMinutes": 30,
+        "freshServices": 51,
+        "staleServices": 0,
+        "missingServices": 0,
+        "determinedServices": 44,
+        "total": 51,
+        "cacheMaxAgeSeconds": 300,
+        "cacheStaleWhileRevalidateSeconds": 600,
+        "source": "各服务官方状态 API / 状态页"
+      },
+      "historyRange": {
+        "range": "90d",
+        "fromDate": "2026-09-07",
+        "toDate": "2026-12-05"
+      },
+      "historyStart": "2026-09-30",
+      "windowDays": 90,
+      "firstService": {
+        "id": "claude",
+        "state": "operational",
+        "freshness": "fresh",
+        "updatedAt": "2026-12-05T10:56:40.878Z",
+        "lastSampleCollector": "dev"
+      }
+    },
+    "ipHistory": {
+      "ok": true,
+      "ip": "8.8.8.8",
+      "timelineCount": 555,
+      "firstAt": "2026-09-30T13:35:24.844Z",
+      "lastAt": "2026-12-05T10:55:11.967Z"
+    },
+    "locationHistory": {
+      "ok": true,
+      "ip": "8.8.8.8",
+      "historyCount": 4,
+      "latest": {
+        "month": "2026-12",
+        "country": "美国",
+        "region": "California",
+        "city": "Mountain View",
+        "isp": "Google LLC",
+        "asn": 15169,
+        "lat": 37.4056,
+        "lon": -122.0775,
+        "source": "intel",
+        "observedAt": "2026-12-05T10:55:11.968Z"
+      }
+    }
+  },
+  "cloudflarePreferred": {
+    "http": 503,
+    "ok": false,
+    "available": false,
+    "reason": "snapshot_missing",
+    "generatedAt": null
+  }
+}

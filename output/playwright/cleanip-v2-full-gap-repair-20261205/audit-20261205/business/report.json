@@ -1,0 +1,383 @@
+{
+  "generatedAt": "2026-12-05T10:47:34.278Z",
+  "candidate": "http://127.0.0.1:3001",
+  "browserChannel": "chrome",
+  "viewport": "1280x900",
+  "total": 62,
+  "passed": 62,
+  "failed": 0,
+  "results": [
+    {
+      "name": "advertise form stays non-submittable before hydration",
+      "route": "/advertise",
+      "status": "PASS",
+      "durationMs": 274
+    },
+    {
+      "name": "homepage live search routes to the requested IP report",
+      "route": "/",
+      "status": "PASS",
+      "durationMs": 3468
+    },
+    {
+      "name": "advertise real statistics and application form",
+      "route": "/advertise",
+      "status": "PASS",
+      "durationMs": 3617
+    },
+    {
+      "name": "ASN page renders the real ASN section from an IP parameter",
+      "route": "/asn?ip=8.8.8.8",
+      "status": "PASS",
+      "durationMs": 2005
+    },
+    {
+      "name": "ASN graph loads real relationships and enlarged viewer",
+      "route": "/asn-graph?q=15169",
+      "status": "PASS",
+      "durationMs": 2198
+    },
+    {
+      "name": "ASN history returns real observed rows",
+      "route": "/asn-history",
+      "status": "PASS",
+      "durationMs": 2169
+    },
+    {
+      "name": "ASN detail renders and switches topology relationships",
+      "route": "/asn/15169",
+      "status": "PASS",
+      "durationMs": 2182
+    },
+    {
+      "name": "IP card studio updates the real SVG preview",
+      "route": "/card",
+      "status": "PASS",
+      "durationMs": 2113
+    },
+    {
+      "name": "combined check completes all scan stages",
+      "route": "/check",
+      "status": "PASS",
+      "durationMs": 11412
+    },
+    {
+      "name": "Claude environment probe keeps explicit coverage state",
+      "route": "/claude",
+      "status": "PASS",
+      "durationMs": 2932
+    },
+    {
+      "name": "Claude status history range can be switched",
+      "route": "/claude/status",
+      "status": "PASS",
+      "durationMs": 2007
+    },
+    {
+      "name": "Cloudflare scoring runs against current browser data",
+      "route": "/cloudflare",
+      "status": "PASS",
+      "durationMs": 5009
+    },
+    {
+      "name": "DNS record search executes a real lookup",
+      "route": "/dns/example.com",
+      "status": "PASS",
+      "durationMs": 2088
+    },
+    {
+      "name": "domain intelligence renders real DNS and RDAP sections",
+      "route": "/domain/example.com",
+      "status": "PASS",
+      "durationMs": 2042
+    },
+    {
+      "name": "FAQ master accordion interaction works",
+      "route": "/faq",
+      "status": "PASS",
+      "durationMs": 1723
+    },
+    {
+      "name": "feedback form validates and uses public API data",
+      "route": "/feedback",
+      "status": "PASS",
+      "durationMs": 1956
+    },
+    {
+      "name": "fingerprint scan returns eight honest dimensions",
+      "route": "/fingerprint",
+      "status": "PASS",
+      "durationMs": 3786
+    },
+    {
+      "name": "Geo page traces the live IP profile and multi-source data",
+      "route": "/geo",
+      "status": "PASS",
+      "durationMs": 1965
+    },
+    {
+      "name": "request headers can be copied as JSON",
+      "route": "/headers",
+      "status": "PASS",
+      "durationMs": 2031
+    },
+    {
+      "name": "IP calculator computes network and host bounds",
+      "route": "/ipcalc",
+      "status": "PASS",
+      "durationMs": 2023
+    },
+    {
+      "name": "leak detector produces measured or explicit unknown rows",
+      "route": "/ipleak",
+      "status": "PASS",
+      "durationMs": 2007
+    },
+    {
+      "name": "my-ip resolves the current public exit and copy control",
+      "route": "/myip",
+      "status": "PASS",
+      "durationMs": 2026
+    },
+    {
+      "name": "IPv6 detector resolves both current address families",
+      "route": "/ipv6",
+      "status": "PASS",
+      "durationMs": 1921
+    },
+    {
+      "name": "nearby visitor scopes trigger real API-backed filters",
+      "route": "/nearby",
+      "status": "PASS",
+      "durationMs": 2938
+    },
+    {
+      "name": "network check loads a queryable target and its real tool panels",
+      "route": "/netcheck?target=1.1.1.1",
+      "status": "PASS",
+      "durationMs": 1986
+    },
+    {
+      "name": "openai page reruns the live profile probe",
+      "route": "/openai",
+      "status": "PASS",
+      "durationMs": 2113
+    },
+    {
+      "name": "outbound runner exposes probes and editable custom targets",
+      "route": "/outbound",
+      "status": "PASS",
+      "durationMs": 44364
+    },
+    {
+      "name": "Pulse range and event filters are interactive",
+      "route": "/pulse",
+      "status": "PASS",
+      "durationMs": 4061
+    },
+    {
+      "name": "rank switches ranking dimensions and windows using real data",
+      "route": "/rank",
+      "status": "PASS",
+      "durationMs": 2048
+    },
+    {
+      "name": "standalone top page switches its own ranking controls",
+      "route": "/top",
+      "status": "PASS",
+      "durationMs": 2571
+    },
+    {
+      "name": "reverse domains page filters the real response",
+      "route": "/rdomains/8.8.8.8",
+      "status": "PASS",
+      "durationMs": 2453
+    },
+    {
+      "name": "route tool queries the real route endpoint",
+      "route": "/route/1.1.1.1",
+      "status": "PASS",
+      "durationMs": 3895
+    },
+    {
+      "name": "sources category filter narrows the live registry",
+      "route": "/sources",
+      "status": "PASS",
+      "durationMs": 2296
+    },
+    {
+      "name": "spam reputation query returns results or honest error",
+      "route": "/spamtest",
+      "status": "PASS",
+      "durationMs": 2145
+    },
+    {
+      "name": "speedtest renders explicit preferred-IP degradation",
+      "route": "/speedtest",
+      "status": "PASS",
+      "durationMs": 2037
+    },
+    {
+      "name": "status center filters services and opens service history",
+      "route": "/status",
+      "status": "PASS",
+      "durationMs": 3115
+    },
+    {
+      "name": "tools directory routes a universal lookup to the IP result",
+      "route": "/tools",
+      "status": "PASS",
+      "durationMs": 2017
+    },
+    {
+      "name": "trace tool switches real table and map views",
+      "route": "/trace/1.1.1.1",
+      "status": "PASS",
+      "durationMs": 2429
+    },
+    {
+      "name": "UA parser loads, clears and restores the browser UA",
+      "route": "/uaparser",
+      "status": "PASS",
+      "durationMs": 1959
+    },
+    {
+      "name": "wall composer validates live input without fake submission",
+      "route": "/wall",
+      "status": "PASS",
+      "durationMs": 1870
+    },
+    {
+      "name": "WHOIS dynamic route loads RDAP tabs and query controls",
+      "route": "/whois/example.com",
+      "status": "PASS",
+      "durationMs": 2042
+    },
+    {
+      "name": "BGP prefix query returns a routing surface",
+      "route": "/bgp/15169",
+      "status": "PASS",
+      "durationMs": 1961
+    },
+    {
+      "name": "CIDR route computes a real prefix",
+      "route": "/cidr/8.8.8.0/24",
+      "status": "PASS",
+      "durationMs": 1903
+    },
+    {
+      "name": "scoring reference exposes no fabricated runtime values",
+      "route": "/scoring",
+      "status": "PASS",
+      "durationMs": 1661
+    },
+    {
+      "name": "IP detail exposes live intelligence and copyable address",
+      "route": "/8.8.8.8",
+      "status": "PASS",
+      "durationMs": 1734
+    },
+    {
+      "name": "assessment detail sections remain expandable",
+      "route": "/assessment?ip=8.8.8.8",
+      "status": "PASS",
+      "durationMs": 1833
+    },
+    {
+      "name": "/aliexpress platform check",
+      "route": "/aliexpress",
+      "status": "PASS",
+      "durationMs": 2503
+    },
+    {
+      "name": "/amazon platform check",
+      "route": "/amazon",
+      "status": "PASS",
+      "durationMs": 2272
+    },
+    {
+      "name": "/codex platform check",
+      "route": "/codex",
+      "status": "PASS",
+      "durationMs": 2292
+    },
+    {
+      "name": "/ebay platform check",
+      "route": "/ebay",
+      "status": "PASS",
+      "durationMs": 2254
+    },
+    {
+      "name": "/facebook platform check",
+      "route": "/facebook",
+      "status": "PASS",
+      "durationMs": 3059
+    },
+    {
+      "name": "/gemini platform check",
+      "route": "/gemini",
+      "status": "PASS",
+      "durationMs": 2504
+    },
+    {
+      "name": "/lazada platform check",
+      "route": "/lazada",
+      "status": "PASS",
+      "durationMs": 2624
+    },
+    {
+      "name": "/shopee platform check",
+      "route": "/shopee",
+      "status": "PASS",
+      "durationMs": 2428
+    },
+    {
+      "name": "/temu platform check",
+      "route": "/temu",
+      "status": "PASS",
+      "durationMs": 2324
+    },
+    {
+      "name": "/tiktok platform check",
+      "route": "/tiktok",
+      "status": "PASS",
+      "durationMs": 2389
+    },
+    {
+      "name": "/browser-tools/clientrects browser data surface",
+      "route": "/browser-tools/clientrects",
+      "status": "PASS",
+      "durationMs": 2007
+    },
+    {
+      "name": "/browser-tools/content-filters browser data surface",
+      "route": "/browser-tools/content-filters",
+      "status": "PASS",
+      "durationMs": 2030
+    },
+    {
+      "name": "/browser-tools/css browser data surface",
+      "route": "/browser-tools/css",
+      "status": "PASS",
+      "durationMs": 1955
+    },
+    {
+      "name": "/browser-tools/extensions browser data surface",
+      "route": "/browser-tools/extensions",
+      "status": "PASS",
+      "durationMs": 1972
+    },
+    {
+      "name": "/browser-tools/geolocation browser data surface",
+      "route": "/browser-tools/geolocation",
+      "status": "PASS",
+      "durationMs": 1968
+    },
+    {
+      "name": "/browser-tools/http2 browser data surface",
+      "route": "/browser-tools/http2",
+      "status": "PASS",
+      "durationMs": 1999
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-05T10:59:52.159Z",
+  "buildId": "176163a9-681f-4f6a-9886-e5c77b0df2b2",
+  "buildTimestamp": 1796468250964,
+  "sourceCommit": "dffc3282ea014519133f73aa945e7c6ae8bb6045",
+  "files": 2266,
+  "outputBytes": 65016683,
+  "outputPath": "/home/ubuntu/worktrees/cleanip-v2-full-site-acceptance-20261205/ipscopes/.output",
+  "command": "npm run build:nuxt",
+  "result": "PASS",
+  "smoke": {
+    "base": "http://127.0.0.1:3942",
+    "routes": [
+      "/",
+      "/traffic",
+      "/network",
+      "/en/visitors",
+      "/advertise",
+      "/8.8.8.8",
+      "/assessment?ip=8.8.8.8",
+      "/status",
+      "/about",
+      "/ai",
+      "/browser-tools/http2"
+    ],
+    "allHttp200": true
+  },
+  "deployment3912": "BLOCKED_NETWORK",
+  "productionBuildId": "58baab18-0670-4671-af1b-289868c89543"
+}

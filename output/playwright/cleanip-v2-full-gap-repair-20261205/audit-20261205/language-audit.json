@@ -1,0 +1,519 @@
+{
+  "generatedAt": "2026-12-05T10:55:50.304Z",
+  "base": "http://127.0.0.1:3001",
+  "total": 84,
+  "passed": 84,
+  "failed": 0,
+  "visitors": {
+    "zhRoute": "/visitors",
+    "enRoute": "/en/visitors",
+    "status": 200,
+    "finalUrl": "http://127.0.0.1:3001/en/visitors"
+  },
+  "results": [
+    {
+      "zhRoute": "/",
+      "enRoute": "/en",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en"
+    },
+    {
+      "zhRoute": "/1.1.1.1",
+      "enRoute": "/en/1.1.1.1",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/1.1.1.1"
+    },
+    {
+      "zhRoute": "/8.8.8.8",
+      "enRoute": "/en/8.8.8.8",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/8.8.8.8"
+    },
+    {
+      "zhRoute": "/about",
+      "enRoute": "/en/about",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/about"
+    },
+    {
+      "zhRoute": "/advertise",
+      "enRoute": "/en/advertise",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/advertise"
+    },
+    {
+      "zhRoute": "/ai",
+      "enRoute": "/en/ai",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/ai"
+    },
+    {
+      "zhRoute": "/aliexpress",
+      "enRoute": "/en/aliexpress",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/aliexpress"
+    },
+    {
+      "zhRoute": "/amazon",
+      "enRoute": "/en/amazon",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/amazon"
+    },
+    {
+      "zhRoute": "/asn",
+      "enRoute": "/en/asn",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/asn"
+    },
+    {
+      "zhRoute": "/asn-graph",
+      "enRoute": "/en/asn-graph",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/asn/graph"
+    },
+    {
+      "zhRoute": "/asn-history",
+      "enRoute": "/en/asn-history",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/asn/history"
+    },
+    {
+      "zhRoute": "/asn/15169",
+      "enRoute": "/en/asn/15169",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/AS15169"
+    },
+    {
+      "zhRoute": "/asn/4134",
+      "enRoute": "/en/asn/4134",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/AS4134"
+    },
+    {
+      "zhRoute": "/assessment",
+      "enRoute": "/en/assessment",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/assessment"
+    },
+    {
+      "zhRoute": "/assessment?ip=8.8.8.8",
+      "enRoute": "/en/assessment?ip=8.8.8.8",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/assessment?ip=8.8.8.8"
+    },
+    {
+      "zhRoute": "/browser-tools",
+      "enRoute": "/en/browser-tools",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools"
+    },
+    {
+      "zhRoute": "/browser-tools/clientrects",
+      "enRoute": "/en/browser-tools/clientrects",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools/clientrects"
+    },
+    {
+      "zhRoute": "/browser-tools/content-filters",
+      "enRoute": "/en/browser-tools/content-filters",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools/content-filters"
+    },
+    {
+      "zhRoute": "/browser-tools/css",
+      "enRoute": "/en/browser-tools/css",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools/css"
+    },
+    {
+      "zhRoute": "/browser-tools/extensions",
+      "enRoute": "/en/browser-tools/extensions",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools/extensions"
+    },
+    {
+      "zhRoute": "/browser-tools/geolocation",
+      "enRoute": "/en/browser-tools/geolocation",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools/geolocation"
+    },
+    {
+      "zhRoute": "/browser-tools/http2",
+      "enRoute": "/en/browser-tools/http2",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/browser-tools/http2"
+    },
+    {
+      "zhRoute": "/card",
+      "enRoute": "/en/card",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/card"
+    },
+    {
+      "zhRoute": "/changelog",
+      "enRoute": "/en/changelog",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/changelog"
+    },
+    {
+      "zhRoute": "/check",
+      "enRoute": "/en/check",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/check"
+    },
+    {
+      "zhRoute": "/claude",
+      "enRoute": "/en/claude",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude"
+    },
+    {
+      "zhRoute": "/claude/china",
+      "enRoute": "/en/claude/china",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/china"
+    },
+    {
+      "zhRoute": "/claude/claudecode",
+      "enRoute": "/en/claude/claudecode",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/claudecode"
+    },
+    {
+      "zhRoute": "/claude/errors",
+      "enRoute": "/en/claude/errors",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/errors"
+    },
+    {
+      "zhRoute": "/claude/identity",
+      "enRoute": "/en/claude/identity",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/identity"
+    },
+    {
+      "zhRoute": "/claude/ipv6",
+      "enRoute": "/en/claude/ipv6",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/ipv6"
+    },
+    {
+      "zhRoute": "/claude/login",
+      "enRoute": "/en/claude/login",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/login"
+    },
+    {
+      "zhRoute": "/claude/site",
+      "enRoute": "/en/claude/site",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/site"
+    },
+    {
+      "zhRoute": "/claude/status",
+      "enRoute": "/en/claude/status",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/claude/status"
+    },
+    {
+      "zhRoute": "/cloudflare",
+      "enRoute": "/en/cloudflare",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/cloudflare"
+    },
+    {
+      "zhRoute": "/codex",
+      "enRoute": "/en/codex",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/codex"
+    },
+    {
+      "zhRoute": "/dns",
+      "enRoute": "/en/dns",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/dns"
+    },
+    {
+      "zhRoute": "/ebay",
+      "enRoute": "/en/ebay",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/ebay"
+    },
+    {
+      "zhRoute": "/facebook",
+      "enRoute": "/en/facebook",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/facebook"
+    },
+    {
+      "zhRoute": "/faq",
+      "enRoute": "/en/faq",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/faq"
+    },
+    {
+      "zhRoute": "/feedback",
+      "enRoute": "/en/feedback",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/feedback"
+    },
+    {
+      "zhRoute": "/fingerprint",
+      "enRoute": "/en/fingerprint",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/fingerprint"
+    },
+    {
+      "zhRoute": "/gemini",
+      "enRoute": "/en/gemini",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/gemini"
+    },
+    {
+      "zhRoute": "/geo",
+      "enRoute": "/en/geo",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/geo"
+    },
+    {
+      "zhRoute": "/headers",
+      "enRoute": "/en/headers",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/headers"
+    },
+    {
+      "zhRoute": "/ip-calc",
+      "enRoute": "/en/ip-calc",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/ipcalc"
+    },
+    {
+      "zhRoute": "/ip-leak",
+      "enRoute": "/en/ip-leak",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/ipleak"
+    },
+    {
+      "zhRoute": "/ip-types",
+      "enRoute": "/en/ip-types",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/iptypes"
+    },
+    {
+      "zhRoute": "/ipv6",
+      "enRoute": "/en/ipv6",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/ipv6"
+    },
+    {
+      "zhRoute": "/knowledge",
+      "enRoute": "/en/knowledge",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge"
+    },
+    {
+      "zhRoute": "/knowledge/bgp-asn-routing-explained",
+      "enRoute": "/en/knowledge/bgp-asn-routing-explained",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/bgp-asn-routing-explained"
+    },
+    {
+      "zhRoute": "/knowledge/dns-resolution-walkthrough",
+      "enRoute": "/en/knowledge/dns-resolution-walkthrough",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/dns-resolution-walkthrough"
+    },
+    {
+      "zhRoute": "/knowledge/how-to-find-my-public-ip",
+      "enRoute": "/en/knowledge/how-to-find-my-public-ip",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/how-to-find-my-public-ip"
+    },
+    {
+      "zhRoute": "/knowledge/ipv6-complete-guide",
+      "enRoute": "/en/knowledge/ipv6-complete-guide",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/ipv6-complete-guide"
+    },
+    {
+      "zhRoute": "/knowledge/native-ip-vs-broadcast-ip",
+      "enRoute": "/en/knowledge/native-ip-vs-broadcast-ip",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/native-ip-vs-broadcast-ip"
+    },
+    {
+      "zhRoute": "/knowledge/private-ip-and-gateway",
+      "enRoute": "/en/knowledge/private-ip-and-gateway",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/private-ip-and-gateway"
+    },
+    {
+      "zhRoute": "/knowledge/public-dns-resolvers",
+      "enRoute": "/en/knowledge/public-dns-resolvers",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/public-dns-resolvers"
+    },
+    {
+      "zhRoute": "/knowledge/vpn-tracing-and-anti-tracking",
+      "enRoute": "/en/knowledge/vpn-tracing-and-anti-tracking",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/vpn-tracing-and-anti-tracking"
+    },
+    {
+      "zhRoute": "/knowledge/why-13-root-nameservers",
+      "enRoute": "/en/knowledge/why-13-root-nameservers",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/why-13-root-nameservers"
+    },
+    {
+      "zhRoute": "/knowledge/why-ai-tools-ban-your-ip",
+      "enRoute": "/en/knowledge/why-ai-tools-ban-your-ip",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/why-ai-tools-ban-your-ip"
+    },
+    {
+      "zhRoute": "/knowledge/why-some-ips-have-no-asn",
+      "enRoute": "/en/knowledge/why-some-ips-have-no-asn",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/knowledge/why-some-ips-have-no-asn"
+    },
+    {
+      "zhRoute": "/lazada",
+      "enRoute": "/en/lazada",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/lazada"
+    },
+    {
+      "zhRoute": "/leak/guide",
+      "enRoute": "/en/leak/guide",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/leak/guide"
+    },
+    {
+      "zhRoute": "/my-ip",
+      "enRoute": "/en/my-ip",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/myip"
+    },
+    {
+      "zhRoute": "/net-check",
+      "enRoute": "/en/net-check",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/netcheck"
+    },
+    {
+      "zhRoute": "/network",
+      "enRoute": "/en/network",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/network"
+    },
+    {
+      "zhRoute": "/openai",
+      "enRoute": "/en/openai",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/openai"
+    },
+    {
+      "zhRoute": "/outbound",
+      "enRoute": "/en/outbound",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/outbound"
+    },
+    {
+      "zhRoute": "/partners",
+      "enRoute": "/en/partners",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/partners"
+    },
+    {
+      "zhRoute": "/privacy",
+      "enRoute": "/en/privacy",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/privacy"
+    },
+    {
+      "zhRoute": "/scoring",
+      "enRoute": "/en/scoring",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/scoring"
+    },
+    {
+      "zhRoute": "/shopee",
+      "enRoute": "/en/shopee",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/shopee"
+    },
+    {
+      "zhRoute": "/spam-test",
+      "enRoute": "/en/spam-test",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/spamtest"
+    },
+    {
+      "zhRoute": "/speedtest",
+      "enRoute": "/en/speedtest",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/speedtest"
+    },
+    {
+      "zhRoute": "/status",
+      "enRoute": "/en/status",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/status"
+    },
+    {
+      "zhRoute": "/temu",
+      "enRoute": "/en/temu",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/temu"
+    },
+    {
+      "zhRoute": "/terms",
+      "enRoute": "/en/terms",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/terms"
+    },
+    {
+      "zhRoute": "/tiktok",
+      "enRoute": "/en/tiktok",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/tiktok"
+    },
+    {
+      "zhRoute": "/tools",
+      "enRoute": "/en/tools",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/tools"
+    },
+    {
+      "zhRoute": "/top",
+      "enRoute": "/en/top",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/top"
+    },
+    {
+      "zhRoute": "/traffic",
+      "enRoute": "/en/traffic",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/traffic"
+    },
+    {
+      "zhRoute": "/ua-parser",
+      "enRoute": "/en/ua-parser",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/uaparser"
+    },
+    {
+      "zhRoute": "/visitors",
+      "enRoute": "/en/visitors",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/visitors"
+    },
+    {
+      "zhRoute": "/whois",
+      "enRoute": "/en/whois",
+      "status": 200,
+      "finalUrl": "http://127.0.0.1:3001/en/whois"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "generatedAt": "2026-12-05T10:24:26.840Z",
+  "base": "http://127.0.0.1:3001",
+  "checks": [
+    {
+      "name": "about returns 200",
+      "ok": true,
+      "detail": 200
+    },
+    {
+      "name": "about h1 is present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "about uses native renderer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "navigation dropdown opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "faq returns 200",
+      "ok": true,
+      "detail": 200
+    },
+    {
+      "name": "faq accordion toggles",
+      "ok": true,
+      "detail": "false -> true"
+    },
+    {
+      "name": "faq answer becomes visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "knowledge article returns 200",
+      "ok": true,
+      "detail": 200
+    },
+    {
+      "name": "knowledge article keeps its h1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "knowledge article contains article body",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "traffic returns 200",
+      "ok": true,
+      "detail": 200
+    },
+    {
+      "name": "traffic has the master h1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "traffic renders measured query totals",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "traffic range controls are present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "traffic range control reloads the matching real range",
+      "ok": true,
+      "detail": "http://127.0.0.1:3001/traffic?range=d90"
+    },
+    {
+      "name": "network returns 200",
+      "ok": true,
+      "detail": 200
+    },
+    {
+      "name": "network keeps its own page identity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "network keeps the map module",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "network live data replaces skeleton modules",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "amazon returns 200",
+      "ok": true,
+      "detail": 200
+    },
+    {
+      "name": "amazon keeps one dynamic page h1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "amazon keeps its working detection action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "amazon restores the master explanatory modules",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/about 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/ai 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/changelog 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/china 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/claudecode 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/errors 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/identity 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/ipv6 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/login 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/site 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/faq 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/ip-types 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/bgp-asn-routing-explained 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/dns-resolution-walkthrough 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/how-to-find-my-public-ip 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/ipv6-complete-guide 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/native-ip-vs-broadcast-ip 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/private-ip-and-gateway 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/public-dns-resolvers 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/vpn-tracing-and-anti-tracking 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/why-13-root-nameservers 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/why-ai-tools-ban-your-ip 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/why-some-ips-have-no-asn 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/leak/guide 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/partners 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/privacy 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/scoring 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/terms 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/traffic 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/network 390px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/about 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/ai 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/changelog 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/china 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/claudecode 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/errors 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/identity 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/ipv6 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/login 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/claude/site 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/faq 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/ip-types 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/bgp-asn-routing-explained 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/dns-resolution-walkthrough 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/how-to-find-my-public-ip 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/ipv6-complete-guide 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/native-ip-vs-broadcast-ip 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/private-ip-and-gateway 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/public-dns-resolvers 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/vpn-tracing-and-anti-tracking 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/why-13-root-nameservers 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/why-ai-tools-ban-your-ip 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/knowledge/why-some-ips-have-no-asn 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/leak/guide 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/partners 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/privacy 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/scoring 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/terms 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/traffic 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "/network 1280px status/h1/overflow",
+      "ok": true,
+      "detail": "200 h1=1 overflow=false"
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "pageErrors": []
+}
