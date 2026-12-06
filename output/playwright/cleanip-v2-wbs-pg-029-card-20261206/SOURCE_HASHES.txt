@@ -6,5 +6,3 @@ bccb050e32a0880def489906090f6d2115b0f235eae0bf1e34de5bfa3af82b88  server/utils/c
 bf2a8954fcb1bc0e7f90fbb48f368cb08a61ab9877e8246c22f171e444270d70  shared/constants/card.ts
 0b7d16cda491d965d2e9dc8b5a234ece1330cd586dbed310a41dddd88c4576a8  scripts/ui/verify-wbs-pg-029-card.mjs
 fadb95d4384faa18d6ec62013ec7ee52684874b03c4685cfc5738c9ba15bd60d  tests/wbs-pg-029-card-upgrade.test.ts
-ea46b374a537a748e4ba76b707f0a7be38a6856c5ba5738985374e383e2e35e8  tasks/current.md
-b3d31f408aa49414490eb61b96b627b17d32410beb4cf2505d13a2b69e76fe19  PROJECT_STATE.md
