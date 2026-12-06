@@ -1,0 +1,67 @@
+{
+  "task": "WBS-PG-029",
+  "sourceHead": "dffc3282ea014519133f73aa945e7c6ae8bb6045",
+  "fields": [
+    {
+      "field": "variant",
+      "status": "SUPPORTED",
+      "detail": "report, card, banner and badge are parsed and rendered."
+    },
+    {
+      "field": "theme",
+      "status": "SUPPORTED",
+      "detail": "All 44 public theme IDs render their declared palette, gradient, texture, frame, radius, font and glow properties."
+    },
+    {
+      "field": "width",
+      "status": "SUPPORTED",
+      "detail": "240, 360, 480, 560 and 720 are accepted; height is derived from the selected layout."
+    },
+    {
+      "field": "lang",
+      "status": "SUPPORTED",
+      "detail": "zh, zh-TW and en are parsed, labelled and rendered; zh-TW accepts the case-insensitive zh-tw input while the canonical output uses zh-TW."
+    },
+    {
+      "field": "ip",
+      "status": "SUPPORTED",
+      "detail": "Optional fixed IPv4 or IPv6; omitted means the requesting visitor IP."
+    },
+    {
+      "field": "uiLang",
+      "status": "PARTIALLY_SUPPORTED",
+      "detail": "Only localizes /api/card/view reasons and categories. It is not part of the SVG route or embed URL contract."
+    },
+    {
+      "field": "readable-style-code",
+      "status": "SUPPORTED",
+      "detail": "Canonical long form is layout-theme-width-lang, including zh-TW."
+    },
+    {
+      "field": "RHEK-four-character-code",
+      "status": "UNSUPPORTED",
+      "detail": "No mapping or compatibility implementation exists; the page labels the current long format and does not claim four-character support."
+    },
+    {
+      "field": "stamps",
+      "status": "UNSUPPORTED",
+      "detail": "No request parameter, selection algorithm or SVG drawing implementation. The page shows a not-connected state and no inert stamp buttons."
+    },
+    {
+      "field": "demo-query",
+      "status": "UNSUPPORTED",
+      "detail": "The SVG route ignores demo; the gallery continues to use real SVG requests."
+    },
+    {
+      "field": "random-combination",
+      "status": "SUPPORTED",
+      "detail": "The page randomizes layout, theme, width and card language in the client, then regenerates the real SVG."
+    }
+  ],
+  "ownerDecisionsRequired": [
+    "Whether line stamps are decorative choices or require real line-type evidence.",
+    "How automatic stamp selection should choose a stamp from real data.",
+    "Whether legacy four-character style codes must remain compatible and, if so, their exact mapping.",
+    "Whether the gallery should use an explicit example-data mode instead of each visitor's real IP."
+  ]
+}

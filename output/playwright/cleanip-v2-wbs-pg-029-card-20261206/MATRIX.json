@@ -1,0 +1,507 @@
+{
+  "candidate": "http://127.0.0.1:3278",
+  "generatedAt": "2026-12-06T07:32:07.691Z",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "width": 1024,
+      "height": 900
+    },
+    {
+      "width": 768,
+      "height": 900
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 844
+    }
+  ],
+  "routes": [
+    "/card",
+    "/en/card"
+  ],
+  "rows": 12,
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542312342&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1017622824&are=1&cid=866647907.1796542313&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115938465~115938468~120213116~120385422~123785232~124324574~124324582~124689244&sid=1796542312&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=429",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542313892&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=587181291&are=1&cid=1766592263.1796542314&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~124324574~124324582&sid=1796542314&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fen%2Fcard&dt=IP%20info%20card%20generator%20for%20forum%20signatures%2C%20blogs%20and%20READMEs%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=307",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21h1v9267384119za208zd9267384119xf1&_p=1796542315257&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=250692930&are=1&cid=1632011578.1796542316&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1280x900&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115938465~115938469~118012008~120213116~120385422~123785232~124324574~124324582&sid=1796542315&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=371",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542316592&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=931286991&are=1&cid=981296511.1796542317&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1280x900&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~124324574~124324582&sid=1796542316&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fen%2Fcard&dt=IP%20info%20card%20generator%20for%20forum%20signatures%2C%20blogs%20and%20READMEs%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=329",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c30h2v9267384119za208zd9267384119xf1&_p=1796542317892&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1518396753&are=1&cid=1384538898.1796542318&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1024x900&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~124324574~124324582&sid=1796542318&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=354",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542319244&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1679015280&are=1&cid=1705159111.1796542320&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1024x900&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~119404696~120213116~120385422~123785233~124324574~124324582~124689245~124706730~124706738~124760743&sid=1796542319&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fen%2Fcard&dt=IP%20info%20card%20generator%20for%20forum%20signatures%2C%20blogs%20and%20READMEs%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=335",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542320480&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1505404960&are=1&cid=1416503401.1796542321&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=768x900&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115616986~115938465~115938468~119404697~119860443~120213116~120385422~124324574~124324582&sid=1796542320&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=344",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542321918&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=111847504&are=1&cid=1889846546.1796542322&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=768x900&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124324574~124324582~124334915~124689245&sid=1796542322&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fen%2Fcard&dt=IP%20info%20card%20generator%20for%20forum%20signatures%2C%20blogs%20and%20READMEs%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=305",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 46
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542323396&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=722693295&are=1&cid=618446673.1796542324&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=390x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115616985~115938466~115938468~119793974~120213116~120385422~123785234~124324574~124324582~124689245&sid=1796542323&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=330",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 34
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c30h2v9267384119za208zd9267384119xf1&_p=1796542324530&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=658950123&are=1&cid=1466621613.1796542325&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=390x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~123785234~124324574~124324582~124706730~124706738&sid=1796542324&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fen%2Fcard&dt=IP%20info%20card%20generator%20for%20forum%20signatures%2C%20blogs%20and%20READMEs%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=270",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 24
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c21v9267384119za208zd9267384119xf1&_p=1796542325575&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=852851498&are=1&cid=834789419.1796542326&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=320x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115938465~115938469~120213116~120385423~124324574~124324582&sid=1796542325&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=297",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 14
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [
+          {
+            "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c30h2v9267384119za208zd9267384119xf1&_p=1796542326696&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=645107344&are=1&cid=1672687922.1796542327&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=320x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119793974~120213116~120385422~124324574~124324582~124689246~124706730~124706738&sid=1796542326&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fen%2Fcard&dt=IP%20info%20card%20generator%20for%20forum%20signatures%2C%20blogs%20and%20READMEs%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=271",
+            "reason": "net::ERR_ABORTED"
+          }
+        ],
+        "httpErrors": [],
+        "svgRequests": 6
+      },
+      "failures": [],
+      "pass": true
+    }
+  ]
+}
