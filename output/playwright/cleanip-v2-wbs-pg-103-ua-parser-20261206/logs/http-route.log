@@ -1,0 +1,54 @@
+### /ua-parser
+HTTP/1.1 301 Moved Permanently
+location: /uaparser
+content-type: text/html
+date: Sun, 06 Dec 2026 06:06:33 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 95
+
+### /ua-parser/
+HTTP/1.1 301 Moved Permanently
+location: /uaparser
+content-type: text/html
+date: Sun, 06 Dec 2026 06:06:33 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 95
+
+### /en/ua-parser
+HTTP/1.1 301 Moved Permanently
+location: /en/uaparser
+content-type: text/html
+date: Sun, 06 Dec 2026 06:06:33 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 98
+
+### /en/ua-parser/
+HTTP/1.1 301 Moved Permanently
+location: /en/uaparser
+content-type: text/html
+date: Sun, 06 Dec 2026 06:06:33 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 98
+
+### /uaparser
+HTTP/1.1 200 OK
+content-type: text/html;charset=utf-8
+x-powered-by: Nuxt
+date: Sun, 06 Dec 2026 06:06:33 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 29154
+
+### /en/uaparser
+HTTP/1.1 200 OK
+content-type: text/html;charset=utf-8
+x-powered-by: Nuxt
+date: Sun, 06 Dec 2026 06:06:33 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 29445
+

@@ -1,0 +1,12 @@
+{
+  "matrixPass": false,
+  "functionalPass": true,
+  "languageSwitch": true,
+  "routePass": true,
+  "consoleErrors": 0,
+  "consoleWarnings": 32,
+  "pageErrors": 0,
+  "screenshots": 12,
+  "result": "FAIL"
+}
+EXIT_STATUS=1

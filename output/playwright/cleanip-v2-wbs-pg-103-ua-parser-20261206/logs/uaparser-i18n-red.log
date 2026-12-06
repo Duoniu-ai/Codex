@@ -1,0 +1,418 @@
+
+ RUN  v3.2.7 /home/ubuntu/IPScopes
+
+ ❯ tests/uaparser-url-migration.test.ts (20 tests | 1 failed) 38ms
+   ✓ UA Parser URL registry > registers /uaparser and both legacy paths with one locale-aware builder 1ms
+   ✓ UA Parser URL registry > resolves legacy /ua-parser directly to /uaparser 0ms
+   ✓ UA Parser URL registry > resolves legacy /ua-parser/ directly to /uaparser 0ms
+   ✓ UA Parser URL registry > resolves legacy /en/ua-parser directly to /en/uaparser 0ms
+   ✓ UA Parser URL registry > resolves legacy /en/ua-parser/ directly to /en/uaparser 0ms
+   ✓ UA Parser URL registry > publishes only the new page in the static whitelist and English sibling map 1ms
+   ✓ UA Parser URL registry > maps both canonical routes to the original UA Parser fixture and CSS 0ms
+   ✓ UA Parser URL registry > publishes only the new page key and routes in the V2 page manifest 1ms
+   ✓ UA Parser legacy redirects > /ua-parser returns one 301 to /uaparser 3ms
+   ✓ UA Parser legacy redirects > /ua-parser/ returns one 301 to /uaparser 1ms
+   ✓ UA Parser legacy redirects > /en/ua-parser returns one 301 to /en/uaparser 0ms
+   ✓ UA Parser legacy redirects > /en/ua-parser/ returns one 301 to /en/uaparser 0ms
+   ✓ UA Parser legacy redirects > preserves query bytes including encoded separators, empty values and special characters 1ms
+   ✓ UA Parser legacy redirects > does not intercept canonical or lookalike paths 1ms
+   ✓ UA Parser page migration boundary > keeps the full implementation at /uaparser and only a redirect shell at /ua-parser 1ms
+   ✓ UA Parser page migration boundary > contains no runtime old-route literal outside the compatibility registry 23ms
+   ✓ UA Parser page migration boundary > wires navigation, both footers, breadcrumbs and icons to the shared canonical path 0ms
+   ✓ UA Parser page migration boundary > rewrites native UA Parser links to the new canonical path 0ms
+   × WBS-PG-103 UA Parser V2 master copy parity > uses the master labels, guidance and result-field order 4ms
+     → expected '<template>\n  \n  <DetectHero\n    ba…' to contain 't(\'怎样理解系统版本：\', \'How to interpret t…'
+   ✓ WBS-PG-103 UA Parser V2 master copy parity > places guidance before summaries and the system-version warning after them 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/uaparser-url-migration.test.ts > WBS-PG-103 UA Parser V2 master copy parity > uses the master labels, guidance and result-field order
+AssertionError: expected '<template>\n  \n  <DetectHero\n    ba…' to contain 't(\'怎样理解系统版本：\', \'How to interpret t…'
+
+- Expected
++ Received
+
+- t('怎样理解系统版本：', 'How to interpret the system version:')
++ <template>
++   
++   <DetectHero
++     bare
++     root-class="page-ua-parser"
++     kicker="UA PARSER"
++     :title="seo.h1"
++     :desc="t('粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。', 'Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.')"
++     fa-icon="fa-solid fa-code"
++     tone="var(--color-purple)"
++   />
++
++   <section class="section-tools u-legacy-1e537739be" >
++     <div class="container-tools page-card">
++       <div class="mb-5">
++         <label
++           for="ua-raw-input"
++           class="block text-xs font-semibold text-[var(--color-text)] uppercase mb-2"
++         >{{ t('浏览器标识（User-Agent）', 'Browser identifier (User-Agent)') }}</label>
++         <textarea
++           id="ua-raw-input"
++           v-model="input"
++           rows="3"
++           spellcheck="false"
++           autocomplete="off"
++           class="w-full border border-[var(--color-border-solid)] bg-[var(--color-card)] px-3 py-2 font-mono text-xs focus:border-[var(--color-brand)] focus:outline-none"
++           placeholder="Mozilla/5.0 (X11; Linux x86_64) ..."
++         />
++         <div class="flex gap-2 mt-2">
++           <button
++             type="button"
++             class="badge rounded-none border border-[var(--color-brand)] bg-[var(--color-brand)] text-white"
++             @click="useMine"
++           >{{ t('读取当前浏览器标识', 'Read current browser identifier') }}</button>
++           <button
++             type="button"
++             class="badge rounded-none border border-[var(--color-border-solid)] bg-[var(--color-card)] text-[var(--color-ink-3)] hover:border-[var(--color-brand)] hover:text-[var(--color-brand)]"
++             @click="clearAll"
++           >{{ t('清空', 'Clear') }}</button>
++         </div>
++       </div>
++
++       <div v-if="!view.known" class="card p-8 text-center text-sm text-[var(--color-text)]">
++         {{ t('等待输入：粘贴 User-Agent 字符串，或读取当前浏览器标识。', 'Waiting for input: paste a User-Agent string, or read the current browser identifier.') }}
++       </div>
++
++       <div v-if="view.known" class="space-y-4">
++         <div class="card p-4 text-sm leading-relaxed text-[var(--color-text)]" data-ua-guidance>
++           <p>{{ t('这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。', 'This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.') }}</p>
++           <p class="mt-3">
++             <strong>{{ t('通常无需处理。', 'No action is usually needed.') }}</strong>
++             {{ t('只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。', 'Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.') }}
++           </p>
++         </div>
++
++         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
++           <div class="card px-4 py-3">
++             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
++               <i class="fa-solid fa-globe text-[var(--color-info)]" aria-hidden="true" />
++               <span class="sr-only">{{ t('浏览器', 'Browser') }}</span>
++             </div>
++             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
++               {{ view.browser || t('未知', 'Unknown') }}{{ view.version ? ` ${view.version}` : '' }}
++             </div>
++           </div>
++           <div class="card px-4 py-3">
++             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
++               <i class="fa-solid fa-gears text-[var(--color-purple)]" aria-hidden="true" />
++               <span class="sr-only">{{ t('内核', 'Engine') }}</span>
++             </div>
++             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
++               {{ engineName || t('未知', 'Unknown') }}{{ engineVersion ? ` ${engineVersion}` : '' }}
++             </div>
++           </div>
++           <div class="card px-4 py-3">
++             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
++               <i class="fa-solid fa-desktop text-[var(--color-warning)]" aria-hidden="true" />
++               <span class="sr-only">{{ t('操作系统', 'Operating system') }}</span>
++             </div>
++             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
++               {{ osName || t('未知', 'Unknown') }}
++               <span v-if="uaCh" class="text-[var(--color-success)]">{{ uaCh }}</span>
++               <span v-else-if="frozen" class="text-[var(--color-text-muted)] italic">{{ t('版本未知', 'Version unknown') }}</span>
++               <span v-else>{{ osVersion }}</span>
++             </div>
++             <div
++               v-if="frozen"
++               class="text-2xs text-[var(--color-warning)] mt-1 inline-flex items-center gap-1"
++               :title="frozenReason"
++             >
++               <i class="fa-solid fa-lock text-2xs" aria-hidden="true" />
++               <span>{{ t('标识中的版本可能被简化', 'The version in the identifier may have been simplified') }}</span>
++             </div>
++           </div>
++           <div class="card px-4 py-3">
++             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
++               <i class="fa-solid fa-mobile-screen text-[#0D9488]" aria-hidden="true" />
++               <span class="sr-only">{{ t('设备', 'Device') }}</span>
++             </div>
++             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
++               {{ deviceText }}
++             </div>
++           </div>
++         </div>
++
++         
++         <div
++           v-if="frozen && isMyUa"
++           class="card px-4 py-3 border border-[var(--color-warning-border)] bg-[var(--color-warning-bg)] text-xs text-[var(--color-warning)]"
++         >
++           <i class="fa-solid fa-circle-info text-[var(--color-warning)] mr-1.5" aria-hidden="true" />
++           <strong>{{ t('怎样理解系统版本', 'How to interpret the system version') }}</strong>：
++           {{ t('浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。', 'Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version.') }}
++           <span v-if="uaCh"> {{ t(`根据浏览器补充信息，系统版本可能为 ${uaCh}；这不是对设备的独立核验。`, `Browser hints suggest the system version may be ${uaCh}; this is not an independent device verification.`) }}</span>
++         </div>
++
++         <div class="card overflow-hidden">
++           <div class="flex items-center gap-2 p-4 pb-3 border-b border-[var(--color-border-solid)]">
++             <i class="fa-solid fa-list text-[var(--color-brand)] text-sm" aria-hidden="true" />
++             <h3 class="sr-only">{{ t('完整解析', 'Full parse') }}</h3>
++           </div>
++           <table class="w-full text-sm border-collapse">
++             <tbody>
++               <tr
++                 v-for="row in rows"
++                 :key="row.label"
++                 class="border-t border-dashed border-[var(--color-border-solid)] first:border-t-0"
++               >
++                 <td class="px-4 py-2 text-[var(--color-text)] w-[180px] text-xs">{{ row.label }}</td>
++                 <td class="px-4 py-2 font-mono text-xs text-[var(--color-ink)]">{{ row.value }}</td>
++               </tr>
++             </tbody>
++           </table>
++         </div>
++
++         <details class="card p-4">
++           <summary class="cursor-pointer text-sm font-semibold text-[var(--color-ink-3)]">{{ t('原始解析数据（JSON，供排查）', 'Raw parse data (JSON, for troubleshooting)') }}</summary>
++           <pre class="mt-3 text-xs font-mono text-[var(--color-ink)] overflow-x-auto">{{ rawJson }}</pre>
++         </details>
++       </div>
++     </div>
++   </section>
++
++   
++   <section class="section-tools">
++     <div class="container-tools">
++       <ToolFaq :title="t('关于 User-Agent', 'About User-Agent')">
++       <ul>
++         <li>{{ t('UA 是客户端主动声明的标识串，任何程序都可以伪装成任意 UA；因此它适合用来核对「声明是否自洽」，不适合单独作为身份判定依据。', 'A UA is a string the client declares about itself, and any program can claim to be any UA, so it is good for checking whether a claim is self-consistent and not good as identity evidence on its own.') }}</li>
++         <li>{{ t('如果 UA 声明的平台与本机 ', 'If the platform declared in the UA does not match the Sec-CH-UA-Platform sent to ') }}<NuxtLink to="/headers" class="ua-link">{{ t('请求头检查', 'header check') }}</NuxtLink>{{ t(' 中的 Sec-CH-UA-Platform 不一致，说明有人在链路里改写了 UA 或请求头。', ', something in the path rewrote the UA or the request headers.') }}</li>
++         <li>{{ t('要把 UA 与出口 IP、时区、语言放在一起评估，请使用 ', 'To judge the UA together with exit IP, timezone and language, use the ') }}<NuxtLink to="/check" class="ua-link">{{ t('综合检测', 'combined check') }}</NuxtLink>{{ t(' 或 ', ' or the ') }}<NuxtLink to="/fingerprint" class="ua-link">{{ t('浏览器指纹', 'browser fingerprint') }}</NuxtLink>{{ t('。', '.') }}</li>
++         <li>{{ t('本页只做字符串规则解析，不查询任何第三方 UA 数据库，也不做设备指纹匹配。', 'This page only applies string rules to the UA; it queries no third-party UA database and does no device fingerprint matching.') }}</li>
++       </ul>
++       </ToolFaq>
++     </div>
++   </section>
++ </template>
++
++ <script setup lang="ts">
++ definePageMeta({ layout: 'claude' })
++ import { toUaView } from '~/utils/ua-view'
++ import { useBilingualSeo } from '~/composables/useSeo'
++ import { PUBLIC_CANONICAL_PATHS } from '~~/shared/constants/public-routes'
++
++ const seo = usePageSeo('uaParser')
++ useBilingualSeo(PUBLIC_CANONICAL_PATHS.uaParser)
++ useRouteStructuredData({ type: 'WebApplication', seoKey: 'uaParser' })
++
++ const { isEn } = useLocale()
++ const t = (zh: string, en: string) => (isEn.value ? en : zh)
++
++ const input = ref('')
++
++ const view = computed(() => toUaView(input.value))
++
++
++ const engineName = computed<string>(() => {
++   const raw = view.value.raw
++   if (!raw) return ''
++   if (/Edg(?:e|A|iOS)?\//.test(raw)) return 'Blink'
++   if (/OPR\//.test(raw)) return 'Blink'
++   if (/(?:Chrome|Chromium|CriOS)\//.test(raw)) return 'Blink'
++   if (/(?:Firefox|FxiOS)\//.test(raw)) return 'Gecko'
++   if (/AppleWebKit\//.test(raw)) return 'WebKit'
++   if (/Trident\/|MSIE /.test(raw)) return 'Trident'
++   return ''
++ })
++
++ const engineVersion = computed<string>(() => {
++   const raw = view.value.raw
++   if (!raw) return ''
++   const hit = raw.match(/(?:Chrome|Chromium|HeadlessChrome|CriOS|Edg|EdgA|EdgiOS|OPR)\/([\d.]+)/)
++   if (hit && hit[1]) return hit[1]
++   const gecko = raw.match(/rv:([\d.]+)/)
++   if (gecko && gecko[1]) return gecko[1]
++   const webkit = raw.match(/AppleWebKit\/([\d.]+)/)
++   if (webkit && webkit[1]) return webkit[1]
++   return ''
++ })
++
++
++ const osParts = computed<{ name: string; version: string }>(() => {
++   const os = (view.value.os || '').trim()
++   if (!os) return { name: '', version: '' }
++   const m = os.match(/^(.+?)\s+([\d_.]+)$/)
++   if (!m || !m[1] || !m[2]) return { name: os, version: '' }
++   const name = m[1]
++     .replace(/^iPhone OS$/i, 'iOS')
++     .replace(/^CPU OS$/i, 'iOS')
++     .replace(/^Windows NT$/i, 'Windows')
++     .replace(/^CrOS$/i, 'Chrome OS')
++   return { name, version: m[2].replace(/_/g, '.') }
++ })
++ const osName = computed(() => osParts.value.name)
++ const osVersion = computed(() => osParts.value.version)
++
++ const rows = computed(() => [
++   { label: t('浏览器名称', 'Browser name'), value: view.value.browser || '—' },
++   { label: t('浏览器版本', 'Browser version'), value: view.value.version || '—' },
++   { label: t('网页渲染引擎', 'Rendering engine'), value: engineName.value || '—' },
++   { label: t('渲染引擎版本', 'Rendering engine version'), value: engineVersion.value || '—' },
++   { label: t('系统名称', 'System name'), value: osName.value || '—' },
++   { label: t('系统版本声明', 'System version declaration'), value: osVersion.value || '—' },
++   { label: t('设备厂商', 'Device vendor'), value: t('未识别到', 'Not identified') },
++   { label: t('设备型号', 'Device model'), value: t('未识别到', 'Not identified') },
++   { label: t('设备类型', 'Device type'), value: deviceText.value },
++   { label: t('处理器架构', 'CPU architecture'), value: view.value.cpuArch || '—' },
++ ])
++
++
++ const rawJson = computed(() => {
++   const v = view.value
++   const out: Record<string, unknown> = { ua: v.raw }
++   out.browser = v.browser ? { name: v.browser, version: v.version || '', major: (v.version || '').split('.')[0] } : {}
++   out.cpu = v.cpuArch ? { architecture: v.cpuArch } : {}
++   out.device = v.deviceClass ? { type: v.deviceClassEn || v.deviceClass } : {}
++   out.engine = engineName.value ? { name: engineName.value, version: engineVersion.value || '' } : {}
++   out.os = osName.value ? { name: osName.value, version: osVersion.value || '' } : {}
++   return JSON.stringify(out, null, 2)
++ })
++
++
++ const frozen = computed(() => {
++   const name = (osName.value || '').toLowerCase()
++   const ver = (osVersion.value || '').toLowerCase()
++   if (!name) return false
++   return Boolean(
++     (name.includes('mac') && (ver === '10.15.7' || ver.startsWith('10.15')))
++     || (name.includes('windows') && (ver === '10' || ver === '10.0')),
++   )
++ })
++
++
++ const frozenReason = computed(() => {
++   const name = (osName.value || '').toLowerCase()
++   if (name.includes('mac')) {
++     return t(
++       'macOS 11(Big Sur)起所有浏览器把 UA 里的系统版本统一冻结为 10.15.7,防止跨网站指纹追踪。'
++         + '你可能实际在 macOS 11/12/13/14/15/26(Tahoe)等任意版本。',
++       'Since macOS 11 (Big Sur) every browser freezes the OS version in the UA to 10.15.7 to prevent cross-site fingerprinting. '
++         + 'You may actually be on any of macOS 11/12/13/14/15/26 (Tahoe).',
++     )
++   }
++   if (name.includes('windows')) {
++     return t(
++       'Windows 10 / 11 在 UA 里都报为 NT 10.0(NT 内核版本相同),区分不出来。',
++       'Windows 10 and 11 both report NT 10.0 in the UA (same NT kernel version), so they cannot be told apart.',
++     )
++   }
++   return ''
++ })
++
++
++ const deviceText = computed(() => {
++   const cls = view.value.deviceClass || ''
++   if (!cls) return t('未识别设备类型', 'Unidentified device type')
++   return isEn.value ? (view.value.deviceClassEn || cls) : cls
++ })
++
++
++ const clientUa = ref('')
++ const isMyUa = computed(() => Boolean(clientUa.value) && input.value.trim() === clientUa.value)
++
++
++ const uaCh = ref('')
++ async function probeUaCh() {
++   if (typeof navigator === 'undefined') return
++   const data = (navigator as Navigator & {
++     userAgentData?: { getHighEntropyValues?: (h: string[]) => Promise<{ platform?: string; platformVersion?: string }> }
++   }).userAgentData
++   if (!data || typeof data.getHighEntropyValues !== 'function') return
++   try {
++     const v = await data.getHighEntropyValues(['platformVersion', 'platform'])
++     if (!v?.platformVersion) return
++     const platform = String(v.platform || '').toLowerCase()
++     const version = String(v.platformVersion)
++     if (platform.includes('mac')) uaCh.value = version
++     else if (platform.includes('windows')) {
++       const major = parseInt(version.split('.')[0] || '0', 10)
++       uaCh.value = major >= 13 ? `11 (UA-CH ${version})` : `10 (UA-CH ${version})`
++     } else uaCh.value = version
++   } catch {
++     
++   }
++ }
++
++ function useMine() {
++   if (typeof navigator !== 'undefined') {
++     clientUa.value = navigator.userAgent || ''
++     input.value = clientUa.value
++   }
++ }
++
++ function clearAll() {
++   input.value = ''
++ }
++
++ onMounted(() => {
++   useMine()
++   probeUaCh()
++ })
++ </script>
++
++
++ <style>
++ .page-ua-parser {
++   --radius-xs: 2px;
++   --radius-sm: 4px;
++   --radius-md: 8px;
++   --radius-lg: 12px;
++   --radius-xl: 12px;
++ }
++ </style>
++
++ <style scoped>
++
++ .ua-link { color: var(--du-accent); text-decoration: none; font-weight: 600; }
++
++
++
++ .badge{align-items:revert;background:revert;border-color:revert;border-radius:revert;color:revert;display:revert;flex-shrink:revert;font-size:revert;font-weight:revert;height:revert;justify-content:revert;line-height:revert;margin-right:revert;min-width:revert;padding:revert;white-space:revert}
++ .card{animation:revert;background:revert;border:revert;border-color:revert;border-radius:revert;box-shadow:revert;color:revert;margin-bottom:revert;overflow:revert;padding:revert}
++
++ .section-tools,.detect-hero{--color-info:#1d4ed8;--color-purple:#6d28d9;--color-white:#fff;--font-weight-bold:700;--font-weight-semibold:600;--radius-lg:12px;--radius-md:8px;--radius-sm:4px;--radius-xl:12px;--radius-xs:2px;--spacing:4px;--tw-border-style:solid;--tw-space-y-reverse:0}
++ .section-tools .page-card,.section-tools .page-card *,.section-tools .page-card *::before,.section-tools .page-card *::after{border-style:solid;border-width:0}
++ .section-tools .page-card :where(button,input,select,textarea){font:inherit}
++ .section-tools .mt-1{margin-top:var(--spacing)}.section-tools .mt-2{margin-top:calc(var(--spacing) * 2)}.section-tools .mt-3{margin-top:calc(var(--spacing) * 3)}.section-tools .mr-1\.5{margin-right:calc(var(--spacing) * 1.5)}.section-tools .mb-2{margin-bottom:calc(var(--spacing) * 2)}.section-tools .mb-5{margin-bottom:calc(var(--spacing) * 5)}.section-tools .block{display:block}.section-tools .flex{display:flex}.section-tools .grid{display:grid}.section-tools .inline-flex{display:inline-flex}.section-tools .w-\[180px\]{width:180px}.section-tools .w-full{width:100%}.section-tools .border-collapse{border-collapse:collapse}.section-tools .cursor-pointer{cursor:pointer}.section-tools .grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.section-tools .items-center{align-items:center}.section-tools .gap-1{gap:var(--spacing)}.section-tools .gap-2{gap:calc(var(--spacing) * 2)}.section-tools .gap-3{gap:calc(var(--spacing) * 3)}:where(.space-y-4>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc((var(--spacing) * 4) * var(--tw-space-y-reverse));margin-block-end:calc((var(--spacing) * 4) * (1 - var(--tw-space-y-reverse)))}.section-tools .overflow-hidden,.section-tools .truncate{overflow:hidden}.section-tools .overflow-x-auto{overflow-x:auto}.section-tools .rounded-none{border-radius:0}.section-tools .border{border-width:1px}.section-tools .border,.section-tools .border-2{border-style:var(--tw-border-style)}.section-tools .border-t{border-top-style:var(--tw-border-style);border-top-width:1px}.section-tools .border-b{border-bottom-style:var(--tw-border-style);border-bottom-width:1px}.section-tools .border-dashed{--tw-border-style:dashed;border-style:dashed}.section-tools .border-\[var\(--color-border-solid\)\]{border-color:var(--color-border-solid)}.section-tools .border-\[var\(--color-brand\)\],.section-tools .border-\[var\(--color-brand\)\]\/30{border-color:var(--color-brand)}.section-tools .border-\[var\(--color-warning-border\)\]{border-color:var(--color-warning-border)}.section-tools .bg-\[var\(--color-brand\)\],.section-tools .bg-\[var\(--color-brand\)\]\/5{background-color:var(--color-brand)}.section-tools .bg-\[var\(--color-card\)\]{background-color:var(--color-card)}.section-tools .bg-\[var\(--color-warning-bg\)\],.section-tools .bg-\[var\(--color-warning-bg\)\]\/50{background-color:var(--color-warning-bg)}.section-tools .p-4{padding:calc(var(--spacing) * 4)}.section-tools .px-3{padding-inline:calc(var(--spacing) * 3)}.section-tools .px-4{padding-inline:calc(var(--spacing) * 4)}.section-tools .py-2{padding-block:calc(var(--spacing) * 2)}.section-tools .py-3{padding-block:calc(var(--spacing) * 3)}.section-tools .pb-3{padding-bottom:calc(var(--spacing) * 3)}.section-tools .font-mono{font-family:var(--font-mono)}.section-tools .text-2xs{font-size:var(--text-2xs);}.section-tools .text-sm{font-size:var(--text-sm);}.section-tools .text-xs{font-size:var(--text-xs);}.section-tools .font-bold{--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold)}.section-tools .font-semibold{--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}.section-tools .text-\[\#0D9488\]{color:#0d9488}.section-tools .text-\[var\(--color-brand\)\]{color:var(--color-brand)}.section-tools .text-\[var\(--color-info\)\]{color:var(--color-info)}.section-tools .text-\[var\(--color-ink\)\]{color:var(--color-ink)}.section-tools .text-\[var\(--color-ink-3\)\]{color:var(--color-ink-3)}.section-tools .text-\[var\(--color-purple\)\]{color:var(--color-purple)}.section-tools .text-\[var\(--color-success\)\]{color:var(--color-success)}.section-tools .text-\[var\(--color-text\)\]{color:var(--color-text)}.section-tools .text-\[var\(--color-text-muted\)\]{color:var(--color-text-muted)}.section-tools .text-\[var\(--color-warning\)\]{color:var(--color-warning)}.section-tools .text-white{color:var(--color-white)}.section-tools .uppercase{text-transform:uppercase}.section-tools .italic{font-style:italic}.section-tools .focus\:outline-none:focus,.section-tools .outline-none{--tw-outline-style:none;outline-style:none}.section-tools .first\:border-t-0:first-child{border-top-style:var(--tw-border-style);border-top-width:0}@media (hover:hover){.section-tools .hover\:border-\[var\(--color-brand\)\]:hover{border-color:var(--color-brand)}.section-tools .hover\:text-\[var\(--color-brand\)\]:hover{color:var(--color-brand)}}.section-tools .focus\:border-\[var\(--color-brand\)\]:focus{border-color:var(--color-brand)}@media (width>=640px){.section-tools .sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (width>=1024px){.section-tools .lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
++ .section-tools .badge{border-radius:var(--radius-sm);white-space:nowrap;align-items:center;gap:4px;padding:4px 12px;font-size:12px;font-weight:600;line-height:14px;display:inline-flex}
++ .section-tools .card{background:var(--color-card);border:1px solid var(--color-border);border-radius:var(--radius-md);transition:border-color .2s,box-shadow .2s;box-shadow:0 1px 2px #0000000a}
++ .section-tools .card:hover{border-color:var(--color-border-hover)}
++ .section-tools{padding:64px 0}
++ .section-tools .page-card{background:var(--color-card);border:1px solid var(--color-border-solid);border-radius:var(--radius-lg);padding:28px 30px;box-shadow:0 8px 26px #0f172a0d}
++ .detect-hero+.container-tools.page-card,.detect-hero+article.container-tools.page-card{border-radius:0 0 var(--radius-lg) var(--radius-lg);border-top:0;margin-top:0;margin-bottom:48px;box-shadow:0 8px 26px #0f172a0d}
++ .detect-hero+.section-tools{padding-top:0!important}
++ .detect-hero+.section-tools>.container-tools.page-card{border-radius:0 0 var(--radius-lg) var(--radius-lg);border-top:0;box-shadow:0 8px 26px #0f172a0d}
++ .detect-hero+.section-tools>.container-tools:not(.page-card){margin-top:0}
++ .section-tools .outbound-page>.space-y-4>.card{box-shadow:none;border:0;border-radius:0;padding:0}
++ .section-tools .outbound-page>.space-y-4>.card+.card{border-top:1px solid var(--color-border-solid);margin-top:28px;padding-top:28px}
++ @media (width<=1023px){.section-tools{padding:40px 0}.section-tools .page-card{padding:22px}}
++ @media (width<=599px){.section-tools{padding:32px 0}.section-tools .page-card{padding:18px}}
++ .site-footer>.container-tools{padding-top:0;padding-bottom:0}
++ .site-footer>.container-tools{padding-top:0;padding-bottom:0}
++ .section-tools .fa-solid,.section-tools .fa-brands,.section-tools .fa-regular{line-height:1}
++ .section-tools .space-y-4>:not(:last-child){margin-bottom:16px}
++ </style>
++
+
+ ❯ tests/uaparser-url-migration.test.ts:213:18
+    211|     expect(page).toContain('通常无需处理。')
+    212|     expect(page).toContain('只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号…
+    213|     expect(page).toContain("t('怎样理解系统版本：', 'How to interpret the syste…
+       |                  ^
+    214|     expect(page).toContain('原始解析数据（JSON，供排查）')
+    215| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 19 passed (20)
+   Start at  14:02:54
+   Duration  295ms (transform 42ms, setup 0ms, collect 53ms, tests 38ms, environment 0ms, prepare 35ms)
+

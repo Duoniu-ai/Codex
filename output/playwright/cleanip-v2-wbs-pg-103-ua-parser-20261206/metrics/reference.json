@@ -1,0 +1,251 @@
+{
+  "referenceUrl": "http://127.0.0.1:8941/ua-parser.html",
+  "records": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "screenshot": "reference/reference-1440.png",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "state": {
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "inputLabel": "浏览器标识（User-Agent）",
+        "buttons": [
+          "读取当前浏览器标识",
+          "清空"
+        ],
+        "explanation": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+        "summaryCardCount": 4,
+        "warningText": "怎样理解系统版本：浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "rawJsonTitle": "原始解析数据（JSON，供排查）",
+        "rowLabels": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "dimensions": {
+          "bodyScrollWidth": 1440,
+          "documentScrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2343
+        }
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 1000
+      },
+      "status": 200,
+      "screenshot": "reference/reference-1280.png",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "state": {
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "inputLabel": "浏览器标识（User-Agent）",
+        "buttons": [
+          "读取当前浏览器标识",
+          "清空"
+        ],
+        "explanation": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+        "summaryCardCount": 4,
+        "warningText": "怎样理解系统版本：浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "rawJsonTitle": "原始解析数据（JSON，供排查）",
+        "rowLabels": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2334
+        }
+      }
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "status": 200,
+      "screenshot": "reference/reference-1024.png",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "state": {
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "inputLabel": "浏览器标识（User-Agent）",
+        "buttons": [
+          "读取当前浏览器标识",
+          "清空"
+        ],
+        "explanation": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+        "summaryCardCount": 4,
+        "warningText": "怎样理解系统版本：浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "rawJsonTitle": "原始解析数据（JSON，供排查）",
+        "rowLabels": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "dimensions": {
+          "bodyScrollWidth": 1024,
+          "documentScrollWidth": 1024,
+          "clientWidth": 1024,
+          "scrollHeight": 2339
+        }
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "status": 200,
+      "screenshot": "reference/reference-768.png",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "state": {
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "inputLabel": "浏览器标识（User-Agent）",
+        "buttons": [
+          "读取当前浏览器标识",
+          "清空"
+        ],
+        "explanation": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+        "summaryCardCount": 4,
+        "warningText": "怎样理解系统版本：浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "rawJsonTitle": "原始解析数据（JSON，供排查）",
+        "rowLabels": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "dimensions": {
+          "bodyScrollWidth": 768,
+          "documentScrollWidth": 768,
+          "clientWidth": 768,
+          "scrollHeight": 3474
+        }
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "screenshot": "reference/reference-390.png",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "state": {
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "inputLabel": "浏览器标识（User-Agent）",
+        "buttons": [
+          "读取当前浏览器标识",
+          "清空"
+        ],
+        "explanation": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+        "summaryCardCount": 4,
+        "warningText": "怎样理解系统版本：浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "rawJsonTitle": "原始解析数据（JSON，供排查）",
+        "rowLabels": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "dimensions": {
+          "bodyScrollWidth": 390,
+          "documentScrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3449
+        }
+      }
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 800
+      },
+      "status": 200,
+      "screenshot": "reference/reference-320.png",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "state": {
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "inputLabel": "浏览器标识（User-Agent）",
+        "buttons": [
+          "读取当前浏览器标识",
+          "清空"
+        ],
+        "explanation": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+        "summaryCardCount": 4,
+        "warningText": "怎样理解系统版本：浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "rawJsonTitle": "原始解析数据（JSON，供排查）",
+        "rowLabels": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "dimensions": {
+          "bodyScrollWidth": 320,
+          "documentScrollWidth": 320,
+          "clientWidth": 320,
+          "scrollHeight": 3507
+        }
+      }
+    }
+  ]
+}

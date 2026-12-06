@@ -1,0 +1,3460 @@
+{
+  "task": "WBS-PG-103",
+  "generatedAt": "2026-12-06T06:06:10.954Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "records": {
+    "tree": "CleanIP-V2",
+    "master": "/home/ubuntu/IPScopes/IPScopes_V2/cleanip-replica-v2/ua-parser.html",
+    "v2_06_source": "tasks/current.md recorded owner summary; original V2-06 report was not present locally"
+  },
+  "expected": {
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 1280,
+        "height": 1000
+      },
+      {
+        "width": 1024,
+        "height": 900
+      },
+      {
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 320,
+        "height": 800
+      }
+    ],
+    "locales": {
+      "zh": {
+        "path": "/uaparser",
+        "lang": "zh-CN",
+        "h1": "User-Agent 解析",
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "inputLabel": "浏览器标识（User-Agent）",
+        "readCurrent": "读取当前浏览器标识",
+        "clear": "清空",
+        "guide": [
+          "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。",
+          "通常无需处理。",
+          "只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。"
+        ],
+        "warningTitle": "怎样理解系统版本",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rows": [
+          "浏览器名称",
+          "浏览器版本",
+          "网页渲染引擎",
+          "渲染引擎版本",
+          "系统名称",
+          "系统版本声明",
+          "设备厂商",
+          "设备型号",
+          "设备类型",
+          "处理器架构"
+        ],
+        "deviceDesktop": "未识别设备类型",
+        "deviceMobile": "手机",
+        "deviceUnknown": "未识别设备类型",
+        "waiting": "等待输入"
+      },
+      "en": {
+        "path": "/en/uaparser",
+        "lang": "en",
+        "h1": "User-Agent parser",
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "inputLabel": "Browser identifier (User-Agent)",
+        "readCurrent": "Read current browser identifier",
+        "clear": "Clear",
+        "guide": [
+          "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.",
+          "No action is usually needed.",
+          "Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information."
+        ],
+        "warningTitle": "How to interpret the system version",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rows": [
+          "Browser name",
+          "Browser version",
+          "Rendering engine",
+          "Rendering engine version",
+          "System name",
+          "System version declaration",
+          "Device vendor",
+          "Device model",
+          "Device type",
+          "CPU architecture"
+        ],
+        "deviceDesktop": "Unidentified device type",
+        "deviceMobile": "Mobile",
+        "deviceUnknown": "Unidentified device type",
+        "waiting": "Waiting for input"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "mobileUa": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+    "invalidUa": "not-a-browser-identifier"
+  },
+  "matrixPass": true,
+  "functionalPass": true,
+  "languageSwitch": {
+    "pass": true,
+    "firstUrl": "http://127.0.0.1:3000/uaparser",
+    "englishUrl": "http://127.0.0.1:3000/en/uaparser",
+    "backUrl": "http://127.0.0.1:3000/uaparser",
+    "englishH1": "User-Agent parser",
+    "englishLabel": "Browser identifier (User-Agent)",
+    "chineseH1": "User-Agent 解析",
+    "chineseLabel": "浏览器标识（User-Agent）",
+    "consoleErrors": true,
+    "pageErrors": true
+  },
+  "routePass": true,
+  "matrix": [
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "zh-1440",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "zh-1440",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "zh-1440",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "zh-1440",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "zh-1440",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/zh/zh-1440.png",
+      "state": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1440,
+          "documentScrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2352
+        }
+      }
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1280,
+        "height": 1000
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "zh-1280",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "zh-1280",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "zh-1280",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "zh-1280",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "zh-1280",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "zh-1280",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/zh/zh-1280.png",
+      "state": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2345
+        }
+      }
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "zh-1024",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "zh-1024",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "zh-1024",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "zh-1024",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "zh-1024",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "zh-1024",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/zh/zh-1024.png",
+      "state": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1024,
+          "documentScrollWidth": 1024,
+          "clientWidth": 1024,
+          "scrollHeight": 2334
+        }
+      }
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "zh-768",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "zh-768",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "zh-768",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "zh-768",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "zh-768",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "zh-768",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/zh/zh-768.png",
+      "state": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 768,
+          "documentScrollWidth": 768,
+          "clientWidth": 768,
+          "scrollHeight": 3069
+        }
+      }
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "zh-390",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "zh-390",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "zh-390",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "zh-390",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "zh-390",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "zh-390",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/zh/zh-390.png",
+      "state": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "16px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 390,
+          "documentScrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3341
+        }
+      }
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 320,
+        "height": 800
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "zh-320",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "zh-320",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "zh-320",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "zh-320",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "zh-320",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "zh-320",
+            "url": "http://127.0.0.1:3000/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/zh/zh-320.png",
+      "state": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "16px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 320,
+          "documentScrollWidth": 320,
+          "clientWidth": 320,
+          "scrollHeight": 3560
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "en-1440",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "en-1440",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "en-1440",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "en-1440",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "en-1440",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "en-1440",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/en/en-1440.png",
+      "state": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1440,
+          "documentScrollWidth": 1440,
+          "clientWidth": 1440,
+          "scrollHeight": 2443
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 1000
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "en-1280",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "en-1280",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "en-1280",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "en-1280",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "en-1280",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "en-1280",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/en/en-1280.png",
+      "state": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2436
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "en-1024",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "en-1024",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "en-1024",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "en-1024",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "en-1024",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "en-1024",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/en/en-1024.png",
+      "state": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1024,
+          "documentScrollWidth": 1024,
+          "clientWidth": 1024,
+          "scrollHeight": 2427
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "en-768",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "en-768",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "en-768",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "en-768",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "en-768",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "en-768",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/en/en-768.png",
+      "state": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 768,
+          "documentScrollWidth": 768,
+          "clientWidth": 768,
+          "scrollHeight": 3183
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "en-390",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "en-390",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "en-390",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "en-390",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "en-390",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "en-390",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/en/en-390.png",
+      "state": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "16px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 390,
+          "documentScrollWidth": 390,
+          "clientWidth": 390,
+          "scrollHeight": 3653
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 320,
+        "height": 800
+      },
+      "pass": true,
+      "checks": {
+        "httpStatus": true,
+        "identity": true,
+        "hero": true,
+        "input": true,
+        "buttons": true,
+        "guidance": true,
+        "summaries": true,
+        "warning": true,
+        "rows": true,
+        "rawJsonTitle": true,
+        "moduleOrder": true,
+        "inputFont": true,
+        "noHorizontalOverflow": true,
+        "consoleErrors": true,
+        "pageErrors": true,
+        "screenshot": true
+      },
+      "diagnostics": {
+        "status": 200,
+        "console": [
+          {
+            "label": "en-320",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connecting..."
+          },
+          {
+            "label": "en-320",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "debug",
+            "text": "[vite] connected."
+          },
+          {
+            "label": "en-320",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+          },
+          {
+            "label": "en-320",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "warning",
+            "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+          },
+          {
+            "label": "en-320",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "info",
+            "text": "<Suspense> is an experimental feature and its API will likely change."
+          },
+          {
+            "label": "en-320",
+            "url": "http://127.0.0.1:3000/en/uaparser",
+            "type": "log",
+            "text": "✨ %cNuxt DevTools %c Press Shift + Alt + D to open DevTools color: black; border-radius: 3px 0 0 3px; padding: 2px 2px 1px 10px; background: #00DC82 border-radius: 0 3px 3px 0; padding: 2px 10px 1px 2px; background: #00DC8220 "
+          }
+        ],
+        "pageErrors": []
+      },
+      "screenshot": "screenshots/en/en-320.png",
+      "state": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "16px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 320,
+          "documentScrollWidth": 320,
+          "clientWidth": 320,
+          "scrollHeight": 4003
+        }
+      }
+    }
+  ],
+  "functional": [
+    {
+      "locale": "zh",
+      "waiting": true,
+      "clear": true,
+      "restore": true,
+      "mobileParse": true,
+      "invalidInput": true,
+      "rawJsonExpand": true,
+      "consoleErrors": true,
+      "pageErrors": true,
+      "before": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2345
+        }
+      },
+      "afterClear": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "怎样理解系统版本： 浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。 根据浏览器补充信息，系统版本可能为 10 (UA-CH 10.0)；这不是对设备的独立核验。",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Windows"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "10.0"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2753
+        }
+      },
+      "mobile": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "Chrome 120.0.0.0",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "Blink 120.0.0.0",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "Android 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "手机",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"120.0.0.0\",\n    \"major\": \"120\"\n  },\n  \"cpu\": {},\n  \"device\": {\n    \"type\": \"Mobile\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"120.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Android\",\n    \"version\": \"14\"\n  }\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "Chrome"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "120.0.0.0"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "Blink"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "120.0.0.0"
+          },
+          {
+            "label": "系统名称",
+            "value": "Android"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "14"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "手机"
+          },
+          {
+            "label": "处理器架构",
+            "value": "—"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": -1,
+          "table": 2,
+          "rawJson": 3
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2243
+        }
+      },
+      "invalid": {
+        "locale": "zh",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "pathname": "/uaparser",
+        "lang": "zh-CN",
+        "title": "User-Agent 解码：客户端、系统与设备属性 - IPScopes",
+        "h1": "User-Agent 解析",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。",
+        "input": {
+          "value": "not-a-browser-identifier",
+          "id": "ua-raw-input",
+          "label": "浏览器标识（User-Agent）",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "读取当前浏览器标识",
+            "width": 134,
+            "height": 24
+          },
+          {
+            "text": "清空",
+            "width": 50,
+            "height": 24
+          }
+        ],
+        "guideText": "这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。通常无需处理。 只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。",
+        "summaryCards": [
+          {
+            "value": "未知",
+            "accessibleLabel": "浏览器"
+          },
+          {
+            "value": "未知",
+            "accessibleLabel": "内核"
+          },
+          {
+            "value": "未知 10 (UA-CH 10.0)",
+            "accessibleLabel": "操作系统"
+          },
+          {
+            "value": "未识别设备类型",
+            "accessibleLabel": "设备"
+          }
+        ],
+        "warningText": "",
+        "jsonTitle": "原始解析数据（JSON，供排查）",
+        "rawJson": "{\n  \"ua\": \"not-a-browser-identifier\",\n  \"browser\": {},\n  \"cpu\": {},\n  \"device\": {},\n  \"engine\": {},\n  \"os\": {}\n}",
+        "rows": [
+          {
+            "label": "浏览器名称",
+            "value": "—"
+          },
+          {
+            "label": "浏览器版本",
+            "value": "—"
+          },
+          {
+            "label": "网页渲染引擎",
+            "value": "—"
+          },
+          {
+            "label": "渲染引擎版本",
+            "value": "—"
+          },
+          {
+            "label": "系统名称",
+            "value": "—"
+          },
+          {
+            "label": "系统版本声明",
+            "value": "—"
+          },
+          {
+            "label": "设备厂商",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备型号",
+            "value": "未识别到"
+          },
+          {
+            "label": "设备类型",
+            "value": "未识别设备类型"
+          },
+          {
+            "label": "处理器架构",
+            "value": "—"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": -1,
+          "table": 2,
+          "rawJson": 3
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2243
+        }
+      },
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "waiting": true,
+      "clear": true,
+      "restore": true,
+      "mobileParse": true,
+      "invalidInput": true,
+      "rawJsonExpand": true,
+      "consoleErrors": true,
+      "pageErrors": true,
+      "before": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2436
+        }
+      },
+      "afterClear": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 144.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 144.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Windows 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "How to interpret the system version: Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version. Browser hints suggest the system version may be 10 (UA-CH 10.0); this is not an independent device verification.",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"144.0.0.0\",\n    \"major\": \"144\"\n  },\n  \"cpu\": {\n    \"architecture\": \"Win64\"\n  },\n  \"device\": {\n    \"type\": \"Desktop\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"144.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Windows\",\n    \"version\": \"10.0\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "144.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Windows"
+          },
+          {
+            "label": "System version declaration",
+            "value": "10.0"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "Win64"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": 2,
+          "table": 3,
+          "rawJson": 4
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2844
+        }
+      },
+      "mobile": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Chrome 120.0.0.0",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Blink 120.0.0.0",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Android 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Mobile",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\",\n  \"browser\": {\n    \"name\": \"Chrome\",\n    \"version\": \"120.0.0.0\",\n    \"major\": \"120\"\n  },\n  \"cpu\": {},\n  \"device\": {\n    \"type\": \"Mobile\"\n  },\n  \"engine\": {\n    \"name\": \"Blink\",\n    \"version\": \"120.0.0.0\"\n  },\n  \"os\": {\n    \"name\": \"Android\",\n    \"version\": \"14\"\n  }\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "Chrome"
+          },
+          {
+            "label": "Browser version",
+            "value": "120.0.0.0"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "Blink"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "120.0.0.0"
+          },
+          {
+            "label": "System name",
+            "value": "Android"
+          },
+          {
+            "label": "System version declaration",
+            "value": "14"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Mobile"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "—"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": -1,
+          "table": 2,
+          "rawJson": 3
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2324
+        }
+      },
+      "invalid": {
+        "locale": "en",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "pathname": "/en/uaparser",
+        "lang": "en",
+        "title": "User-Agent decoder: client, system and device attributes - IPScopes",
+        "h1": "User-Agent parser",
+        "h1Count": 1,
+        "kicker": "UA PARSER",
+        "hero": "Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.",
+        "input": {
+          "value": "not-a-browser-identifier",
+          "id": "ua-raw-input",
+          "label": "Browser identifier (User-Agent)",
+          "fontSize": "12px"
+        },
+        "buttons": [
+          {
+            "text": "Read current browser identifier",
+            "width": 209,
+            "height": 24
+          },
+          {
+            "text": "Clear",
+            "width": 57,
+            "height": 24
+          }
+        ],
+        "guideText": "This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.No action is usually needed. Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.",
+        "summaryCards": [
+          {
+            "value": "Unknown",
+            "accessibleLabel": "Browser"
+          },
+          {
+            "value": "Unknown",
+            "accessibleLabel": "Engine"
+          },
+          {
+            "value": "Unknown 10 (UA-CH 10.0)",
+            "accessibleLabel": "Operating system"
+          },
+          {
+            "value": "Unidentified device type",
+            "accessibleLabel": "Device"
+          }
+        ],
+        "warningText": "",
+        "jsonTitle": "Raw parse data (JSON, for troubleshooting)",
+        "rawJson": "{\n  \"ua\": \"not-a-browser-identifier\",\n  \"browser\": {},\n  \"cpu\": {},\n  \"device\": {},\n  \"engine\": {},\n  \"os\": {}\n}",
+        "rows": [
+          {
+            "label": "Browser name",
+            "value": "—"
+          },
+          {
+            "label": "Browser version",
+            "value": "—"
+          },
+          {
+            "label": "Rendering engine",
+            "value": "—"
+          },
+          {
+            "label": "Rendering engine version",
+            "value": "—"
+          },
+          {
+            "label": "System name",
+            "value": "—"
+          },
+          {
+            "label": "System version declaration",
+            "value": "—"
+          },
+          {
+            "label": "Device vendor",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device model",
+            "value": "Not identified"
+          },
+          {
+            "label": "Device type",
+            "value": "Unidentified device type"
+          },
+          {
+            "label": "CPU architecture",
+            "value": "—"
+          }
+        ],
+        "resultChildTags": [
+          "div",
+          "div",
+          "div",
+          "details"
+        ],
+        "moduleOrder": {
+          "guidance": 0,
+          "summaries": 1,
+          "warning": -1,
+          "table": 2,
+          "rawJson": 3
+        },
+        "dimensions": {
+          "bodyScrollWidth": 1280,
+          "documentScrollWidth": 1280,
+          "clientWidth": 1280,
+          "scrollHeight": 2324
+        }
+      },
+      "pass": true
+    }
+  ],
+  "routes": [
+    {
+      "route": "/ua-parser",
+      "status": 301,
+      "location": "/uaparser",
+      "pass": true
+    },
+    {
+      "route": "/ua-parser/",
+      "status": 301,
+      "location": "/uaparser",
+      "pass": true
+    },
+    {
+      "route": "/en/ua-parser",
+      "status": 301,
+      "location": "/en/uaparser",
+      "pass": true
+    },
+    {
+      "route": "/en/ua-parser/",
+      "status": 301,
+      "location": "/en/uaparser",
+      "pass": true
+    },
+    {
+      "route": "/uaparser",
+      "status": 200,
+      "location": null,
+      "pass": true
+    },
+    {
+      "route": "/en/uaparser",
+      "status": 200,
+      "location": null,
+      "pass": true
+    }
+  ],
+  "console": {
+    "errors": [],
+    "warnings": [
+      {
+        "label": "zh-1440",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-1024",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-1024",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-768",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-768",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-390",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-390",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-320",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-320",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-1440",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-1440",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-1280",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-1280",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-1024",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-1024",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-768",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-768",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-390",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-390",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-320",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-320",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "en-1280",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "en-1280",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      },
+      {
+        "label": "zh-1280",
+        "url": "http://127.0.0.1:3000/en/uaparser",
+        "type": "warning",
+        "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+      }
+    ]
+  },
+  "pageErrors": []
+}

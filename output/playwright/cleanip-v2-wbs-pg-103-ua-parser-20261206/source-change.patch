@@ -1,0 +1,179 @@
+--- a/app/pages/uaparser.vue
++++ b/app/pages/uaparser.vue
+@@ -5,7 +5,7 @@
+     root-class="page-ua-parser"
+     kicker="UA PARSER"
+     :title="seo.h1"
+-    :desc="t('粘贴一条客户端标识，查看其中可识别的软件、版本、渲染引擎、系统与设备信息；默认载入当前 UA。', 'Paste a client identifier to inspect the software, version, rendering engine, system and device details it exposes. The current UA is pre-filled.')"
++    :desc="t('粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。', 'Paste any User-Agent string to inspect the browser, engine, operating system, device and CPU architecture. Your current browser UA is filled in by default.')"
+     fa-icon="fa-solid fa-code"
+     tone="var(--color-purple)"
+   />
+@@ -16,7 +16,7 @@
+         <label
+           for="ua-raw-input"
+           class="block text-xs font-semibold text-[var(--color-text)] uppercase mb-2"
+-        >{{ t('User-Agent 字符串', 'User-Agent string') }}</label>
++        >{{ t('浏览器标识（User-Agent）', 'Browser identifier (User-Agent)') }}</label>
+         <textarea
+           id="ua-raw-input"
+           v-model="input"
+@@ -31,7 +31,7 @@
+             type="button"
+             class="badge rounded-none border border-[var(--color-brand)] bg-[var(--color-brand)] text-white"
+             @click="useMine"
+-          >{{ t('用我当前的 UA', 'Use my UA') }}</button>
++          >{{ t('读取当前浏览器标识', 'Read current browser identifier') }}</button>
+           <button
+             type="button"
+             class="badge rounded-none border border-[var(--color-border-solid)] bg-[var(--color-card)] text-[var(--color-ink-3)] hover:border-[var(--color-brand)] hover:text-[var(--color-brand)]"
+@@ -41,14 +41,23 @@
+       </div>
+ 
+       <div v-if="!view.known" class="card p-8 text-center text-sm text-[var(--color-text)]">
+-        {{ t('等待输入：粘贴 User-Agent 字符串，或点「用我当前的 UA」。', 'Waiting for input: paste a User-Agent string, or click “Use my UA”.') }}
++        {{ t('等待输入：粘贴 User-Agent 字符串，或读取当前浏览器标识。', 'Waiting for input: paste a User-Agent string, or read the current browser identifier.') }}
+       </div>
+ 
+       <div v-if="view.known" class="space-y-4">
++        <div class="card p-4 text-sm leading-relaxed text-[var(--color-text)]" data-ua-guidance>
++          <p>{{ t('这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。', 'This panel breaks the browser identifier into browser, system and device details to investigate site compatibility. It only explains what the identifier claims and does not independently verify device identity.') }}</p>
++          <p class="mt-3">
++            <strong>{{ t('通常无需处理。', 'No action is usually needed.') }}</strong>
++            {{ t('只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。', 'Recheck browser settings and related extensions only when a site misidentifies you or a feature fails. A simplified version, missing field or unknown model does not mean the device is faulty or leaking information.') }}
++          </p>
++        </div>
++
+         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+           <div class="card px-4 py-3">
+             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
+-              <i class="fa-solid fa-globe text-[var(--color-info)]" aria-hidden="true" /> {{ t('浏览器', 'Browser') }}
++              <i class="fa-solid fa-globe text-[var(--color-info)]" aria-hidden="true" />
++              <span class="sr-only">{{ t('浏览器', 'Browser') }}</span>
+             </div>
+             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
+               {{ view.browser || t('未知', 'Unknown') }}{{ view.version ? ` ${view.version}` : '' }}
+@@ -56,7 +65,8 @@
+           </div>
+           <div class="card px-4 py-3">
+             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
+-              <i class="fa-solid fa-gears text-[var(--color-purple)]" aria-hidden="true" /> {{ t('内核', 'Engine') }}
++              <i class="fa-solid fa-gears text-[var(--color-purple)]" aria-hidden="true" />
++              <span class="sr-only">{{ t('内核', 'Engine') }}</span>
+             </div>
+             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
+               {{ engineName || t('未知', 'Unknown') }}{{ engineVersion ? ` ${engineVersion}` : '' }}
+@@ -64,11 +74,11 @@
+           </div>
+           <div class="card px-4 py-3">
+             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
+-              <i class="fa-solid fa-desktop text-[var(--color-warning)]" aria-hidden="true" /> {{ t('操作系统', 'Operating system') }}
++              <i class="fa-solid fa-desktop text-[var(--color-warning)]" aria-hidden="true" />
++              <span class="sr-only">{{ t('操作系统', 'Operating system') }}</span>
+             </div>
+             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
+               {{ osName || t('未知', 'Unknown') }}
+-              
+               <span v-if="uaCh" class="text-[var(--color-success)]">{{ uaCh }}</span>
+               <span v-else-if="frozen" class="text-[var(--color-text-muted)] italic">{{ t('版本未知', 'Version unknown') }}</span>
+               <span v-else>{{ osVersion }}</span>
+@@ -79,13 +89,13 @@
+               :title="frozenReason"
+             >
+               <i class="fa-solid fa-lock text-2xs" aria-hidden="true" />
+-              <span v-if="uaCh">{{ t(`UA 报告 ${osVersion} 被冻结(防指纹),已通过 Client Hints 拿到真实版本`, `UA reports ${osVersion}, frozen for anti-fingerprinting; the real version was read via Client Hints`) }}</span>
+-              <span v-else>{{ t(`UA 报告 ${osVersion} 被反指纹冻结,且本浏览器不支持 Client Hints`, `UA reports ${osVersion}, frozen for anti-fingerprinting, and this browser has no Client Hints support`) }}</span>
++              <span>{{ t('标识中的版本可能被简化', 'The version in the identifier may have been simplified') }}</span>
+             </div>
+           </div>
+           <div class="card px-4 py-3">
+             <div class="flex items-center gap-2 text-xs text-[var(--color-text)] uppercase">
+-              <i class="fa-solid fa-mobile-screen text-[#0D9488]" aria-hidden="true" /> {{ t('设备', 'Device') }}
++              <i class="fa-solid fa-mobile-screen text-[#0D9488]" aria-hidden="true" />
++              <span class="sr-only">{{ t('设备', 'Device') }}</span>
+             </div>
+             <div class="text-sm font-bold text-[var(--color-ink)] mt-1">
+               {{ deviceText }}
+@@ -99,15 +109,15 @@
+           class="card px-4 py-3 border border-[var(--color-warning-border)] bg-[var(--color-warning-bg)] text-xs text-[var(--color-warning)]"
+         >
+           <i class="fa-solid fa-circle-info text-[var(--color-warning)] mr-1.5" aria-hidden="true" />
+-          <strong>{{ t('系统版本被浏览器冻结', 'System version frozen by the browser') }}</strong>: {{ frozenReason }}
+-          <span v-if="uaCh">{{ t(`实际版本 ${uaCh} 通过 Client Hints API (navigator.userAgentData) 探测到。`, `The real version ${uaCh} was probed via the Client Hints API (navigator.userAgentData).`) }}</span>
+-          <span v-else>{{ t('当前浏览器不支持 Client Hints,无法探测真实版本(Safari / Firefox 都不支持)。', 'This browser does not support Client Hints, so the real version cannot be probed (neither Safari nor Firefox does).') }}</span>
++          <strong>{{ t('怎样理解系统版本：', 'How to interpret the system version:') }}</strong>
++          {{ t('浏览器可能把多个系统版本显示为同一个值。仅凭这段标识，不能确定设备的实际系统版本。', 'Browsers may report several system versions as the same value. This identifier alone cannot determine the actual system version.') }}
++          <span v-if="uaCh"> {{ t(`根据浏览器补充信息，系统版本可能为 ${uaCh}；这不是对设备的独立核验。`, `Browser hints suggest the system version may be ${uaCh}; this is not an independent device verification.`) }}</span>
+         </div>
+ 
+         <div class="card overflow-hidden">
+           <div class="flex items-center gap-2 p-4 pb-3 border-b border-[var(--color-border-solid)]">
+             <i class="fa-solid fa-list text-[var(--color-brand)] text-sm" aria-hidden="true" />
+-            <h3 class="text-sm font-bold text-[var(--color-ink)]">{{ t('完整解析', 'Full parse') }}</h3>
++            <h3 class="sr-only">{{ t('完整解析', 'Full parse') }}</h3>
+           </div>
+           <table class="w-full text-sm border-collapse">
+             <tbody>
+@@ -124,7 +134,7 @@
+         </div>
+ 
+         <details class="card p-4">
+-          <summary class="cursor-pointer text-sm font-semibold text-[var(--color-ink-3)]">Raw JSON</summary>
++          <summary class="cursor-pointer text-sm font-semibold text-[var(--color-ink-3)]">{{ t('原始解析数据（JSON，供排查）', 'Raw parse data (JSON, for troubleshooting)') }}</summary>
+           <pre class="mt-3 text-xs font-mono text-[var(--color-ink)] overflow-x-auto">{{ rawJson }}</pre>
+         </details>
+       </div>
+@@ -205,17 +215,16 @@
+ const osVersion = computed(() => osParts.value.version)
+ 
+ const rows = computed(() => [
+-  { label: 'Browser Name', value: view.value.browser || '—' },
+-  { label: 'Browser Version', value: view.value.version || '—' },
+-  { label: 'Engine Name', value: engineName.value || '—' },
+-  { label: 'Engine Version', value: engineVersion.value || '—' },
+-  { label: 'OS Name', value: osName.value || '—' },
+-  { label: 'OS Version', value: osVersion.value || '—' },
+-  
+-  { label: 'Device Vendor', value: '—' },
+-  { label: 'Device Model', value: '—' },
+-  { label: 'Device Type', value: (isEn.value ? view.value.deviceClassEn : view.value.deviceClass) || '—' },
+-  { label: 'CPU Architecture', value: view.value.cpuArch || '—' },
++  { label: t('浏览器名称', 'Browser name'), value: view.value.browser || '—' },
++  { label: t('浏览器版本', 'Browser version'), value: view.value.version || '—' },
++  { label: t('网页渲染引擎', 'Rendering engine'), value: engineName.value || '—' },
++  { label: t('渲染引擎版本', 'Rendering engine version'), value: engineVersion.value || '—' },
++  { label: t('系统名称', 'System name'), value: osName.value || '—' },
++  { label: t('系统版本声明', 'System version declaration'), value: osVersion.value || '—' },
++  { label: t('设备厂商', 'Device vendor'), value: t('未识别到', 'Not identified') },
++  { label: t('设备型号', 'Device model'), value: t('未识别到', 'Not identified') },
++  { label: t('设备类型', 'Device type'), value: deviceText.value },
++  { label: t('处理器架构', 'CPU architecture'), value: view.value.cpuArch || '—' },
+ ])
+ 
+ 
+@@ -224,7 +233,7 @@
+   const out: Record<string, unknown> = { ua: v.raw }
+   out.browser = v.browser ? { name: v.browser, version: v.version || '', major: (v.version || '').split('.')[0] } : {}
+   out.cpu = v.cpuArch ? { architecture: v.cpuArch } : {}
+-  out.device = v.deviceClass ? { type: deviceText.value } : {}
++  out.device = v.deviceClass ? { type: v.deviceClassEn || v.deviceClass } : {}
+   out.engine = engineName.value ? { name: engineName.value, version: engineVersion.value || '' } : {}
+   out.os = osName.value ? { name: osName.value, version: osVersion.value || '' } : {}
+   return JSON.stringify(out, null, 2)
+@@ -263,14 +272,9 @@
+ 
+ 
+ const deviceText = computed(() => {
+-  const map: Record<string, string> = {
+-    桌面: 'Desktop / Unknown',
+-    手机: 'Mobile / Unknown',
+-    平板: 'Tablet / Unknown',
+-    '非浏览器 / 自动化客户端': 'Bot / Automation',
+-  }
+   const cls = view.value.deviceClass || ''
+-  return map[cls] || cls || '—'
++  if (!cls || cls === '桌面') return t('未识别设备类型', 'Unidentified device type')
++  return isEn.value ? (view.value.deviceClassEn || cls) : cls
+ })
+ 
+ 

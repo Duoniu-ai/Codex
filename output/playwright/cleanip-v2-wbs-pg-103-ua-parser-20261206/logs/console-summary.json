@@ -1,0 +1,191 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "label": "zh-1440",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-1024",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-1024",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-768",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-768",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-390",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-390",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-320",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-320",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-1440",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-1440",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-1280",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-1280",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-1024",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-1024",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-768",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-768",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-390",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-390",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-320",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-320",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "en-1280",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "en-1280",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "%cssr:warn%c [nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes. \n      background: #f39c12;\n      border-radius: 0.5em;\n      color: white;\n      font-weight: bold;\n      padding: 2px 0.5em;\n      \n  at useLocale (app/composables/useLocale.ts)\n  at app/middleware/en-locale.global.ts\n"
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    },
+    {
+      "label": "zh-1280",
+      "url": "http://127.0.0.1:3000/en/uaparser",
+      "type": "warning",
+      "text": "[nuxt] Calling `useRoute` within middleware may lead to misleading results. Instead, use the (to, from) arguments passed to the middleware to access the new and old routes."
+    }
+  ]
+}

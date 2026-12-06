@@ -1,0 +1,7 @@
+reference_url	status	h1_count	body_scroll_width	document_scroll_width	client_width	scroll_height	console_errors	page_errors
+http://127.0.0.1:8941/ua-parser.html	200	1	1440	1440	1440	2343	0	0
+http://127.0.0.1:8941/ua-parser.html	200	1	1280	1280	1280	2334	0	0
+http://127.0.0.1:8941/ua-parser.html	200	1	1024	1024	1024	2339	0	0
+http://127.0.0.1:8941/ua-parser.html	200	1	768	768	768	3474	0	0
+http://127.0.0.1:8941/ua-parser.html	200	1	390	390	390	3449	0	0
+http://127.0.0.1:8941/ua-parser.html	200	1	320	320	320	3507	0	0

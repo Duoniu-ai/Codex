@@ -1,0 +1,71 @@
+--- a/tests/uaparser-url-migration.test.ts
++++ b/tests/uaparser-url-migration.test.ts
+@@ -142,12 +142,12 @@
+     expect(page).toContain('@click="useMine"')
+     expect(page).toContain('@click="clearAll"')
+     expect(page).toContain('toUaView')
+-    expect(page).toContain('Browser Name')
+-    expect(page).toContain('Engine Name')
+-    expect(page).toContain('OS Name')
+-    expect(page).toContain('Device Type')
+-    expect(page).toContain('CPU Architecture')
+-    expect(page).toContain('Raw JSON')
++    expect(page).toContain('浏览器名称')
++    expect(page).toContain('网页渲染引擎')
++    expect(page).toContain('系统名称')
++    expect(page).toContain('设备类型')
++    expect(page).toContain('处理器架构')
++    expect(page).toContain('原始解析数据（JSON，供排查）')
+     expect(page).not.toMatch(/\$fetch|useApi\(|\/api\//)
+     expect(page).not.toMatch(/mock|demo|fake/i)
+ 
+@@ -199,3 +199,49 @@
+     )
+   })
+ })
++
++describe('WBS-PG-103 UA Parser V2 master copy parity', () => {
++  const page = read('app/pages/uaparser.vue')
++
++  it('uses the master labels, guidance and result-field order', () => {
++    expect(page).toContain('粘贴任意 User-Agent 字符串,解析出浏览器、内核、操作系统、设备、CPU 架构。默认填入你当前浏览器的 UA。')
++    expect(page).toContain('浏览器标识（User-Agent）')
++    expect(page).toContain('读取当前浏览器标识')
++    expect(page).toContain('这里把输入的浏览器标识拆解成浏览器、系统和设备信息，适合排查网站兼容性。它只解释这段标识的声明，不会独立验证设备身份。')
++    expect(page).toContain('通常无需处理。')
++    expect(page).toContain('只有网站识别错误或功能异常时，再核对浏览器设置和相关扩展。版本被简化、字段缺失或型号未知，不等于设备故障或发生泄漏。')
++    expect(page).toContain("t('怎样理解系统版本：', 'How to interpret the system version:')")
++    expect(page).toContain('原始解析数据（JSON，供排查）')
++
++    const fields = [
++      '浏览器名称',
++      '浏览器版本',
++      '网页渲染引擎',
++      '渲染引擎版本',
++      '系统名称',
++      '系统版本声明',
++      '设备厂商',
++      '设备型号',
++      '设备类型',
++      '处理器架构',
++    ]
++    let cursor = -1
++    for (const field of fields) {
++      const next = page.indexOf(field)
++      expect(next, field).toBeGreaterThan(cursor)
++      cursor = next
++    }
++  })
++
++  it('places guidance before summaries and the system-version warning after them', () => {
++    const guidance = page.indexOf('这里把输入的浏览器标识拆解成浏览器、系统和设备信息')
++    const summaries = page.indexOf('grid-cols-1 sm:grid-cols-2 lg:grid-cols-4')
++    const warning = page.indexOf('怎样理解系统版本')
++    const details = page.indexOf('原始解析数据（JSON，供排查）')
++
++    expect(guidance).toBeGreaterThan(-1)
++    expect(guidance).toBeLessThan(summaries)
++    expect(summaries).toBeLessThan(warning)
++    expect(warning).toBeLessThan(details)
++  })
++})
