@@ -1,0 +1,17 @@
+### Browser `wbs-pg-057-r1-matrix` opened with pid 30.
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3000/en/ipcalc?cidr=114.132.152.0%2F24');
+```
+### Page
+- Page URL: http://127.0.0.1:3000/en/ipcalc?cidr=114.132.152.0/24
+- Page Title: CIDR calculator: IPv4 / IPv6 network ranges and masks - IPScopes
+- Console: 0 errors, 2 warnings
+### Snapshot
+- [Snapshot](output/playwright/final-release-gates-20261113/page-2026-12-06T05-29-06-178Z.yml)
+### Events
+- New console entries: output/playwright/final-release-gates-20261113/console-2026-12-06T05-29-05-499Z.log#L1-L12
+### Error
+A dynamic import callback was not specified.
+Browser 'wbs-pg-057-r1-matrix' closed
+

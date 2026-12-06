@@ -1,0 +1,48 @@
+HTTP/1.1 301 Moved Permanently
+location: /ipcalc?cidr=8.8.8.0%2F24
+content-type: text/html
+date: Sun, 06 Dec 2026 05:33:10 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 111
+
+
+REQUEST http://127.0.0.1:3000/ip-calc?cidr=8.8.8.0%2F24
+STATUS 301
+
+HTTP/1.1 301 Moved Permanently
+location: /en/ipcalc?cidr=8.8.8.0%2F24
+content-type: text/html
+date: Sun, 06 Dec 2026 05:33:10 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 114
+
+
+REQUEST http://127.0.0.1:3000/en/ip-calc?cidr=8.8.8.0%2F24
+STATUS 301
+
+HTTP/1.1 200 OK
+content-type: text/html;charset=utf-8
+x-powered-by: Nuxt
+date: Sun, 06 Dec 2026 05:33:10 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 32158
+
+
+REQUEST http://127.0.0.1:3000/ipcalc?cidr=8.8.8.0%2F24
+STATUS 200
+
+HTTP/1.1 200 OK
+content-type: text/html;charset=utf-8
+x-powered-by: Nuxt
+date: Sun, 06 Dec 2026 05:33:10 GMT
+connection: keep-alive
+keep-alive: timeout=5
+content-length: 32470
+
+
+REQUEST http://127.0.0.1:3000/en/ipcalc?cidr=8.8.8.0%2F24
+STATUS 200
+

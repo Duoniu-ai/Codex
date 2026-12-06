@@ -1,0 +1,39 @@
+--- a/app/pages/ipcalc.vue
++++ b/app/pages/ipcalc.vue
+@@ -41,15 +41,15 @@
+             <div class="text-sm font-mono font-bold text-[var(--color-ink)] mt-1">{{ result.cidr }}</div>
+           </div>
+           <div class="card px-4 py-3">
+-            <div class="text-xs text-[var(--color-text)] uppercase"></div>
++            <div class="text-xs text-[var(--color-text)] uppercase">{{ isEn ? 'Network address' : '' }}</div>
+             <div class="text-sm font-mono font-bold text-[var(--color-success)] mt-1">{{ result.network }}</div>
+           </div>
+           <div class="card px-4 py-3">
+-            <div class="text-xs text-[var(--color-text)] uppercase"></div>
++            <div class="text-xs text-[var(--color-text)] uppercase">{{ result.family === 4 ? (isEn ? 'Broadcast address' : '') : (isEn ? 'Last address' : '') }}</div>
+             <div class="text-sm font-mono font-bold text-[var(--color-danger)] mt-1">{{ result.last }}</div>
+           </div>
+           <div class="card px-4 py-3">
+-            <div class="text-xs text-[var(--color-text)] uppercase"></div>
++            <div class="text-xs text-[var(--color-text)] uppercase">{{ isEn ? 'Total addresses' : '' }}</div>
+             <div class="text-sm font-bold text-[var(--color-ink)] mt-1 tabular-nums">{{ result.totalText }}</div>
+           </div>
+         </div>
+@@ -57,7 +57,7 @@
+         <div class="card overflow-hidden">
+           <div class="flex items-center gap-2 p-4 pb-3 border-b border-[var(--color-border-solid)]">
+             <i class="fa-solid fa-list text-[var(--color-brand)] text-sm" aria-hidden="true" />
+-            <h3 class="text-sm font-bold text-[var(--color-ink)]"></h3>
++            <h3 class="text-sm font-bold text-[var(--color-ink)]">{{ isEn ? 'Details' : '' }}</h3>
+           </div>
+           <table class="w-full text-sm border-collapse">
+             <tbody>
+@@ -67,7 +67,7 @@
+                 :aria-label="row.label"
+                 class="border-t border-dashed border-[var(--color-border-solid)] first:border-t-0"
+               >
+-                <td class="px-3 sm:px-4 py-2 text-[var(--color-text)] w-[116px] sm:w-[200px] text-xs"></td>
++                <td class="px-3 sm:px-4 py-2 text-[var(--color-text)] w-[116px] sm:w-[200px] text-xs">{{ isEn ? row.label : '' }}</td>
+                 <td class="px-3 sm:px-4 py-2 font-mono text-xs text-[var(--color-ink)] break-all">{{ row.value }}</td>
+               </tr>
+             </tbody>

@@ -1,0 +1,13 @@
+locale	scenario	pass	url	input	result	detailTitle	errorText
+zh	ipv4	true	http://127.0.0.1:3000/ipcalc	192.168.1.10/24	192.168.1.0/24		
+zh	ipv6	true	http://127.0.0.1:3000/ipcalc	2001:db8::1/48	2001:db8::/48		
+zh	query-prefill	true	http://127.0.0.1:3000/ipcalc?cidr=8.8.8.0/24	8.8.8.0/24	8.8.8.0/24		
+zh	auto-probe	true	http://127.0.0.1:3000/ipcalc	218.0.87.0/24	218.0.87.0/24		
+zh	invalid-ipv4	true	http://127.0.0.1:3000/ipcalc	192.168.1.999/24			IPv4 每段取值必须在 0–255 之间
+zh	legacy-redirect-query	true	http://127.0.0.1:3000/ipcalc?cidr=8.8.8.0/24	8.8.8.0/24	8.8.8.0/24		
+en	ipv4	true	http://127.0.0.1:3000/en/ipcalc	192.168.1.10/24	192.168.1.0/24	Details	
+en	ipv6	true	http://127.0.0.1:3000/en/ipcalc	2001:db8::1/48	2001:db8::/48	Details	
+en	query-prefill	true	http://127.0.0.1:3000/en/ipcalc?cidr=8.8.8.0/24	8.8.8.0/24	8.8.8.0/24	Details	
+en	auto-probe	true	http://127.0.0.1:3000/en/ipcalc	218.0.87.0/24	218.0.87.0/24	Details	
+en	invalid-ipv4	true	http://127.0.0.1:3000/en/ipcalc	192.168.1.999/24			Each IPv4 octet must be between 0 and 255
+en	legacy-redirect-query	true	http://127.0.0.1:3000/en/ipcalc?cidr=8.8.8.0/24	8.8.8.0/24	8.8.8.0/24	Details	

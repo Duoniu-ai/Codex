@@ -1,0 +1,11 @@
+### Browser `wbs-pg-057-r1-matrix` opened with pid 28.
+### Ran Playwright code
+```js
+await page.goto('http://127.0.0.1:3000/en/ipcalc?cidr=114.132.152.0%2F24');
+```
+### Page
+- Page URL: http://127.0.0.1:3000/en/ipcalc?cidr=114.132.152.0%2F24
+- Page Title: CIDR calculator: IPv4 / IPv6 network ranges and masks - IPScopes
+- Console: 0 errors, 1 warnings
+### Snapshot
+- [Snapshot](output/playwright/final-release-gates-20261113/page-2026-12-06T05-30-25-371Z.yml)

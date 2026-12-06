@@ -1,0 +1,10 @@
+
+ RUN  v3.2.7 /home/ubuntu/IPScopes
+
+ ✓ tests/phase2-architecture-guard.test.ts (18 tests) 157ms
+
+ Test Files  1 passed (1)
+      Tests  18 passed (18)
+   Start at  13:31:24
+   Duration  554ms (transform 43ms, setup 0ms, collect 42ms, tests 157ms, environment 0ms, prepare 79ms)
+

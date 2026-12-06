@@ -1,0 +1,22 @@
+--- a/tests/ipcalc-url-migration.test.ts
++++ b/tests/ipcalc-url-migration.test.ts
+@@ -191,4 +191,19 @@
+     expect(read('app/pages/ipcalc.vue')).toMatch(/route\.query\.cidr/)
+   })
+ 
++  it('renders the English summary, detail title and field labels visibly', () => {
++    const source = read('app/pages/ipcalc.vue')
++    expect(source).toContain("{{ isEn ? 'Network address' : '' }}")
++    expect(source).toContain("result.family === 4 ? (isEn ? 'Broadcast address' : '') : (isEn ? 'Last address' : '')")
++    expect(source).toContain("{{ isEn ? 'Total addresses' : '' }}")
++    expect(source).toContain("{{ isEn ? 'Details' : '' }}")
++    expect(source).toContain("{{ isEn ? row.label : '' }}")
++  })
++
++  it('keeps Chinese label nodes empty while preserving row aria labels', () => {
++    const source = read('app/pages/ipcalc.vue')
++    expect(source).toContain(':aria-label="row.label"')
++    expect(source).not.toContain("{{ isEn ? row.label : row.label }}")
++    expect(source).toContain('<td class="px-3 sm:px-4 py-2 text-[var(--color-text)] w-[116px] sm:w-[200px] text-xs">{{ isEn ? row.label : \'\' }}</td>')
++  })
+ })
