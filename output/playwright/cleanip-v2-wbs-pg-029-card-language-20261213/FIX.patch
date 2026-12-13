@@ -1,5 +1,5 @@
 diff --git a/PROJECT_STATE.md b/PROJECT_STATE.md
-index 15d9aae..b093586 100644
+index 15d9aae..eea85cf 100644
 --- a/PROJECT_STATE.md
 +++ b/PROJECT_STATE.md
 @@ -1,265 +1,126 @@
@@ -272,7 +272,7 @@ index 15d9aae..b093586 100644
 +- 固定 IP 输入框实际 computed font-size 以数值 `16` 保留在 `FUNCTIONAL.json`，不再只记录布尔值。
 +- 原始 `npm run build:isolated` 仍因仓库既有 `native-island.js is stale` 门禁失败；同一隔离快照的 `build:nuxt` 与 `build:post` 均 PASS，Build ID `51ab3d96-9d77-44dc-9501-4587cf809616`，`.output` 聚合 SHA-256 `5125bebf263e474cfb7e83e85b8eea7f2b9ed27de4d97820e2dce38d2dcc9f23`。
 +- CleanIP V2 母版确认存在 `RHEK` 四字符样式码、24 个印章选项和 `demo=1` 图库请求；完整四字符映射、印章真实绘制和动态 demo 语义仍为 `NOT_VERIFIED`，未判定符合要求。
-+- 证据：[WBS-PG-029 报告](https://github.com/Duoniu-ai/Codex/blob/ebe51390bd89632abd04b8728645d0077a8242d2/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/REPORT.md)；归档 commit `ebe51390bd89632abd04b8728645d0077a8242d2`。未进入 `WBS-PG-015`，未部署生产、未写数据库、未重启服务、未修改 DNS/CDN。
++- 证据：[WBS-PG-029 报告](https://github.com/Duoniu-ai/Codex/blob/4107bc32fd51cb43f5c8208bcb9d987da59e0fcb/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/REPORT.md)；归档 commit `4107bc32fd51cb43f5c8208bcb9d987da59e0fcb`。未进入 `WBS-PG-015`，未部署生产、未写数据库、未重启服务、未修改 DNS/CDN。
 +
 +## 2026-12-10 · CleanIP V2 全站上线冲刺最终验收（`NOT_READY_WITH_EXPLICIT_BLOCKERS`）
 +
@@ -2077,7 +2077,7 @@ index 4361ce9..4c90563 100644
    { id: 'banner', zh: '签名条', en: 'Banner', baseH: 92, widths: [240, 360, 480, 560, 720], defaultWidth: 540, zhDesc: '一行搞定：品牌、IP、归属摘要与评分徽记，适合论坛签名的高度限制。', enDesc: 'One line: brand, IP, location summary and score badge — sized for forum signature height limits.' },
    { id: 'badge', zh: '徽章', en: 'Badge', baseH: 44, widths: [240, 360, 480, 560, 720], defaultWidth: 300, zhDesc: '三段式扁徽章，高度最小，可并排放在 README 徽章行里。', enDesc: 'A three-segment flat badge, the shortest layout, fits side by side on a README badge row.' },
 diff --git a/tasks/current.md b/tasks/current.md
-index d354af7..3fa6dfd 100644
+index d354af7..42679d5 100644
 --- a/tasks/current.md
 +++ b/tasks/current.md
 @@ -189,7 +189,7 @@ legacy 行。`/fingerprint` 的评分语义决策依赖另列，不并入这 16
@@ -2085,7 +2085,7 @@ index d354af7..3fa6dfd 100644
  | `WBS-PG-057` | 页面差异修复 | `/ip-calc` | 本地验收完成；ChatGPT 独立复审 PASS | V2-05 `REPAIRED_PENDING_REVIEW`；负责人提供的 V2-06 结论；[WBS-PG-057 归档报告](https://github.com/Duoniu-ai/Codex/blob/bd7024250040e06ff7fb61b71e598f6583566613/output/playwright/cleanip-v2-wbs-pg-057-r1-ip-calc-en-regression-20261206/REPORT.md)；[验收矩阵](https://github.com/Duoniu-ai/Codex/blob/bd7024250040e06ff7fb61b71e598f6583566613/output/playwright/cleanip-v2-wbs-pg-057-r1-ip-calc-en-regression-20261206/metrics/matrix.json)；[SHA256](https://github.com/Duoniu-ai/Codex/blob/bd7024250040e06ff7fb61b71e598f6583566613/output/playwright/cleanip-v2-wbs-pg-057-r1-ip-calc-en-regression-20261206/SHA256SUMS)；归档 commit `bd7024250040e06ff7fb61b71e598f6583566613` | P1 | 无产品规则决策；必须保留自动探测预填值 | 六视口与全页；表头密度、字段标签、详情区标题结构、摘要卡标签与母版一致；计算、复制、自动预填真实可用；0 溢出、单 H1、0 真实页面错误 | 本地验收已关闭；PASS 不代表像素级 1:1 认证或生产部署通过 |
  | `WBS-PG-103` | 页面差异修复 | `/ua-parser` | 本地验收完成；ChatGPT 独立复审 PASS | V2-05 `REPAIRED_PENDING_REVIEW`；负责人提供的 V2-06 结论；[WBS-PG-103 报告](https://github.com/Duoniu-ai/Codex/blob/794acdfe2d2da32ea4efee2a82ca3c55f39dfbdf/output/playwright/cleanip-v2-wbs-pg-103-ua-parser-20261206/REPORT.md)；[验收矩阵](https://github.com/Duoniu-ai/Codex/blob/794acdfe2d2da32ea4efee2a82ca3c55f39dfbdf/output/playwright/cleanip-v2-wbs-pg-103-ua-parser-20261206/metrics/matrix.json)；[SHA256](https://github.com/Duoniu-ai/Codex/blob/794acdfe2d2da32ea4efee2a82ca3c55f39dfbdf/output/playwright/cleanip-v2-wbs-pg-103-ua-parser-20261206/SHA256SUMS)；归档 commit `794acdfe2d2da32ea4efee2a82ca3c55f39dfbdf` | P1 | 无产品规则决策 | 六视口与全页；补齐母版说明模块；字段中文标签、按钮/输入标签、系统版本提示、Raw JSON 标题、设备摘要和顺序正确；清空、恢复和解析交互保持通过 | 本地任务已关闭；PASS 不代表像素级 1:1 认证或生产部署通过 |
 -| `WBS-PG-029` | 页面差异修复 | `/card` | 本地验收完成 | SVG 生成契约与能力分析 + 独立复审；[WBS-PG-029 报告](https://github.com/Duoniu-ai/Codex/blob/ab4a3ade0cbc48c3bd32f129ed5aa6efbc664208/output/playwright/cleanip-v2-wbs-pg-029-card-20261206/REPORT.md)；[矩阵](https://github.com/Duoniu-ai/Codex/blob/ab4a3ade0cbc48c3bd32f129ed5aa6efbc664208/output/playwright/cleanip-v2-wbs-pg-029-card-20261206/MATRIX.json)；[SHA256](https://github.com/Duoniu-ai/Codex/blob/ab4a3ade0cbc48c3bd32f129ed5aa6efbc664208/output/playwright/cleanip-v2-wbs-pg-029-card-20261206/SHA256SUMS)；归档 commit `ab4a3ade0cbc48c3bd32f129ed5aa6efbc664208` | P1 | 印章语义与四位样式码映射仍需负责人决策；不得假造前端选项 | 六视口与全页通过：12/12 浏览器矩阵，0 页面错误、0 横向溢出、单 H1；44 主题属性接通 SVG；`zh-TW` 真实可用；不支持的印章/四位码明确显示未接入；预览、复制、刷新与随机组合可用 | 本地验收已关闭；不包含生产部署 |
-+| `WBS-PG-029` | 页面差异修复 | `/card` | 证据完成，待独立复审 | [英文 SVG 语言一致性修复报告](https://github.com/Duoniu-ai/Codex/blob/ebe51390bd89632abd04b8728645d0077a8242d2/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/REPORT.md)；[矩阵](https://github.com/Duoniu-ai/Codex/blob/ebe51390bd89632abd04b8728645d0077a8242d2/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/MATRIX.json)；[SHA256](https://github.com/Duoniu-ai/Codex/blob/ebe51390bd89632abd04b8728645d0077a8242d2/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/SHA256SUMS)；归档 commit `ebe51390bd89632abd04b8728645d0077a8242d2` | P1 | 印章语义、四字符完整映射和动态 demo 语义仍为 `NOT_VERIFIED`，不得判定符合要求 | `/card` 默认 `zh`、`/en/card` 默认 `en`；页面语言、样式码、预览地址和 SVG 实际文本一致；开发实例与构建产物均 12/12 矩阵 PASS；固定 IP computed font-size 数值为 `16` | 等待独立复审；不包含生产部署 |
++| `WBS-PG-029` | 页面差异修复 | `/card` | 证据完成，待独立复审 | [英文 SVG 语言一致性修复报告](https://github.com/Duoniu-ai/Codex/blob/4107bc32fd51cb43f5c8208bcb9d987da59e0fcb/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/REPORT.md)；[矩阵](https://github.com/Duoniu-ai/Codex/blob/4107bc32fd51cb43f5c8208bcb9d987da59e0fcb/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/MATRIX.json)；[SHA256](https://github.com/Duoniu-ai/Codex/blob/4107bc32fd51cb43f5c8208bcb9d987da59e0fcb/output/playwright/cleanip-v2-wbs-pg-029-card-language-20261213/SHA256SUMS)；归档 commit `4107bc32fd51cb43f5c8208bcb9d987da59e0fcb` | P1 | 印章语义、四字符完整映射和动态 demo 语义仍为 `NOT_VERIFIED`，不得判定符合要求 | `/card` 默认 `zh`、`/en/card` 默认 `en`；页面语言、样式码、预览地址和 SVG 实际文本一致；开发实例与构建产物均 12/12 矩阵 PASS；固定 IP computed font-size 数值为 `16` | 等待独立复审；不包含生产部署 |
  | `WBS-PG-015` | 页面差异修复 | `/asn` 入口 | 本地验收通过；ASN 类型权威语义待负责人裁决；254 地址 batch 未验证 | [实施报告](../docs/reports/ipscopes-cleanip-v2-wbs-pg-015-asn-implementation-20261208.md)；证据 `output/playwright/cleanip-v2-wbs-pg-015-asn-20261208/` | P1 | 本地 IPAtlas 历史不可用；当前实际字段为 PeeringDB 组织类型，产品是否只承诺该语义待裁决；254 地址 batch 仍为未验证候选 | 六视口 fixture 与真实数据、快速切换、loading/stale/error/unavailable、IPv6 不适用、显式 C 段/rDNS、构建产物浏览器矩阵均已完成；本地验收通过 | 本地验收已闭环；ASN 类型权威语义待负责人裁决，254 地址 batch 未验证；不得写成 3912 或生产验收通过 |
  
  ### 4.2 V2-05 已改善路由最终统一验收
