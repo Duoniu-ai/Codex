@@ -1,6 +1,6 @@
 {
-  "candidate": "http://127.0.0.1:3278",
-  "generatedAt": "2026-12-13T07:07:46.630Z",
+  "candidate": "http://127.0.0.1:3001",
+  "generatedAt": "2026-12-13T07:18:25.721Z",
   "checks": {
     "initialDefaultLanguage": true,
     "fixedInputTouchFont": true,
@@ -12,27 +12,29 @@
     "traditionalLabels": true,
     "glowRendered": true,
     "htmlHasDimensions": true,
+    "htmlUsesSelectedLanguage": true,
     "refreshRequestedSvg": true,
+    "refreshPreservedLanguage": true,
     "randomLongCode": true,
     "copied": true,
     "noPageErrors": true,
     "noHttpErrors": true
   },
-  "randomCode": "card-blueprint-480-zh-TW",
+  "randomCode": "card-monokai-720-zh-TW",
   "htmlCode": "<a href=\"https://ipscopes.com/10.0.0.1\"><img src=\"https://ipscopes.com/c/card-terminal-480-zh-TW.svg?ip=10.0.0.1\" width=\"480\" height=\"208\" alt=\"IP information card\"></a>",
   "fixedInputComputedFontSizePx": 16,
   "previewLanguageEvidence": {
     "initial": {
       "pathname": "/c/report-clean-480-zh.svg",
-      "sha256": "8c0f3c518a32d0fa381cdd5ee289ff49376c823157ab995430451f82a3798515",
+      "sha256": "5c5923defb31a6c157a617d29f5117a902d5807fb9244a836d59d83f88b3d5c0",
       "lang": "zh",
+      "variant": "report",
       "expectedLabels": [
         "IP 信息报告 · IPSCOPES.COM"
       ],
       "unexpectedLabels": [
-        "IP Report · IPSCOPES.COM",
         "IP 資訊報告 · IPSCOPES.COM",
-        "PURITY SCORE"
+        "IP Report · IPSCOPES.COM"
       ],
       "expectedLabelsPresent": true,
       "unexpectedLabelsAbsent": true,
@@ -40,15 +42,15 @@
     },
     "traditional": {
       "pathname": "/c/report-mist-480-zh-TW.svg",
-      "sha256": "6c6240893aba9447f7a9b1f77ecc29e046a45f9f6cd79d2280dd120c8ed9d973",
+      "sha256": "31916bdb3bc41e309dbfae7b8829706761118e1963cd85e1222629317d71dfb6",
       "lang": "zh-TW",
+      "variant": "report",
       "expectedLabels": [
         "IP 資訊報告 · IPSCOPES.COM"
       ],
       "unexpectedLabels": [
         "IP 信息报告 · IPSCOPES.COM",
-        "IP Report · IPSCOPES.COM",
-        "PURITY SCORE"
+        "IP Report · IPSCOPES.COM"
       ],
       "expectedLabelsPresent": true,
       "unexpectedLabelsAbsent": true,
@@ -56,15 +58,15 @@
     },
     "english": {
       "pathname": "/c/report-mist-480-en.svg",
-      "sha256": "8760f6f3c3d08ea89d9bfd23d280b3373a0de12a72eae7f316b8ced99613bb02",
+      "sha256": "94cae2aed26fdaa8ecf0ba0273383880cc24d4ee434615b31608c739305f9ae2",
       "lang": "en",
+      "variant": "report",
       "expectedLabels": [
         "IP Report · IPSCOPES.COM"
       ],
       "unexpectedLabels": [
         "IP 信息报告 · IPSCOPES.COM",
-        "IP 資訊報告 · IPSCOPES.COM",
-        "纯净度评分"
+        "IP 資訊報告 · IPSCOPES.COM"
       ],
       "expectedLabelsPresent": true,
       "unexpectedLabelsAbsent": true,
@@ -72,15 +74,31 @@
     },
     "simplified": {
       "pathname": "/c/report-mist-480-zh.svg",
-      "sha256": "4f683d710bd4562cc4992d4cdefcdc3fafbece016d32c23cf29fc423ac3897ef",
+      "sha256": "96a5667a5dad4443a68944c872ea16932d0574b3a73ba35c2c7d0d7420b1dffc",
       "lang": "zh",
+      "variant": "report",
       "expectedLabels": [
         "IP 信息报告 · IPSCOPES.COM"
       ],
       "unexpectedLabels": [
-        "IP Report · IPSCOPES.COM",
         "IP 資訊報告 · IPSCOPES.COM",
-        "PURITY SCORE"
+        "IP Report · IPSCOPES.COM"
+      ],
+      "expectedLabelsPresent": true,
+      "unexpectedLabelsAbsent": true,
+      "matches": true
+    },
+    "refresh": {
+      "pathname": "/c/card-terminal-480-zh-TW.svg",
+      "sha256": "8a97bc01de5f7bb5286d1c6ec4bc197006695a43096fdb71ec5766c436574f93",
+      "lang": "zh-TW",
+      "variant": "card",
+      "expectedLabels": [
+        "IP 資訊卡 · IPSCOPES.COM"
+      ],
+      "unexpectedLabels": [
+        "IP 信息卡 · IPSCOPES.COM",
+        "IP Card · IPSCOPES.COM"
       ],
       "expectedLabelsPresent": true,
       "unexpectedLabelsAbsent": true,
@@ -94,16 +112,16 @@
     "pageErrors": [],
     "requestFailures": [
       {
-        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c91v9267384119za208zd9267384119xf1&_p=1797145663207&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1977383763&are=1&cid=2103937965.1797145663&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=390x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737&sid=1797145663&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard%3Flayout%3Dreport%26theme%3Dclean%26w%3D480&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=313",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c91v9267384119za208zd9267384119xf1&_p=1797146302233&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=193930326&are=1&cid=1982838488.1797146303&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=390x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=1&tag_exp=115938465~115938468~119404696~120213116~120385423~124706729~124706737&sid=1797146302&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard%3Flayout%3Dreport%26theme%3Dclean%26w%3D480&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=335",
         "reason": "net::ERR_ABORTED"
       },
       {
-        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c91v9267384119za200zd9267384119xf1&_p=1797145663207&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1977383763&_eu=AEEAAAQ&ae=a&are=1&cid=2103937965.1797145663&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=390x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=2&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737&sid=1797145663&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard%3Flayout%3Dreport%26theme%3Dclean%26w%3D480&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=form_start&ep.form_id=&ep.form_destination=http%3A%2F%2F127.0.0.1%3A3278%2Fcard%3Flayout%3Dreport%26theme%3Dclean%26w%3D480&epn.form_length=2&ep.first_field_id=&ep.first_field_type=text&epn.first_field_position=1&_et=774&tfd=2859",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-V18FDZWDVT&gtm=45je6c91v9267384119za200zd9267384119xf1&_p=1797146302233&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=193930326&_eu=AEEAAAQ&ae=a&are=1&cid=1982838488.1797146303&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=390x844&uaa=x86&uab=64&uafvl=Not%253DA%253FBrand%3B99.0.0.0%7CHeadlessChrome%3B151.0.7922.34%7CChromium%3B151.0.7922.34&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=zh-cn&_s=2&tag_exp=115938465~115938468~119404696~120213116~120385423~124706729~124706737&sid=1797146302&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fcard%3Flayout%3Dreport%26theme%3Dclean%26w%3D480&dt=IP%20%E4%BF%A1%E6%81%AF%E5%8D%A1%E7%89%87%E7%94%9F%E6%88%90%E5%99%A8%EF%BC%9A%E8%AE%BA%E5%9D%9B%E7%AD%BE%E5%90%8D%20%2F%20%E5%8D%9A%E5%AE%A2%20%2F%20README%20%E5%B5%8C%E5%85%A5%20-%20IPScopes&en=form_start&ep.form_id=&ep.form_destination=http%3A%2F%2F127.0.0.1%3A3001%2Fcard%3Flayout%3Dreport%26theme%3Dclean%26w%3D480&epn.form_length=2&ep.first_field_id=&ep.first_field_type=text&epn.first_field_position=1&_et=802&tfd=2902",
         "reason": "net::ERR_ABORTED"
       }
     ],
     "httpErrors": [],
-    "svgRequests": 223
+    "svgRequests": 224
   },
   "pass": true
 }

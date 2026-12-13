@@ -1,6 +1,6 @@
 {
-  "candidate": "http://127.0.0.1:3279",
-  "generatedAt": "2026-12-13T07:09:38.737Z",
+  "candidate": "http://127.0.0.1:3280",
+  "generatedAt": "2026-12-13T07:19:58.053Z",
   "viewports": [
     {
       "width": 1440,
@@ -69,19 +69,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "zh",
+          "variant": "report",
           "expectedLabels": [
             "IP 信息报告 · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
-            "IP Report · IPSCOPES.COM",
             "IP 資訊報告 · IPSCOPES.COM",
-            "PURITY SCORE"
+            "IP Report · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgSha256": "0be576afe3a166e64934d317e1ee15edc16c930cb4c3b8905cba204255b35949",
         "svgArtifact": "artifacts/matrix-zh-1440.svg"
       },
       "diagnostics": {
@@ -128,19 +128,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "en",
+          "variant": "report",
           "expectedLabels": [
             "IP Report · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
             "IP 信息报告 · IPSCOPES.COM",
-            "IP 資訊報告 · IPSCOPES.COM",
-            "纯净度评分"
+            "IP 資訊報告 · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgSha256": "aa154d16a9c9762fcb4ac40779596256daa7a6146f3915d9b812edb84f2a9412",
         "svgArtifact": "artifacts/matrix-en-1440.svg"
       },
       "diagnostics": {
@@ -187,19 +187,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "zh",
+          "variant": "report",
           "expectedLabels": [
             "IP 信息报告 · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
-            "IP Report · IPSCOPES.COM",
             "IP 資訊報告 · IPSCOPES.COM",
-            "PURITY SCORE"
+            "IP Report · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgSha256": "0be576afe3a166e64934d317e1ee15edc16c930cb4c3b8905cba204255b35949",
         "svgArtifact": "artifacts/matrix-zh-1280.svg"
       },
       "diagnostics": {
@@ -246,19 +246,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "en",
+          "variant": "report",
           "expectedLabels": [
             "IP Report · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
             "IP 信息报告 · IPSCOPES.COM",
-            "IP 資訊報告 · IPSCOPES.COM",
-            "纯净度评分"
+            "IP 資訊報告 · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgSha256": "aa154d16a9c9762fcb4ac40779596256daa7a6146f3915d9b812edb84f2a9412",
         "svgArtifact": "artifacts/matrix-en-1280.svg"
       },
       "diagnostics": {
@@ -305,19 +305,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "zh",
+          "variant": "report",
           "expectedLabels": [
             "IP 信息报告 · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
-            "IP Report · IPSCOPES.COM",
             "IP 資訊報告 · IPSCOPES.COM",
-            "PURITY SCORE"
+            "IP Report · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgSha256": "0be576afe3a166e64934d317e1ee15edc16c930cb4c3b8905cba204255b35949",
         "svgArtifact": "artifacts/matrix-zh-1024.svg"
       },
       "diagnostics": {
@@ -364,19 +364,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "en",
+          "variant": "report",
           "expectedLabels": [
             "IP Report · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
             "IP 信息报告 · IPSCOPES.COM",
-            "IP 資訊報告 · IPSCOPES.COM",
-            "纯净度评分"
+            "IP 資訊報告 · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgSha256": "aa154d16a9c9762fcb4ac40779596256daa7a6146f3915d9b812edb84f2a9412",
         "svgArtifact": "artifacts/matrix-en-1024.svg"
       },
       "diagnostics": {
@@ -423,19 +423,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "zh",
+          "variant": "report",
           "expectedLabels": [
             "IP 信息报告 · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
-            "IP Report · IPSCOPES.COM",
             "IP 資訊報告 · IPSCOPES.COM",
-            "PURITY SCORE"
+            "IP Report · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgSha256": "0be576afe3a166e64934d317e1ee15edc16c930cb4c3b8905cba204255b35949",
         "svgArtifact": "artifacts/matrix-zh-768.svg"
       },
       "diagnostics": {
@@ -482,19 +482,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "en",
+          "variant": "report",
           "expectedLabels": [
             "IP Report · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
             "IP 信息报告 · IPSCOPES.COM",
-            "IP 資訊報告 · IPSCOPES.COM",
-            "纯净度评分"
+            "IP 資訊報告 · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgSha256": "aa154d16a9c9762fcb4ac40779596256daa7a6146f3915d9b812edb84f2a9412",
         "svgArtifact": "artifacts/matrix-en-768.svg"
       },
       "diagnostics": {
@@ -541,19 +541,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "zh",
+          "variant": "report",
           "expectedLabels": [
             "IP 信息报告 · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
-            "IP Report · IPSCOPES.COM",
             "IP 資訊報告 · IPSCOPES.COM",
-            "PURITY SCORE"
+            "IP Report · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgSha256": "0be576afe3a166e64934d317e1ee15edc16c930cb4c3b8905cba204255b35949",
         "svgArtifact": "artifacts/matrix-zh-390.svg"
       },
       "diagnostics": {
@@ -600,19 +600,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "en",
+          "variant": "report",
           "expectedLabels": [
             "IP Report · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
             "IP 信息报告 · IPSCOPES.COM",
-            "IP 資訊報告 · IPSCOPES.COM",
-            "纯净度评分"
+            "IP 資訊報告 · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgSha256": "aa154d16a9c9762fcb4ac40779596256daa7a6146f3915d9b812edb84f2a9412",
         "svgArtifact": "artifacts/matrix-en-390.svg"
       },
       "diagnostics": {
@@ -659,19 +659,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "zh",
+          "variant": "report",
           "expectedLabels": [
             "IP 信息报告 · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
-            "IP Report · IPSCOPES.COM",
             "IP 資訊報告 · IPSCOPES.COM",
-            "PURITY SCORE"
+            "IP Report · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgSha256": "0be576afe3a166e64934d317e1ee15edc16c930cb4c3b8905cba204255b35949",
         "svgArtifact": "artifacts/matrix-zh-320.svg"
       },
       "diagnostics": {
@@ -718,19 +718,19 @@
         "svgRobots": "noindex",
         "svgLanguageEvidence": {
           "lang": "en",
+          "variant": "report",
           "expectedLabels": [
             "IP Report · IPSCOPES.COM"
           ],
           "unexpectedLabels": [
             "IP 信息报告 · IPSCOPES.COM",
-            "IP 資訊報告 · IPSCOPES.COM",
-            "纯净度评分"
+            "IP 資訊報告 · IPSCOPES.COM"
           ],
           "expectedLabelsPresent": true,
           "unexpectedLabelsAbsent": true,
           "matches": true
         },
-        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgSha256": "aa154d16a9c9762fcb4ac40779596256daa7a6146f3915d9b812edb84f2a9412",
         "svgArtifact": "artifacts/matrix-en-320.svg"
       },
       "diagnostics": {

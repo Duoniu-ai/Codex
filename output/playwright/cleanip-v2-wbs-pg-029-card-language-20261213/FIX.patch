@@ -2222,10 +2222,10 @@ index 0000000..7df27c6
 +})
 diff --git a/scripts/ui/verify-wbs-pg-029-card.mjs b/scripts/ui/verify-wbs-pg-029-card.mjs
 new file mode 100644
-index 0000000..3f37dc3
+index 0000000..598ed4b
 --- /dev/null
 +++ b/scripts/ui/verify-wbs-pg-029-card.mjs
-@@ -0,0 +1,552 @@
+@@ -0,0 +1,567 @@
 +#!/usr/bin/env node
 +
 +import { createHash } from 'node:crypto'
@@ -2249,16 +2249,16 @@ index 0000000..3f37dc3
 +]
 +const SVG_LANGUAGE_MARKERS = {
 +  zh: {
-+    expected: ['IP 信息报告 · IPSCOPES.COM'],
-+    unexpected: ['IP Report · IPSCOPES.COM', 'IP 資訊報告 · IPSCOPES.COM', 'PURITY SCORE'],
++    report: 'IP 信息报告 · IPSCOPES.COM',
++    card: 'IP 信息卡 · IPSCOPES.COM',
 +  },
 +  'zh-TW': {
-+    expected: ['IP 資訊報告 · IPSCOPES.COM'],
-+    unexpected: ['IP 信息报告 · IPSCOPES.COM', 'IP Report · IPSCOPES.COM', 'PURITY SCORE'],
++    report: 'IP 資訊報告 · IPSCOPES.COM',
++    card: 'IP 資訊卡 · IPSCOPES.COM',
 +  },
 +  en: {
-+    expected: ['IP Report · IPSCOPES.COM'],
-+    unexpected: ['IP 信息报告 · IPSCOPES.COM', 'IP 資訊報告 · IPSCOPES.COM', '纯净度评分'],
++    report: 'IP Report · IPSCOPES.COM',
++    card: 'IP Card · IPSCOPES.COM',
 +  },
 +}
 +
@@ -2354,15 +2354,20 @@ index 0000000..3f37dc3
 +  return /-(zh-TW|zh|en)\.svg$/.exec(pathname)?.[1] || ''
 +}
 +
-+function inspectSvgLanguage(text, lang) {
++function inspectSvgLanguage(text, lang, variant = 'report') {
 +  const markers = SVG_LANGUAGE_MARKERS[lang]
 +  if (!markers) throw new Error(`Unsupported SVG language: ${lang}`)
-+  const expectedLabelsPresent = markers.expected.every((label) => text.includes(label))
-+  const unexpectedLabelsAbsent = markers.unexpected.every((label) => !text.includes(label))
++  const expected = [markers[variant]]
++  const unexpected = Object.values(SVG_LANGUAGE_MARKERS)
++    .map((entry) => entry[variant])
++    .filter((label) => label !== markers[variant])
++  const expectedLabelsPresent = expected.every((label) => text.includes(label))
++  const unexpectedLabelsAbsent = unexpected.every((label) => !text.includes(label))
 +  return {
 +    lang,
-+    expectedLabels: markers.expected,
-+    unexpectedLabels: markers.unexpected,
++    variant,
++    expectedLabels: expected,
++    unexpectedLabels: unexpected,
 +    expectedLabelsPresent,
 +    unexpectedLabelsAbsent,
 +    matches: expectedLabelsPresent && unexpectedLabelsAbsent,
@@ -2643,6 +2648,8 @@ index 0000000..3f37dc3
 +  )
 +  await page.waitForTimeout(1000)
 +  const svgRequestsAfterRefresh = diagnostics.svgRequests
++  const refreshPreview = await readPreviewSvg(page)
++  const refreshLanguage = inspectSvgLanguage(refreshPreview.text, 'zh-TW', 'card')
 +
 +  await page.getByRole('button', { name: '随机组合', exact: true }).click()
 +  await page.waitForFunction(() => {
@@ -2685,7 +2692,10 @@ index 0000000..3f37dc3
 +      && glowSvg.text.includes('rx="10"'),
 +    htmlHasDimensions: Boolean(htmlCode?.includes('width="480"'))
 +      && Boolean(htmlCode?.includes('height="208"')),
++    htmlUsesSelectedLanguage: Boolean(htmlCode?.includes('/c/card-terminal-480-zh-TW.svg')),
 +    refreshRequestedSvg: svgRequestsAfterRefresh > svgRequestsBeforeRefresh,
++    refreshPreservedLanguage: refreshPreview.pathname === '/c/card-terminal-480-zh-TW.svg'
++      && refreshLanguage.matches,
 +    randomLongCode: Boolean(randomCode?.trim()),
 +    copied,
 +    noPageErrors: diagnostics.pageErrors.length === 0,
@@ -2718,6 +2728,11 @@ index 0000000..3f37dc3
 +        pathname: simplifiedPreview.pathname,
 +        sha256: hashText(simplifiedPreview.text),
 +        ...simplifiedLanguage,
++      },
++      refresh: {
++        pathname: refreshPreview.pathname,
++        sha256: hashText(refreshPreview.text),
++        ...refreshLanguage,
 +      },
 +    },
 +    svgRequestsBeforeRefresh,

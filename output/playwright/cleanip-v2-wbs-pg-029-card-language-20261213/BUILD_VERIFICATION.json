@@ -28,12 +28,12 @@
   },
   "browser": {
     "development": {
-      "candidate": "http://127.0.0.1:3278",
+      "candidate": "http://127.0.0.1:3001",
       "matrix": "12/12 PASS",
       "functional": "PASS"
     },
     "builtArtifact": {
-      "candidate": "http://127.0.0.1:3279",
+      "candidate": "http://127.0.0.1:3280",
       "matrix": "12/12 PASS",
       "functional": "PASS"
     }
