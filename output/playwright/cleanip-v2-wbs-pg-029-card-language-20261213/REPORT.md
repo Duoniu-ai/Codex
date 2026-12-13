@@ -1,4 +1,4 @@
-# WBS-PG-029 `/card` 英文 SVG 语言一致性修复与独立复审补充
+# WBS-PG-029 `/card` 英文 SVG 语言一致性修复与补丁范围修订
 
 ## 状态
 
@@ -10,6 +10,21 @@
 - Database writes: `NONE`
 - Service restart: `NONE`
 - DNS/CDN/Cloudflare changes: `NONE`
+
+## 补丁范围修订
+
+ChatGPT 复审指出旧 `FIX.patch` 混入 `PROJECT_STATE.md` 和 `tasks/current.md`。
+只读核查确认：
+
+- `PROJECT_STATE.md` 在本轮首次快照时已经 dirty，当前差异混合既有项目和
+  PG-029 新增段落；既有大段内容的归属保持 `OWNERSHIP_NOT_VERIFIED`。
+- `tasks/current.md` 在快照时相对 HEAD 干净，后续单行变更可确认属于
+  PG-029 归档元数据。
+- 两个状态文档均不进入 `FIX.patch`，保持工作区原样，未恢复、覆盖或回滚。
+- 状态文档差异单独保存在
+  `STATE_DOCUMENTS_NOT_FOR_APPLICATION.patch`，只用于审计，不得应用。
+
+详细证据见 `STATE_DOCUMENT_OWNERSHIP.md` 和 `PATCH_MANIFEST.md`。
 
 ## 根因
 
@@ -42,10 +57,10 @@
 - `shared/constants/card.ts`
 - `tests/wbs-pg-029-card-upgrade.test.ts`
 - `scripts/ui/verify-wbs-pg-029-card.mjs`
-- `PROJECT_STATE.md`
-- `tasks/current.md`
 
-修复补丁：`FIX.patch`
+修复补丁：`FIX.patch`，严格限定为上述 4 个文件。
+
+状态文档仅保留审计差异：`STATE_DOCUMENTS_NOT_FOR_APPLICATION.patch`。
 
 ## CleanIP V2 母版能力核实
 
@@ -76,6 +91,8 @@
 - TypeScript：`PASS`
 - `git diff --check`：`PASS`
 - 固定 IP 输入框 computed font-size：`16px`
+- 严格补丁在 source HEAD 临时副本中 `git apply --check` 及实际应用：`PASS`
+- 临时副本应用后的 4 个文件 SHA-256 与当前 PG-029 源文件逐项一致
 
 ## 浏览器矩阵
 
@@ -100,6 +117,9 @@
 
 - `MATRIX.json`
 - `FUNCTIONAL.json`
+- `EVIDENCE_VALIDATION.md`
+- `STATE_DOCUMENT_OWNERSHIP.md`
+- `PATCH_MANIFEST.md`
 - `artifacts/matrix-*.svg`
 - `screenshots/`
 - 构建产物独立证据目录：`../cleanip-v2-wbs-pg-029-card-language-built-20261213/`
@@ -135,6 +155,24 @@ npm run build:post
 - `BUILD_NUXT_FALLBACK.log`
 - `BUILD_POST_FALLBACK.log`
 
+上节 `FAIL` 只描述原始 `build:isolated` 命令；本节 `PASS` 只描述备用
+`build:nuxt` + `build:post` 路径。二者事实保持分开，不解释为同一命令成功。
+
+## 现有证据静态核实
+
+本轮未重新执行浏览器矩阵或功能测试。对已归档结果的静态核对如下：
+
+- 开发实例矩阵：`12/12 PASS`，`failed=0`。
+- 构建产物矩阵：`12/12 PASS`，`failed=0`。
+- 开发实例 Functional：`17/17` 为 `true`。
+- 构建产物 Functional：`17/17` 为 `true`。
+- 英文 SVG 断言 `IP Report · IPSCOPES.COM`。
+- 简中 SVG 断言 `IP 信息报告 · IPSCOPES.COM`。
+- 繁中 SVG 断言 `IP 資訊報告 · IPSCOPES.COM`。
+- 繁中信息卡刷新断言 `IP 資訊卡 · IPSCOPES.COM`。
+
+详细静态核对记录见 `EVIDENCE_VALIDATION.md`。
+
 ## 风险与未处理项
 
 - 四字符旧样式码的完整映射仍为 `NOT_VERIFIED`。
@@ -142,9 +180,12 @@ npm run build:post
 - `demo=1` 的动态数据语义仍为 `NOT_VERIFIED`。
 - 本任务未进入 `WBS-PG-015 /asn`。
 - 本任务不代表生产或 3912 环境验收通过。
+- `PROJECT_STATE.md` 中既有 dirty 内容的归属仍为 `OWNERSHIP_NOT_VERIFIED`；
+  本轮未尝试清理或重写其他项目状态。
 
 ## 结论
 
 英文路由默认 SVG 语言错误已修复，页面语言、样式码、预览请求和 SVG 实际内容
-现在由浏览器矩阵联合校验。实现、开发实例、备用构建和构建产物实例均已通过；
-等待独立复审。
+现在由浏览器矩阵联合校验。PG-029 源码补丁已与状态文档分离；实现、开发实例、
+备用构建和构建产物实例的既有证据保持有效。最终状态继续为
+`EVIDENCE_COMPLETION_PENDING_INDEPENDENT_REVIEW`，等待 ChatGPT 下一轮独立复审。

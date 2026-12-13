@@ -1,6 +1,9 @@
+[PG029_SOURCE_PATCH]
  M app/pages/card.vue
  M shared/constants/card.ts
- M PROJECT_STATE.md
- M tasks/current.md
 ?? tests/wbs-pg-029-card-upgrade.test.ts
 ?? scripts/ui/verify-wbs-pg-029-card.mjs
+
+[EXCLUDED_STATE_DOCUMENTS]
+ M PROJECT_STATE.md | OWNERSHIP_MIXED | OWNERSHIP_NOT_VERIFIED for pre-existing dirty content
+ M tasks/current.md | PG029_METADATA_VERIFIED | excluded from implementation patch
