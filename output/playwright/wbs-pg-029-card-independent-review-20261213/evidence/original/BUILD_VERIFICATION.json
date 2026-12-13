@@ -1,0 +1,30 @@
+{
+  "sourceHead": "dffc3282ea014519133f73aa945e7c6ae8bb6045",
+  "isolatedWorkflow": {
+    "command": "npm run build:isolated -- --lane wbs-pg-029-card --skip-install",
+    "status": "FAILED",
+    "failure": "native-island.js is stale",
+    "classification": "unrelated-existing-build-gate",
+    "manifest": "/home/ubuntu/IPScopes-builds/artifacts/20261206T072628913Z-wbs-pg-029-card-dffc3282ea01/BUILD_MANIFEST.json",
+    "log": "/home/ubuntu/IPScopes-builds/artifacts/20261206T072628913Z-wbs-pg-029-card-dffc3282ea01/BUILD_LOG.txt"
+  },
+  "fallbackBuild": {
+    "snapshot": "/home/ubuntu/IPScopes-builds/snapshots/20261206T072628913Z-wbs-pg-029-card-dffc3282ea01/src",
+    "nuxtBuild": "PASS",
+    "postBuild": "PASS",
+    "buildId": "abd2f500-e9c7-4fd0-a217-99f7d2f76f76",
+    "outputPath": "/home/ubuntu/IPScopes-builds/snapshots/20261206T072628913Z-wbs-pg-029-card-dffc3282ea01/src/.output",
+    "builtArtifactChecks": [
+      "zh-TW labels are present in the server SVG chunk.",
+      "linearGradient, pattern and glow implementations are present in the server SVG chunk.",
+      "The production server returned /card and /en/card successfully."
+    ]
+  },
+  "productionArtifactRuntime": {
+    "candidate": "http://127.0.0.1:3279",
+    "matrix": "12/12 PASS",
+    "functional": "PASS",
+    "evidence": "output/playwright/cleanip-v2-wbs-pg-029-card-built-20261206"
+  },
+  "deployment": "NOT_PERFORMED"
+}

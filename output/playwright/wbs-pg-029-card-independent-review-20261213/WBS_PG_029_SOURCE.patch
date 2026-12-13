@@ -1,0 +1,1153 @@
+diff --git a/app/pages/card.vue b/app/pages/card.vue
+index 36a536ab9f9d39fe41113b3d204aeda93c3bddc9..244d15f8dee1e85af277712699430cabdd2a60bd 100644
+--- a/app/pages/card.vue
++++ b/app/pages/card.vue
+@@ -10,11 +10,17 @@
+     tone="var(--color-success)"
+   />
+ 
+-  <section class="section-tools u-legacy-1e537739be" >
+-    <div class="container-tools page-card">
+-      <div class="gen">
+-        <div class="gen__options">
+-          <fieldset class="opt">
++  <section class="section-tools u-legacy-1e537739be">
++    <div class="container-tools page-card card-studio-shell">
++      <div class="gen card-studio">
++        <ResultCard
++          class="card-controls"
++          :kicker="L('CONFIGURE', 'CONFIGURE')"
++          :title="L('配置卡片', 'Configure your card')"
++          :sub="L('版式、主题、尺寸和语言都会同步到预览与嵌入代码。', 'Layout, theme, size and language stay in sync with the preview and embed code.')"
++        >
++          <div class="card-controls__body">
++          <fieldset class="opt card-config-group">
+             <legend class="opt__label">{{ L('版式', 'Layout') }}</legend>
+             <div class="opt__row">
+               <button
+@@ -25,8 +31,8 @@
+             </div>
+           </fieldset>
+ 
+-          <fieldset class="opt">
+-            <legend class="opt__label">{{ L('主题', 'Theme') }}</legend>
++          <fieldset class="opt card-config-group">
++            <legend class="opt__label">{{ L('主题配色', 'Theme palette') }}</legend>
+             <div class="opt__row">
+               <button type="button" class="pill" :aria-pressed="randomTheme" @click="pickRandomTheme">
+                 <i class="fa-solid fa-shuffle text-xs" aria-hidden="true" />{{ L('每次随机', 'Random each time') }}
+@@ -49,10 +55,13 @@
+                 </button>
+               </div>
+             </div>
++            <p class="opt__hint">
++              {{ L('44 个主题均会参与 SVG 绘制，包括其配色、渐变、纹理、边框、圆角和字体。', 'All 44 themes participate in SVG rendering, including their palette, gradients, textures, frames, radii and fonts.') }}
++            </p>
+           </fieldset>
+ 
+-          <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+-            <fieldset class="opt">
++          <div class="card-config-grid">
++            <fieldset class="opt card-config-group">
+               <legend class="opt__label">{{ L('宽度', 'Width') }}</legend>
+               <div class="opt__row">
+                 <button
+@@ -63,16 +72,27 @@
+               <p class="opt__hint">{{ L('高度按版式比例自动计算', 'Height is computed from the layout ratio') }}</p>
+             </fieldset>
+ 
+-            <fieldset class="opt">
++            <fieldset class="opt card-config-group">
+               <legend class="opt__label">{{ L('卡片语言', 'Card language') }}</legend>
+               <div class="opt__row">
+-                <button type="button" class="pill" :aria-pressed="lang === 'zh'" @click="lang = 'zh'">中文</button>
+-                <button type="button" class="pill" :aria-pressed="lang === 'en'" @click="lang = 'en'">English</button>
++                <button type="button" class="pill" lang="zh-CN" :aria-pressed="lang === 'zh'" @click="lang = 'zh'">简体中文</button>
++                <button type="button" class="pill" lang="zh-TW" :aria-pressed="lang === 'zh-TW'" @click="lang = 'zh-TW'">繁體中文</button>
++                <button type="button" class="pill" lang="en" :aria-pressed="lang === 'en'" @click="lang = 'en'">English</button>
+               </div>
+             </fieldset>
+           </div>
+ 
+-          <fieldset class="opt">
++          <div class="card-capability" role="note" aria-label="印章能力状态">
++            <div class="card-capability__head">
++              <span class="opt__label">{{ L('印章', 'Stamps') }}</span>
++              <DnStatusBadge tone="unknown" :label="L('尚未接入', 'Not connected')" />
++            </div>
++            <p class="opt__hint">
++              {{ L('当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。', 'The SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.') }}
++            </p>
++          </div>
++
++          <fieldset class="opt card-config-group">
+             <legend class="opt__label">{{ L('显示的 IP', 'IP to display') }}</legend>
+             <div class="opt__row">
+               <button type="button" class="pill" :aria-pressed="source === 'visitor'" @click="source = 'visitor'">
+@@ -87,24 +107,33 @@
+                 v-model="ipInput" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+                 :placeholder="L('输入要展示的 IP，如 1.1.1.1', 'Enter the IP to display, e.g. 1.1.1.1')" class="fixed-ip__input"
+               >
+-              <button type="submit" class="btn btn--primary" :disabled="status === 'checking'">{{ L('检测并生成', 'Check and generate') }}</button>
++              <DnButton class="fixed-ip__submit" size="md" :disabled="status === 'checking'" @click="applyFixed">
++                {{ L('检测并生成', 'Check and generate') }}
++              </DnButton>
+             </form>
+           </fieldset>
+ 
+-          <div class="flex flex-wrap gap-2">
+-            <button type="button" class="btn" @click="shuffle">
+-              <i class="fa-solid fa-shuffle text-xs" aria-hidden="true" />{{ L('随机组合', 'Randomise') }}
+-            </button>
+-            <button type="button" class="btn" @click="refresh">
+-              <i class="fa-solid fa-rotate text-xs" aria-hidden="true" />{{ L('刷新预览', 'Refresh preview') }}
+-            </button>
++          <div class="card-actions">
++            <DnButton variant="secondary" size="md" icon="swap" @click="shuffle">
++              {{ L('随机组合', 'Randomise') }}
++            </DnButton>
++            <DnButton variant="secondary" size="md" icon="refresh" @click="refresh">
++              {{ L('刷新预览', 'Refresh preview') }}
++            </DnButton>
+           </div>
+-        </div>
+-
+-        <div class="gen__output">
++          </div>
++        </ResultCard>
++
++        <div class="gen__output card-studio__output">
++          <ResultCard
++            class="card-preview"
++            :kicker="L('LIVE PREVIEW', 'LIVE PREVIEW')"
++            :title="L('实时预览', 'Live preview')"
++            :sub="`${width} × ${height}`"
++          >
+           <div class="preview">
+             <div class="preview__head">
+-              <span class="opt__label">{{ L('实时预览', 'Live preview') }}</span>
++              <span class="preview__label">{{ L('实际 SVG 输出', 'Actual SVG output') }}</span>
+               <span class="preview__meta">
+                 <span class="style-code" :title="styleCodeHint">{{ L('样式码', 'Style code') }} <b>{{ code }}</b></span>
+                 <span class="tabular-nums">{{ width }} × {{ height }}</span>
+@@ -114,9 +143,14 @@
+               <img
+                 :key="previewSrc" :src="previewSrc" :width="width" :height="height"
+                 :alt="L('IP 信息卡片', 'IP info card')" class="preview__img"
++                @load="previewImageFailed = false"
++                @error="previewImageFailed = true"
+               >
++              <p v-if="previewImageFailed" class="preview__image-error" role="alert">
++                {{ L('SVG 预览加载失败；请检查样式码或稍后刷新。', 'The SVG preview could not load; check the style code or refresh shortly.') }}
++              </p>
+             </div>
+-            <p class="preview__note" :data-tone="noteTone">
++            <p class="preview__note" :data-tone="noteTone" aria-live="polite">
+               <template v-if="source === 'fixed'">
+                 <span v-if="status === 'checking'">{{ L(`正在检测 ${appliedIp}…`, `Checking ${appliedIp}…`) }}</span>
+                 <span v-else-if="status === 'done'">{{ L(`${appliedIp} 已检测，预览已更新。`, `${appliedIp} checked, the preview has been updated.`) }}</span>
+@@ -134,10 +168,27 @@
+               
+               <span v-if="view && !view.available"> {{ view.reason }}</span>
+             </p>
++            <p class="preview__code-note">
++              {{ L('当前样式码使用“版式-主题-宽度-语言”长格式；母版四位码尚未建立映射。', 'The current style code uses the readable layout-theme-width-language format; the legacy four-character code has no mapping yet.') }}
++            </p>
+           </div>
+-
++          <DnSection
++            v-if="view"
++            class="card-preview__facts"
++            :fields="previewFields"
++            :columns="2"
++            :locale="isEn ? 'en' : 'zh'"
++          />
++          </ResultCard>
++
++          <ResultCard
++            class="card-codes"
++            :kicker="L('EMBED', 'EMBED')"
++            :title="L('嵌入代码', 'Embed code')"
++            :sub="L('复制后即可用于签名、README 或博客。', 'Copy it into a signature, README or blog.')"
++          >
+           <div class="codes">
+-            <div class="codes__tabs" role="tablist">
++            <div class="codes__tabs" role="tablist" aria-label="嵌入代码格式">
+               <button
+                 v-for="c in CODES" :key="c.id" type="button" role="tab" class="codes__tab"
+                 :aria-selected="tab === c.id" @click="tab = c.id"
+@@ -149,17 +200,21 @@
+                 <span class="codes__count">{{ L(`${activeCode.value.length} 个字符`, `${activeCode.value.length} characters`) }}</span>
+               </p>
+               <pre class="codes__pre">{{ activeCode.value }}</pre>
+-              <button type="button" class="btn btn--primary codes__copy" @click="copy">
+-                <i :class="copied ? 'fa-solid fa-check text-xs' : 'fa-solid fa-copy text-xs'" aria-hidden="true" />{{ copied ? L('已复制', 'Copied') : L('复制', 'Copy') }}
+-              </button>
++              <DnButton class="codes__copy" size="md" :icon="copied ? 'check' : 'copy'" @click="copy">
++                {{ copied ? L('已复制', 'Copied') : L('复制', 'Copy') }}
++              </DnButton>
+             </div>
+           </div>
++          </ResultCard>
+         </div>
+       </div>
+ 
+-      <div class="gallery">
+-        <h2 class="gallery__title">{{ L('全部主题', 'All themes') }}</h2>
+-        <p class="gallery__desc">{{ L(`${variantInfo.zh}版式 · 共 ${CARD_THEMES.length} 套 · 点击即可选用`, `Layout: ${variantInfo.en} · ${CARD_THEMES.length} themes · click to apply`) }}</p>
++      <ResultCard
++        class="gallery"
++        :kicker="L('GALLERY', 'GALLERY')"
++        :title="L('全部主题', 'All themes')"
++        :sub="L(`${variantInfo.zh}版式 · 共 ${CARD_THEMES.length} 套 · 点击即可选用`, `Layout: ${variantInfo.en} · ${CARD_THEMES.length} themes · click to apply`)"
++      >
+         <div class="gallery__grid" :data-layout="variant">
+           <button
+             v-for="t in CARD_THEMES" :key="t.id" type="button" class="tile"
+@@ -169,18 +224,21 @@
+             <span class="tile__name">{{ isEn ? t.en : t.zh }}</span>
+           </button>
+         </div>
+-      </div>
+-
+-      <div class="faq">
+-        
+-        <h2 class="faq__title">{{ L('常见问题', 'Common questions') }}</h2>
++      </ResultCard>
++
++      <ResultCard
++        class="faq"
++        :kicker="L('FIELD NOTES', 'FIELD NOTES')"
++        :title="L('常见问题', 'Common questions')"
++        :sub="L('关于访客地址、评分与缓存语义的说明。', 'How visitor addresses, scoring and caching behave.')"
++      >
+         <div class="faq__list">
+           <details v-for="(item, i) in FAQ" :key="item.q" class="faq__item" :open="i === 0">
+             <summary><span>{{ item.q }}</span><DnIcon class="faq__mark" name="chevron-down" :size="16" /></summary>
+             <p>{{ item.a }}</p>
+           </details>
+         </div>
+-      </div>
++      </ResultCard>
+     </div>
+   </section>
+ </template>
+@@ -191,6 +249,7 @@ import { usePageSeo } from '~/composables/useSeo'
+ import { siteUrl } from '~~/shared/constants/site'
+ import { localizeEnPath } from '~~/shared/constants/locale-routes'
+ import { useLocale } from '~/composables/useLocale'
++import type { DnField } from '~/utils/duoniu-detail-view'
+ import {
+   CARD_THEMES, CARD_THEME_GROUPS, CARD_VARIANTS, cardHeight, cardVariant,
+   type CardLang, type CardVariant, type CardView,
+@@ -240,7 +299,10 @@ const theme = ref<string>(CARD_THEMES.some((t) => t.id === initialTheme) ? initi
+ const randomTheme = ref(initialTheme === 'random')
+ const initialWidth = Number(q('w'))
+ const width = ref<number>(CARD_VARIANTS[0]!.widths.includes(initialWidth) ? initialWidth : 480)
+-const lang = ref<CardLang>(q('lang') === 'en' ? 'en' : 'zh')
++const initialLang = q('lang').toLowerCase()
++const lang = ref<CardLang>(
++  initialLang === 'en' ? 'en' : initialLang === 'zh-tw' ? 'zh-TW' : 'zh',
++)
+ 
+ const initialIp = q('ip').trim()
+ const source = ref<'visitor' | 'fixed'>(initialIp ? 'fixed' : 'visitor')
+@@ -248,6 +310,7 @@ const source = ref<'visitor' | 'fixed'>(initialIp ? 'fixed' : 'visitor')
+ const ipInput = ref(initialIp)
+ const appliedIp = ref(isIpLike(initialIp) ? initialIp : '')
+ const status = ref<'idle' | 'checking' | 'done' | 'failed' | 'invalid'>('idle')
++const previewImageFailed = ref(false)
+ 
+ const tab = ref<'markdown' | 'html' | 'bbcode' | 'url'>('markdown')
+ const copied = ref(false)
+@@ -271,7 +334,7 @@ const tileSrc = (id: string) => `/c/${variant.value}-${id}-360-${lang.value}.svg
+ 
+ const CODES = computed(() => [
+   { id: 'markdown' as const, label: 'Markdown', hint: L('可用于论坛、静态博客和笔记工具中的 Markdown 编辑器', 'Works in Markdown editors used by forums, static sites and note tools'), value: `[![](${embedUrl.value})](${siteLink.value})` },
+-  { id: 'html' as const, label: 'HTML', hint: L('个人博客、独立站、WordPress 等', 'Personal blogs, standalone sites, WordPress and similar'), value: `<a href="${siteLink.value}"><img src="${embedUrl.value}"></a>` },
++  { id: 'html' as const, label: 'HTML', hint: L('个人博客、独立站、WordPress 等', 'Personal blogs, standalone sites, WordPress and similar'), value: `<a href="${siteLink.value}"><img src="${embedUrl.value}" width="${width.value}" height="${height.value}" alt="IP information card"></a>` },
+   { id: 'bbcode' as const, label: 'BBCode', hint: L('Discuz、phpBB 等论坛签名档', 'Forum signatures on Discuz, phpBB and similar'), value: `[url=${siteLink.value}][img]${embedUrl.value}[/img][/url]` },
+   { id: 'url' as const, label: L('图片地址', 'Image URL'), hint: L('平台允许插入外链图片即可使用', 'Works anywhere external images are allowed'), value: embedUrl.value },
+ ])
+@@ -279,21 +342,22 @@ const activeCode = computed(() => CODES.value.find((c) => c.id === tab.value) ??
+ 
+ 
+ const styleCodeHint = computed(() => L(
+-  '版式、主题、宽度和语言拼成的编码，嵌入代码里的图片地址就是它',
+-  'A code composed of layout, theme, width and language; it is the image path inside the embed code',
++  '当前可读样式码，格式为“版式-主题-宽度-语言”；母版四位码尚未建立映射',
++  'Readable style code in layout-theme-width-language format; the legacy four-character code has no mapping yet',
+ ))
+ 
+ const view = ref<CardView | null>(null)
+ const viewErr = ref('')
++const viewRequestId = ref(0)
+ 
+-
+-async function loadView() {
++async function loadView(requestId: number) {
+   const p = new URLSearchParams({ variant: variant.value, theme: theme.value, width: String(width.value), lang: lang.value })
+   p.set('uiLang', isEn.value ? 'en' : 'zh')
+   if (fixedIp.value) p.set('ip', fixedIp.value)
+   try {
+     const res = await fetch(`/api/card/view?${p.toString()}`, { cache: 'no-store' })
+     const body = await res.json()
++    if (requestId !== viewRequestId.value) return
+     if (body?.ok && body.data) {
+       view.value = body.data as CardView
+       viewErr.value = ''
+@@ -302,14 +366,17 @@ async function loadView() {
+       viewErr.value = body?.error || L('预览信息读取失败，图片本身不受影响', 'Could not read the preview information; the image itself is unaffected')
+     }
+   } catch {
++    if (requestId !== viewRequestId.value) return
+     view.value = null
+     viewErr.value = L('预览信息读取失败，图片本身不受影响', 'Could not read the preview information; the image itself is unaffected')
+   }
+ }
+ 
+ async function check() {
++  const requestId = ++viewRequestId.value
+   status.value = 'checking'
+-  await loadView()
++  await loadView(requestId)
++  if (requestId !== viewRequestId.value) return
+   status.value = viewErr.value ? 'failed' : 'done'
+   nonce.value++
+ }
+@@ -342,12 +409,20 @@ function pickRandomTheme() {
+ 
+ 
+ function shuffle() {
++  const nextVariant = CARD_VARIANTS[Math.floor(Math.random() * CARD_VARIANTS.length)]!
++  variant.value = nextVariant.id
++  const nextWidths = nextVariant.widths.filter((candidate) => candidate <= 720)
++  width.value = nextWidths[Math.floor(Math.random() * nextWidths.length)] ?? nextVariant.defaultWidth
++  const nextLangs: CardLang[] = ['zh', 'zh-TW', 'en']
++  lang.value = nextLangs[Math.floor(Math.random() * nextLangs.length)]!
+   pickRandomTheme()
++  void check()
+ }
+ 
+ function refresh() {
+   if (randomTheme.value) theme.value = randomThemeId()
+   nonce.value++
++  void check()
+ }
+ 
+ async function copy() {
+@@ -373,16 +448,47 @@ const noteTone = computed(() => (
+     : 'muted'
+ ))
+ 
++const previewFields = computed<DnField[]>(() => {
++  const current = view.value
++  const asn = current?.asn != null
++    ? `AS${current.asn}${current.asnName ? ` · ${current.asnName}` : ''}`
++    : null
++  const purity = current?.purityValue != null
++    ? [
++        `${current.purityValue} / 100`,
++        current.purityGrade,
++        current.purityCategory,
++      ].filter(Boolean).join(' · ')
++    : current?.purityCategory || null
++  return [
++    { k: 'IP', v: current?.ip ?? null, mono: true },
++    { k: L('归属地', 'Location'), v: current?.location ?? null },
++    { k: L('组织', 'Organization'), v: current?.organization ?? null },
++    { k: 'ASN', v: asn, mono: true },
++    { k: L('纯净度', 'Purity'), v: purity, tone: !current?.available ? 'unknown' : current.purityTone === 'bad' ? 'danger' : current.purityTone === 'warn' ? 'caution' : 'safe' },
++    { k: L('风险标记', 'Risk flags'), v: current?.available ? String(current.riskFlags) : null, mono: true },
++    { k: L('生成时间', 'Generated at'), v: current?.checkedAt ? current.checkedAt.replace('T', ' ').replace('Z', ' UTC') : null, mono: true },
++    {
++      k: L('数据状态', 'Data status'),
++      v: current ? (current.available ? L('可用', 'Available') : current.reason || L('情报不可用', 'Intelligence unavailable')) : null,
++      tone: current?.available === false ? 'unknown' : 'safe',
++    },
++  ]
++})
++
+ watch([variant, theme, randomTheme, width, lang, fixedIp], () => {
+   const query: Record<string, string> = {
+     layout: variant.value,
+     theme: randomTheme.value ? 'random' : theme.value,
+     w: String(width.value),
+   }
+-  if (lang.value === 'en') query.lang = 'en'
++  if (lang.value !== 'zh') query.lang = lang.value
+   if (fixedIp.value) query.ip = fixedIp.value
+   void router.replace({ query })
+ })
++watch(source, (next) => {
++  if (next === 'visitor') void check()
++})
+ 
+ onMounted(() => { void check() })
+ 
+@@ -489,6 +595,220 @@ const FAQ = computed(() => [
+ }
+ </style>
+ 
++<style scoped>
++.section-tools .page-card.card-studio-shell {
++  padding: 0;
++  border: 0;
++  background: transparent;
++  box-shadow: none;
++}
++
++.section-tools .card-studio {
++  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
++  gap: var(--du-space-5);
++  align-items: start;
++}
++
++.card-controls__body {
++  display: flex;
++  flex-direction: column;
++  gap: var(--du-space-5);
++}
++
++.card-config-group {
++  padding: 0 0 var(--du-space-4);
++  border-bottom: 1px solid var(--du-border-muted);
++}
++
++.card-config-group:last-of-type {
++  padding-bottom: 0;
++  border-bottom: 0;
++}
++
++.card-config-grid {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  gap: var(--du-space-5);
++}
++
++.card-capability {
++  padding: var(--du-space-4);
++  border: 1px dashed var(--du-border-strong);
++  border-radius: var(--du-radius-inner);
++  background: var(--du-surface-inset);
++}
++
++.card-capability__head {
++  display: flex;
++  align-items: center;
++  justify-content: space-between;
++  gap: var(--du-space-3);
++}
++
++.card-capability .opt__label {
++  margin: 0;
++}
++
++.card-capability .opt__hint {
++  margin-top: var(--du-space-2);
++  line-height: var(--du-lh-long-form);
++}
++
++.section-tools .card-studio__output {
++  position: sticky;
++  top: 88px;
++  gap: var(--du-space-5);
++}
++
++.card-preview {
++  border-top: 3px solid var(--du-brand);
++}
++
++.section-tools .card-preview .preview {
++  border: 0;
++  border-radius: 0;
++}
++
++.section-tools .card-preview .preview__head {
++  padding: 0 0 var(--du-space-3);
++  border-bottom: 1px solid var(--du-border-muted);
++}
++
++.preview__label {
++  color: var(--du-text-primary);
++  font-size: var(--du-fs-body-sm);
++  font-weight: var(--du-fw-semibold);
++  line-height: var(--du-lh-body);
++}
++
++.section-tools .card-preview .preview__stage {
++  min-height: 240px;
++  margin: var(--du-space-4) 0 0;
++  padding: var(--du-space-6) var(--du-space-4);
++  border: 1px solid var(--du-border-muted);
++  border-radius: var(--du-radius-inner);
++  background-color: var(--du-surface-inset);
++}
++
++.section-tools .card-preview .preview__note {
++  padding: var(--du-space-3) 0 0;
++  color: var(--du-text-secondary);
++  line-height: var(--du-lh-long-form);
++}
++
++.section-tools .card-preview .preview__code-note {
++  margin-top: var(--du-space-2);
++  color: var(--du-text-muted);
++  font-size: var(--du-fs-micro);
++  line-height: var(--du-lh-body);
++}
++
++.preview__image-error {
++  margin: var(--du-space-3) 0 0;
++  color: var(--du-danger);
++  font-size: var(--du-fs-body-sm);
++  line-height: var(--du-lh-body);
++  text-align: center;
++}
++
++.section-tools .card-preview__facts {
++  margin-top: var(--du-space-5);
++  padding-top: var(--du-space-3);
++  border-top: 1px solid var(--du-border-muted);
++}
++
++.card-actions {
++  display: flex;
++  flex-wrap: wrap;
++  gap: var(--du-space-2);
++}
++
++.section-tools .card-codes .codes {
++  border: 0;
++  border-radius: 0;
++}
++
++.section-tools .card-codes .codes__tabs {
++  border-bottom-color: var(--du-border-muted);
++}
++
++.section-tools .card-codes .codes__body {
++  padding: var(--du-space-4) 0 0;
++}
++
++.section-tools .card-codes .codes__pre {
++  border: 1px solid var(--du-border-muted);
++}
++
++.section-tools .card-codes .codes__pre,
++.section-tools .card-preview .style-code b {
++  overflow-wrap: anywhere;
++  word-break: break-word;
++}
++
++.section-tools .gallery,
++.section-tools .faq {
++  margin-top: var(--du-space-5);
++}
++
++.section-tools .gallery .gallery__grid {
++  margin-top: 0;
++}
++
++.section-tools .faq .faq__list {
++  margin-top: 0;
++}
++
++@media (max-width: 1023px) {
++  .section-tools .card-studio {
++    grid-template-columns: minmax(0, 1fr);
++  }
++
++  .section-tools .card-studio__output {
++    position: static;
++  }
++}
++
++@media (max-width: 640px) {
++  .card-config-grid {
++    grid-template-columns: minmax(0, 1fr);
++    gap: var(--du-space-4);
++  }
++
++  .section-tools .card-preview .preview__stage {
++    min-height: 180px;
++    padding: var(--du-space-4) var(--du-space-3);
++  }
++
++  .section-tools .card-preview .preview__head {
++    align-items: flex-start;
++    flex-direction: column;
++  }
++
++  .section-tools .fixed-ip {
++    flex-direction: column;
++  }
++
++  .section-tools .fixed-ip__input {
++    width: 100%;
++    font-size: 16px;
++  }
++
++  .section-tools .card-controls .pill {
++    min-height: 40px;
++  }
++
++  .card-actions :deep(.dn-button) {
++    flex: 1 1 150px;
++  }
++
++  .section-tools .gallery .gallery__grid,
++  .section-tools .gallery .gallery__grid[data-layout="bar"] {
++    grid-template-columns: repeat(2, minmax(0, 1fr));
++  }
++}
++</style>
++
+ <style scoped>
+ 
+ 
+diff --git a/server/api/card/view.get.ts b/server/api/card/view.get.ts
+index 8c49a75755e2e39a7cf9dff956dfe44a1a4ed485..0177bbf834b2d2281d5d525d47bc26c2c5e19818 100644
+--- a/server/api/card/view.get.ts
++++ b/server/api/card/view.get.ts
+@@ -2,13 +2,14 @@
+ import { defineEventHandler, getQuery, setHeader, setResponseStatus } from 'h3'
+ import { ok, fail } from '../../utils/api'
+ import { parseCardCode, resolveCard } from '../../utils/card-intel'
++import { CARD_THEMES } from '../../../shared/constants/card'
+ 
+ export default defineEventHandler(async (event) => {
+   setHeader(event, 'cache-control', 'no-store')
+   const q = getQuery(event)
+ 
+   const variant = String(q.variant ?? 'report')
+-  const theme = String(q.theme ?? 'slate')
++  const theme = String(q.theme ?? CARD_THEMES[0]!.id)
+   const width = String(q.width ?? '480')
+   const lang = String(q.lang ?? 'zh')
+ 
+diff --git a/server/routes/c/[code].get.ts b/server/routes/c/[code].get.ts
+index 8f12753d1c1a1ba8e511ecd1775fc09f3de8b908..ceeb27fb8359db96e106779c2aa8aacf43991aa9 100644
+--- a/server/routes/c/[code].get.ts
++++ b/server/routes/c/[code].get.ts
+@@ -12,7 +12,7 @@ export default defineEventHandler(async (event) => {
+   const parsed = parseCardCode(code)
+   if (!parsed) {
+     setResponseStatus(event, 404)
+-    return renderCardError('卡片地址格式不正确：应为 /c/<版式>-<主题>-<宽度>-<语言>.svg', CARD_BASE_W)
++    return renderCardError('卡片地址格式不正确：应为 /c/<版式>-<主题>-<宽度>-<zh|zh-TW|en>.svg', CARD_BASE_W)
+   }
+ 
+   const q = getQuery(event)
+diff --git a/server/utils/card-intel.ts b/server/utils/card-intel.ts
+index fe96f04551f598d75597e95755d8af932664b405..ab33a611214f10c20d177b138c35641b6b92a1c5 100644
+--- a/server/utils/card-intel.ts
++++ b/server/utils/card-intel.ts
+@@ -59,6 +59,34 @@ const CATEGORY_EN: Record<string, string> = {
+   ...Object.fromEntries(SPECIAL_USE_CATEGORY_LABELS.map((c) => [c.zh, c.en])),
+ }
+ 
++const CATEGORY_ZH_TW: Record<string, string> = {
++  纯净原生IP: '純淨原生IP',
++  非纯净IP: '非純淨IP',
++  需注意: '需注意',
++  无法评估: '無法評估',
++  纯净IP: '純淨IP',
++  未指定地址: '未指定位址',
++  环回地址: '迴圈位址',
++  私有地址: '私人位址',
++  共享地址空间: '共享位址空間',
++  链路本地地址: '連結本地位址',
++  组播地址: '多播位址',
++  保留地址: '保留位址',
++  文档示例地址: '文件示例位址',
++  唯一本地地址: '唯一本地位址',
++}
++
++type CardCopyLang = CardLang
++
++function cardCopy(
++  lang: CardCopyLang,
++  copy: { zh: string; zhTW: string; en: string },
++): string {
++  if (lang === 'en') return copy.en
++  if (lang === 'zh-TW') return copy.zhTW
++  return copy.zh
++}
++
+ function str(v: unknown): string | null {
+   if (typeof v !== 'string') return null
+   const t = v.trim()
+@@ -123,21 +151,35 @@ async function fetchIntel(ip: string): Promise<CachedIntel> {
+ 
+ export function parseCardCode(code: string): CardCode | null {
+   if (!code.endsWith('.svg')) return null
+-  const parts = code.slice(0, -4).split('-')
+-  
+-  
+-  if (parts.length < 4) return null
+-  const v = parts[0] as string
+-  const lang = parts[parts.length - 1] as string
+-  const w = parts[parts.length - 2] as string
+-  const theme = parts.slice(1, parts.length - 2).join('-')
++  const stem = code.slice(0, -4)
++  const langMatch = /-(zh-tw|zh|en)$/i.exec(stem)
++  if (!langMatch) return null
++
++  const beforeLang = stem.slice(0, langMatch.index)
++  const widthMatch = /^(.*)-([^-]+)$/.exec(beforeLang)
++  if (!widthMatch) return null
++
++  const variantAndTheme = widthMatch[1]!
++  const widthPart = widthMatch[2]!
++  const variantMatch = /^([^-]+)-(.*)$/.exec(variantAndTheme)
++  if (!variantMatch) return null
++
++  const v = variantMatch[1]!
++  const theme = variantMatch[2]!
++  const width = Number(widthPart)
++  const normalizedLang = langMatch[1]!.toLowerCase()
++  const lang: CardLang | null = normalizedLang === 'en'
++    ? 'en'
++    : normalizedLang === 'zh-tw'
++      ? 'zh-TW'
++      : 'zh'
++  if (!lang) return null
++
+   const variant = CARD_VARIANTS.find((x) => x.id === normalizeVariantId(v))
+   if (!variant) return null
+   if (!resolveCardTheme(theme)) return null
+-  const width = Number(w)
+   if (!Number.isFinite(width)) return null
+   if (!variant.widths.includes(width) && width !== variant.defaultWidth) return null
+-  if (lang !== 'zh' && lang !== 'en') return null
+   return { variant: variant.id, theme, width, lang }
+ }
+ 
+@@ -157,35 +199,69 @@ export async function resolveCard(
+ ): Promise<ResolveResult> {
+   let ip: string
+   let note: string
+-  const en = uiLang ? uiLang === 'en' : code.lang === 'en'
++  const lang: CardLang = uiLang === 'en'
++    ? 'en'
++    : uiLang === 'zh-TW' || uiLang === 'zh-tw'
++      ? 'zh-TW'
++      : uiLang
++        ? 'zh'
++        : code.lang
++  const en = lang === 'en'
++  const zhTW = lang === 'zh-TW'
+ 
+   if (explicitIp) {
+     if (explicitIp.length > 64 || isIP(explicitIp) === 0) {
+-      return { error: en ? `Not a valid IPv4 / IPv6 address: ${explicitIp.slice(0, 40)}` : `指定的 IP 不是合法的 IPv4 / IPv6 地址：${explicitIp.slice(0, 40)}`, status: 400 }
++      return {
++        error: en
++          ? `Not a valid IPv4 / IPv6 address: ${explicitIp.slice(0, 40)}`
++          : zhTW
++            ? `指定的 IP 不是合法的 IPv4 / IPv6 位址：${explicitIp.slice(0, 40)}`
++            : `指定的 IP 不是合法的 IPv4 / IPv6 地址：${explicitIp.slice(0, 40)}`,
++        status: 400,
++      }
+     }
+     ip = explicitIp.toLowerCase()
+-    note = en ? 'Fixed IP (specified in the URL)' : '固定展示指定的 IP'
++    note = cardCopy(lang, {
++      zh: '固定展示指定的 IP',
++      zhTW: '固定展示指定的 IP',
++      en: 'Fixed IP (specified in the URL)',
++    })
+   } else {
+     const remote = getRequestIP(event, { xForwardedFor: true })
+     if (!remote || isIP(remote) === 0) {
+-      return { error: en ? 'Could not determine the requesting address.' : '无法确定本次请求的来源地址，请直接访问本站页面查看卡片。', status: 503 }
++      return {
++        error: cardCopy(lang, {
++          zh: '无法确定本次请求的来源地址，请直接访问本站页面查看卡片。',
++          zhTW: '無法確定本次請求的來源位址，請直接造訪本站頁面查看卡片。',
++          en: 'Could not determine the requesting address.',
++        }),
++        status: 503,
++      }
+     }
+     ip = remote
+-    note = en ? 'Each visitor sees their own IP' : '每位访客看到的都是自己的 IP'
++    note = cardCopy(lang, {
++      zh: '每位访客看到的都是自己的 IP',
++      zhTW: '每位訪客看到的都是自己的 IP',
++      en: 'Each visitor sees their own IP',
++    })
+   }
+ 
+   let intel: CachedIntel
+   if (!isPublicRoutableIp(ip)) {
+-    intel = emptyIntel(
+-      en
+-        ? 'This address is loopback / private / reserved, so it has no public location or purity to report.'
+-        : '该地址属于回环 / 内网 / 保留段，没有公网归属与纯净度可展示。',
+-    )
++    intel = emptyIntel(cardCopy(lang, {
++      zh: '该地址属于回环 / 内网 / 保留段，没有公网归属与纯净度可展示。',
++      zhTW: '該位址屬於迴圈 / 內網 / 保留網段，沒有公網歸屬與純淨度可展示。',
++      en: 'This address is loopback / private / reserved, so it has no public location or purity to report.',
++    }))
+   } else {
+     try {
+       intel = await loadIntel(ip)
+     } catch {
+-      intel = emptyIntel(en ? 'The upstream IP data source could not be reached.' : '上游 IP 情报源本次不可达。')
++      intel = emptyIntel(cardCopy(lang, {
++        zh: '上游 IP 情报源本次不可达。',
++        zhTW: '上游 IP 情報來源本次無法連線。',
++        en: 'The upstream IP data source could not be reached.',
++      }))
+     }
+   }
+ 
+@@ -200,7 +276,11 @@ export async function resolveCard(
+       asnName: intel.asnName,
+       location: en ? intel.locationEn : intel.locationZh,
+       purityValue: intel.purityValue,
+-      purityCategory: en ? intel.purityCategoryEn : intel.purityCategory,
++      purityCategory: en
++        ? intel.purityCategoryEn
++        : zhTW && intel.purityCategory
++          ? CATEGORY_ZH_TW[intel.purityCategory] ?? intel.purityCategory
++          : intel.purityCategory,
+       purityGrade: intel.purityGrade,
+       purityTone: intel.purityTone,
+       riskFlags: intel.riskFlags,
+diff --git a/server/utils/card-svg.ts b/server/utils/card-svg.ts
+index 50516fdf1e03012abc5ba4f4a280be007327ebdd..16db416eab94bd4cbf18a0887fc8a51bb2c0a3c5 100644
+--- a/server/utils/card-svg.ts
++++ b/server/utils/card-svg.ts
+@@ -11,6 +11,7 @@ export type { CardLang, CardTheme, CardVariant, CardView, PurityTone }
+ 
+ const FONT_SANS = `-apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif`
+ const FONT_MONO = `ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace`
++const FONT_SERIF = `Georgia, 'Songti SC', 'Noto Serif CJK SC', 'Times New Roman', serif`
+ 
+ 
+ interface Labels {
+@@ -27,6 +28,12 @@ const LABELS: Record<CardLang, Labels> = {
+     location: '归属地', org: '运营商', asn: 'ASN', flags: '风险标记', flagsUnit: '项', flagsNone: '无',
+     noData: '情报不可用', noScore: '暂无评分', noScoreShort: '暂无数据', grade: '等级', score: '评分',
+   },
++  'zh-TW': {
++    report: 'IP 資訊報告', card: 'IP 資訊卡',
++    purity: '純淨度評分', purityShort: '純淨度',
++    location: '歸屬地', org: '營運商', asn: 'ASN', flags: '風險標記', flagsUnit: '項', flagsNone: '無',
++    noData: '情報不可用', noScore: '暫無評分', noScoreShort: '暫無資料', grade: '等級', score: '評分',
++  },
+   en: {
+     report: 'IP Report', card: 'IP Card',
+     purity: 'PURITY SCORE', purityShort: 'PURITY',
+@@ -35,6 +42,13 @@ const LABELS: Record<CardLang, Labels> = {
+   },
+ }
+ 
++const CARD_VARIANT_LABELS_TW: Record<CardVariant, string> = {
++  report: '綜合報告',
++  card: '資訊卡',
++  banner: '簽名條',
++  badge: '徽章',
++}
++
+ export function escapeXml(s: string): string {
+   return String(s)
+     .replace(/&/g, '&amp;')
+@@ -109,7 +123,7 @@ function T(x: number, y: number, text: string, o: TextOpts = {}): string {
+     `font-size="${fs}"`, `font-weight="${fw}"`,
+     `fill="${escapeXml(fill)}"`,
+     anchor !== 'start' ? `text-anchor="${escapeXml(anchor)}"` : '',
+-    `font-family="${escapeXml(mono ? FONT_MONO : FONT_SANS)}"`,
++    `class="${mono ? 'card-mono' : 'card-text'}"`,
+     opacity !== undefined ? `opacity="${opacity}"` : '',
+   ].filter(Boolean).join(' ')
+   return `<text ${attrs}>${escapeXml(text)}</text>`
+@@ -123,6 +137,169 @@ function line(x1: number, y1: number, x2: number, y2: number, stroke: string, sw
+   return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${escapeXml(stroke)}" stroke-width="${sw}"/>`
+ }
+ 
++function fontFamily(value: string | undefined, fallback: string): string {
++  if (value === 'mono') return FONT_MONO
++  if (value === 'serif') return FONT_SERIF
++  return fallback
++}
++
++function gradientCoords(angle = 90): { x1: string; y1: string; x2: string; y2: string } {
++  const radians = (angle - 90) * Math.PI / 180
++  const dx = Math.cos(radians) * 50
++  const dy = Math.sin(radians) * 50
++  return {
++    x1: `${50 - dx}%`,
++    y1: `${50 - dy}%`,
++    x2: `${50 + dx}%`,
++    y2: `${50 + dy}%`,
++  }
++}
++
++function patternColors(theme: CardTheme): string[] {
++  const raw = Array.isArray(theme.pc) ? theme.pc : theme.pc ? [theme.pc] : [theme.muted]
++  return raw.filter(Boolean)
++}
++
++function patternDefinition(theme: CardTheme): string {
++  if (theme.pattern === 'none') return ''
++  const colors = patternColors(theme)
++  const c1 = escapeXml(colors[0] ?? theme.muted)
++  const c2 = escapeXml(colors[1] ?? colors[0] ?? theme.accent)
++  const c3 = escapeXml(colors[2] ?? colors[0] ?? theme.text)
++
++  let size = 24
++  let body = `<path d="M0 24L24 0" stroke="${c1}" stroke-width="1"/>`
++  switch (theme.pattern) {
++    case 'dots':
++      body = `<circle cx="4" cy="4" r="1.4" fill="${c1}"/>`
++      break
++    case 'pixels':
++    case 'halftone':
++      size = 12
++      body = `<rect width="3" height="3" fill="${c1}"/><rect x="6" y="6" width="2" height="2" fill="${c1}" opacity=".7"/>`
++      break
++    case 'grid':
++    case 'blueprint':
++      size = 20
++      body = `<path d="M0 0H20M0 0V20" fill="none" stroke="${c1}" stroke-width=".8"/>`
++      break
++    case 'diagonal':
++      body = `<path d="M-6 8L8-6M8 26L26 8" fill="none" stroke="${c1}" stroke-width="1"/>`
++      break
++    case 'scanlines':
++      size = 8
++      body = `<path d="M0 4H24" stroke="${c1}" stroke-width=".8"/>`
++      break
++    case 'stripes':
++      size = 16
++      body = `<path d="M-4 4L4-4M4 20L20 4" fill="none" stroke="${c1}" stroke-width="3"/>`
++      break
++    case 'rain':
++      body = `<path d="M4 0V12M16 8V24M10 15V23" stroke="${c1}" stroke-width="1"/>`
++      break
++    case 'notebook':
++      size = 24
++      body = `<path d="M0 22H24M4 0V24" fill="none" stroke="${c1}" stroke-width=".7"/>`
++      break
++    case 'matrix':
++      size = 28
++      body = `<path d="M4 0V8M12 5V17M20 1V12M22 19V26" stroke="${c1}" stroke-width="1.4"/><text x="10" y="25" font-size="6" fill="${c2}">1</text>`
++      break
++    case 'circuit':
++      size = 30
++      body = `<path d="M0 8H12V22H24M14 0V8M27 18H30M6 22H12" fill="none" stroke="${c1}" stroke-width="1"/><circle cx="12" cy="8" r="1.5" fill="${c2}"/><circle cx="24" cy="22" r="1.5" fill="${c2}"/>`
++      break
++    case 'hex':
++      size = 28
++      body = `<path d="M14 0L28 8V24L14 32L0 24V8Z" fill="none" stroke="${c1}" stroke-width="1"/>`
++      break
++    case 'contour':
++    case 'waves':
++      size = 48
++      body = `<path d="M0 18C8 8 16 28 24 18S40 8 48 18M0 34C8 24 16 44 24 34S40 24 48 34" fill="none" stroke="${c1}" stroke-width="1"/>`
++      break
++    case 'mountains':
++    case 'dunes':
++      size = 56
++      body = `<path d="M0 40L16 18L27 30L42 8L56 40" fill="none" stroke="${c1}" stroke-width="1.2"/>`
++      break
++    case 'rings':
++      size = 48
++      body = `<circle cx="24" cy="24" r="10" fill="none" stroke="${c1}" stroke-width="1"/><circle cx="24" cy="24" r="20" fill="none" stroke="${c1}" stroke-width=".8"/>`
++      break
++    case 'bubbles':
++    case 'bokeh':
++      size = 42
++      body = `<circle cx="8" cy="9" r="3" fill="${c1}" opacity=".8"/><circle cx="30" cy="20" r="6" fill="${c1}" opacity=".28"/><circle cx="17" cy="35" r="2" fill="${c2}" opacity=".65"/>`
++      break
++    case 'stars':
++    case 'snow':
++      size = 44
++      body = `<circle cx="8" cy="10" r="1.4" fill="${c1}"/><circle cx="28" cy="18" r="1" fill="${c1}"/><circle cx="16" cy="34" r="1.8" fill="${c1}"/>`
++      break
++    case 'fireflies':
++      size = 44
++      body = `<circle cx="9" cy="12" r="2" fill="${c1}"/><circle cx="32" cy="25" r="1.5" fill="${c2}"/><circle cx="18" cy="38" r="1" fill="${c1}"/>`
++      break
++    case 'petals':
++    case 'leaves':
++      size = 34
++      body = `<path d="M8 8C15 4 20 7 21 15C14 19 9 16 8 8Z" fill="${c1}" opacity=".55" transform="rotate(25 14 12)"/>`
++      break
++    case 'sun':
++      size = 52
++      body = `<circle cx="26" cy="26" r="8" fill="${c1}" opacity=".4"/><path d="M26 6V14M26 38V46M6 26H14M38 26H46" stroke="${c1}" stroke-width="1"/>`
++      break
++    case 'lava':
++      size = 54
++      body = `<path d="M0 12C12 3 20 24 34 13S45 4 54 10M0 38C12 28 22 50 36 38S46 31 54 36" fill="none" stroke="${c1}" stroke-width="2"/><path d="M0 20C12 11 20 32 34 21S45 12 54 18" fill="none" stroke="${c2}" stroke-width="1"/>`
++      break
++    case 'confetti':
++      size = 32
++      body = `<rect x="4" y="5" width="4" height="2" fill="${c1}" transform="rotate(25 6 6)"/><rect x="20" y="12" width="5" height="2" fill="${c2}" transform="rotate(-30 22 13)"/><circle cx="12" cy="24" r="1.5" fill="${c3}"/>`
++      break
++    case 'synth':
++      size = 44
++      body = `<path d="M0 22H44M22 22L5 44M22 22L39 44M22 22V0" fill="none" stroke="${c1}" stroke-width=".8"/>`
++      break
++    case 'aurora':
++      size = 64
++      body = `<path d="M-10 24C14 4 34 42 74 10M-8 38C18 18 38 54 70 26" fill="none" stroke="${c1}" stroke-width="8" opacity=".35"/><path d="M-12 30C14 10 38 48 72 17" fill="none" stroke="${c2}" stroke-width="4" opacity=".4"/>`
++      break
++    default:
++      break
++  }
++
++  return `<pattern id="card-pattern" width="${size}" height="${size}" patternUnits="userSpaceOnUse">${body}</pattern>`
++}
++
++function surface(theme: CardTheme, width: number, height: number, defaultRadius: number): string {
++  const radius = Math.max(0, Math.min(theme.radius ?? defaultRadius, Math.round(height / 2)))
++  const frame = theme.frame ?? 'line'
++  const stroke = theme.frameColor ?? theme.border
++  const strokeWidth = frame === 'thick' ? 2 : frame === 'double' ? 1.5 : 1
++  const dash = frame === 'dashed' ? ' stroke-dasharray="7 5"' : ''
++  const glow = theme.glow ? ' filter="url(#card-glow)"' : ''
++  const fill = theme.bgStops.length > 1 ? 'url(#card-bg)' : theme.bg
++  const defs = [
++    theme.bgStops.length > 1
++      ? `<linearGradient id="card-bg" x1="${gradientCoords(theme.angle).x1}" y1="${gradientCoords(theme.angle).y1}" x2="${gradientCoords(theme.angle).x2}" y2="${gradientCoords(theme.angle).y2}">${theme.bgStops.map((stop, index) => `<stop offset="${theme.bgStops.length === 1 ? 0 : index / (theme.bgStops.length - 1)}" stop-color="${escapeXml(stop)}"/>`).join('')}</linearGradient>`
++      : '',
++    patternDefinition(theme),
++    theme.glow
++      ? '<filter id="card-glow" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
++      : '',
++  ].filter(Boolean).join('')
++  const root = `<rect x="0" y="0" width="${width}" height="${height}" rx="${radius}" fill="${escapeXml(fill)}" stroke="${escapeXml(stroke)}" stroke-width="${strokeWidth}"${dash}${glow}/>`
++  const texture = theme.pattern === 'none'
++    ? ''
++    : `<rect x="0" y="0" width="${width}" height="${height}" rx="${radius}" fill="url(#card-pattern)" opacity=".16"/>`
++  const inner = frame === 'double'
++    ? `<rect x="4" y="4" width="${Math.max(0, width - 8)}" height="${Math.max(0, height - 8)}" rx="${Math.max(0, radius - 3)}" fill="none" stroke="${escapeXml(stroke)}" opacity=".65"/>`
++    : ''
++  return `${defs ? `<defs>${defs}</defs>` : ''}${root}${texture}${inner}`
++}
++
+ function toneColor(theme: CardTheme, tone: PurityTone | null): string {
+   if (tone === 'good') return theme.good
+   if (tone === 'warn') return theme.warn
+@@ -167,7 +344,7 @@ function drawReport(theme: CardTheme, v: CardView, L: Labels): string {
+   const pad = 28
+   const innerW = W - pad * 2
+   const tone = toneColor(theme, v.purityTone)
+-  const out: string[] = [rect(0, 0, W, 440, theme.bg, 16, theme.border)]
++  const out: string[] = [surface(theme, W, 443, 16)]
+ 
+   out.push(T(pad, 46, 'IPScopes', { fs: 20, fw: 700, fill: theme.text }))
+   out.push(T(pad, 68, `${L.report} · IPSCOPES.COM`, { fs: 10.5, fill: theme.muted }))
+@@ -222,10 +399,10 @@ function drawReport(theme: CardTheme, v: CardView, L: Labels): string {
+     })
+   }
+ 
+-  out.push(line(pad, 402, W - pad, 402, theme.border))
++  out.push(line(pad, 405, W - pad, 405, theme.border))
+   const stamp = utcStamp(v.checkedAt)
+-  out.push(T(pad, 422, clipText(v.note, 10.5, innerW - estimateWidth(stamp, 10.5) - 16), { fs: 10.5, fill: theme.muted }))
+-  out.push(T(W - pad, 422, stamp, { fs: 10.5, fill: theme.muted, anchor: 'end' }))
++  out.push(T(pad, 425, clipText(v.note, 10.5, innerW - estimateWidth(stamp, 10.5) - 16), { fs: 10.5, fill: theme.muted }))
++  out.push(T(W - pad, 425, stamp, { fs: 10.5, fill: theme.muted, anchor: 'end' }))
+   return out.join('')
+ }
+ 
+@@ -235,7 +412,7 @@ function drawCard(theme: CardTheme, v: CardView, L: Labels): string {
+   const tone = toneColor(theme, v.purityTone)
+   const leftW = 296
+   const rightX = W - pad
+-  const out: string[] = [rect(0, 0, W, 208, theme.bg, 16, theme.border)]
++  const out: string[] = [surface(theme, W, 208, 16)]
+ 
+   out.push(T(pad, 44, 'IPScopes', { fs: 17, fw: 700, fill: theme.text }))
+   out.push(T(pad, 64, `${L.card} · IPSCOPES.COM`, { fs: 10.5, fill: theme.muted }))
+@@ -269,7 +446,7 @@ function drawCard(theme: CardTheme, v: CardView, L: Labels): string {
+ function drawBanner(theme: CardTheme, v: CardView, L: Labels): string {
+   const W = CARD_BASE_W
+   const tone = toneColor(theme, v.purityTone)
+-  const out: string[] = [rect(0, 0, W, 92, theme.bg, 12, theme.border)]
++  const out: string[] = [surface(theme, W, 92, 12)]
+ 
+   out.push(T(28, 51, 'IPScopes', { fs: 14, fw: 700, fill: theme.text }))
+   out.push(line(138, 26, 138, 66, theme.border))
+@@ -301,8 +478,8 @@ function drawBadge(theme: CardTheme, v: CardView, L: Labels): string {
+   const w2 = W - w1 - w3
+   const tone = toneColor(theme, v.purityTone)
+   const out: string[] = [
+-    `<clipPath id="rr"><rect x="0" y="0" width="${W}" height="${H}" rx="6"/></clipPath>`,
+-    rect(0, 0, W, H, theme.panel, 6, theme.border),
++    surface(theme, W, H, 6),
++    `<clipPath id="rr"><rect x="0" y="0" width="${W}" height="${H}" rx="${Math.min(theme.radius ?? 6, 12)}"/></clipPath>`,
+     '<g clip-path="url(#rr)">',
+     rect(0, 0, w1, H, theme.accent),
+     rect(w1, 0, w2, H, theme.panel),
+@@ -329,28 +506,32 @@ function drawBadge(theme: CardTheme, v: CardView, L: Labels): string {
+ export function renderCard(v: CardView, variant: CardVariant, themeId: string, width: number, lang: CardLang): string {
+   const theme = cardTheme(themeId)
+   const spec = cardVariant(variant)
+-  const L = lang === 'en' ? LABELS.en : LABELS.zh
+   const baseH = spec.baseH
+   const k = width / CARD_BASE_W
+   const h = Math.round(baseH * k)
+ 
+-  const body = variant === 'report' ? drawReport(theme, v, L)
+-    : variant === 'card' ? drawCard(theme, v, L)
+-      : variant === 'banner' ? drawBanner(theme, v, L)
+-        : drawBadge(theme, v, L)
++  const labels = LABELS[lang]
++  const body = variant === 'report' ? drawReport(theme, v, labels)
++    : variant === 'card' ? drawCard(theme, v, labels)
++      : variant === 'banner' ? drawBanner(theme, v, labels)
++        : drawBadge(theme, v, labels)
+ 
+-  const title = `${v.ip} · IPScopes ${lang === 'en' ? spec.en : spec.zh}`
++  const title = `${v.ip} · IPScopes ${lang === 'en' ? spec.en : lang === 'zh-TW' ? CARD_VARIANT_LABELS_TW[variant] : spec.zh}`
+   const desc = v.available
+     ? [
+-        v.purityValue !== null ? `${L.purity} ${v.purityValue}/100` : '',
++        v.purityValue !== null ? `${labels.purity} ${v.purityValue}/100` : '',
+         locationOf(v) ?? '', orgOf(v) ?? '', asnOf(v) ?? '', v.note,
+       ].filter(Boolean).join(' · ')
+-    : `${L.noData} · ${v.reason}`
++    : `${labels.noData} · ${v.reason}`
++
++  const textFont = fontFamily(theme.font, FONT_SANS)
++  const monoFont = fontFamily(theme.ipFont, theme.font === 'mono' ? FONT_MONO : FONT_MONO)
+ 
+   return [
+     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${h}" viewBox="0 0 ${CARD_BASE_W} ${baseH}" role="img" aria-label="${escapeXml(title)}">`,
+     `<title>${escapeXml(title)}</title>`,
+     `<desc>${escapeXml(desc)}</desc>`,
++    `<style>.card-text{font-family:${textFont}}.card-mono{font-family:${monoFont}}</style>`,
+     `<g transform="scale(${k.toFixed(4)})">${body}</g>`,
+     `</svg>`,
+   ].join('')
+diff --git a/shared/constants/card.ts b/shared/constants/card.ts
+index 4361ce9d02ebbcc46225db409130e5b25db7f55d..6fadec881d3f790392cf7b085b3edd6e571df930 100644
+--- a/shared/constants/card.ts
++++ b/shared/constants/card.ts
+@@ -9,7 +9,7 @@ export { CARD_THEME_GROUPS, CARD_LAYOUT_SOURCES, CARD_STAMP_SOURCES }
+ export type { CardStampSource, CardThemeSource }
+ 
+ export type CardVariant = 'report' | 'card' | 'banner' | 'badge'
+-export type CardLang = 'zh' | 'en'
++export type CardLang = 'zh' | 'zh-TW' | 'en'
+ export type PurityTone = 'good' | 'warn' | 'bad'
+ 
+ export interface CardTheme {
+@@ -147,7 +147,7 @@ export const CARD_VARIANTS: {
+   zhDesc: string
+   enDesc: string
+ }[] = [
+-  { id: 'report', zh: '综合报告', en: 'Report', baseH: 440, widths: [240, 360, 480, 560, 720], defaultWidth: 560, zhDesc: 'IP、纯净度评分与进度条、归属地 / 运营商 / ASN / 风险标记，以及数据获取时间。', enDesc: 'IP, purity score with progress bar, location / ISP / ASN / risk flags, and the data timestamp.' },
++  { id: 'report', zh: '综合报告', en: 'Report', baseH: 442.666, widths: [240, 360, 480, 560, 720], defaultWidth: 560, zhDesc: 'IP、纯净度评分与进度条、归属地 / 运营商 / ASN / 风险标记，以及数据获取时间。', enDesc: 'IP, purity score with progress bar, location / ISP / ASN / risk flags, and the data timestamp.' },
+   { id: 'card', zh: '信息卡', en: 'Card', baseH: 208, widths: [240, 360, 480, 560, 720], defaultWidth: 480, zhDesc: '左右分栏：左侧 IP 与一行归属摘要，右侧大号评分。', enDesc: 'Two columns: the IP and a one-line location summary on the left, a large score on the right.' },
+   { id: 'banner', zh: '签名条', en: 'Banner', baseH: 92, widths: [240, 360, 480, 560, 720], defaultWidth: 540, zhDesc: '一行搞定：品牌、IP、归属摘要与评分徽记，适合论坛签名的高度限制。', enDesc: 'One line: brand, IP, location summary and score badge — sized for forum signature height limits.' },
+   { id: 'badge', zh: '徽章', en: 'Badge', baseH: 44, widths: [240, 360, 480, 560, 720], defaultWidth: 300, zhDesc: '三段式扁徽章，高度最小，可并排放在 README 徽章行里。', enDesc: 'A three-segment flat badge, the shortest layout, fits side by side on a README badge row.' },

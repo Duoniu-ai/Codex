@@ -1,0 +1,10 @@
+ M PROJECT_STATE.md
+ M app/pages/card.vue
+ M server/api/card/view.get.ts
+ M server/routes/c/[code].get.ts
+ M server/utils/card-intel.ts
+ M server/utils/card-svg.ts
+ M shared/constants/card.ts
+?? scripts/ui/verify-wbs-pg-029-card.mjs
+?? tasks/current.md
+?? tests/wbs-pg-029-card-upgrade.test.ts

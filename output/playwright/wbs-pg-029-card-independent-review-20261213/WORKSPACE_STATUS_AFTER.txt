@@ -1,0 +1,856 @@
+## docs/cleanip-v2-full-site-acceptance-20261210...origin/docs/cleanip-v2-full-site-acceptance-20261210
+ M .env.example
+ M .gitignore
+ M PROJECT_STATE.md
+ M app/app.vue
+ D app/assets/images/duoniu-logo.svg
+ M app/assets/images/ipscopes-logo.svg
+ M app/assets/ipscopes/five-page-layout.css
+ M app/assets/ipscopes/home-v2.css
+ M app/assets/ipscopes/index.css
+ M app/assets/ipscopes/tokens.css
+ M app/assets/ipscopes/zero-inline-css.css
+ M app/assets/main.css
+ M app/components/AdvancedChecks.vue
+ M app/components/DnHistoryCard.vue
+ M app/components/DnHomeAds.vue
+ M app/components/DnHomeAsnWhois.vue
+ M app/components/DnHomeIntro.vue
+ M app/components/DnHomeReport.vue
+ M app/components/DnHomeV2Shell.vue
+ M app/components/DnIntelNotice.vue
+ M app/components/DnIpInfoCard.vue
+ M app/components/DnLogoLoading.vue
+ M app/components/DnMailDeliverabilityCard.vue
+ M app/components/DnNav.vue
+ M app/components/DnNetworkCard.vue
+ M app/components/DnOverviewCard.vue
+ M app/components/DnPrefixRegistrationCard.vue
+ M app/components/DnTabAsn.vue
+ M app/components/DnTabGeo.vue
+ M app/components/DnTechCard.vue
+ M app/components/HomeLookup.vue
+ M app/components/IpProfile.vue
+ M app/components/IpsFooter.vue
+ M app/components/IpsHeader.vue
+ M app/components/RankingBoard.vue
+ M app/components/TopologyMap.vue
+ M app/components/asn/AsnDetailLinkCard.vue
+ M app/components/asn/AsnNetworkStatusCard.vue
+ M app/components/asn/AsnRegistryCard.vue
+ M app/components/asn/AsnSegmentNeighborCard.vue
+ M app/components/asn/AsnSubnetRdnsCard.vue
+ M app/components/geo/GeoNearbyCard.vue
+ M app/components/ip/IpIntelSummary.vue
+ M app/components/ip/IpNetworkCard.vue
+ M app/components/ip/IpPurityScoreCard.vue
+ M app/composables/useAsnQuery.ts
+ M app/composables/useDuoniuIntel.ts
+ M app/composables/usePrefixQuery.ts
+ M app/composables/useSeo.ts
+ M app/content/check-page.ts
+ M app/content/claude-guides.en.ts
+ M app/content/claude-guides.ts
+ M app/content/ip-leak-page.ts
+ M app/content/knowledge.en.ts
+ M app/content/knowledge.ts
+ M app/content/sources.ts
+ M app/features/asn-graph/BgpPathGraph.vue
+ M app/features/bgp/BgpTool.vue
+ M app/features/check/useCheckScan.ts
+ M app/features/dns/DnsTool.vue
+ M app/features/fingerprint/FingerprintPage.vue
+ M app/features/ip/IpResultPage.vue
+ M app/features/ip/leak/LeakPage.vue
+ M app/features/ip/purity/PurityPage.vue
+ M app/features/route/RouteTool.vue
+ M app/features/whois/WhoisTool.vue
+ M app/layouts/claude.vue
+ M app/layouts/default.vue
+ M app/pages/about.vue
+ M app/pages/admin/ads.vue
+ M app/pages/admin/geo/index.vue
+ M app/pages/advertise.vue
+ M app/pages/as/[asn].vue
+ M app/pages/asn-graph.vue
+ M app/pages/asn-history.vue
+ M app/pages/asn/[asn].vue
+ M app/pages/asn/index.vue
+ M app/pages/assessment.vue
+ M app/pages/card.vue
+ M app/pages/check.vue
+ M app/pages/cidr/[...slug].vue
+ M app/pages/cidr/[q].vue
+ M app/pages/cidr/index.vue
+ M app/pages/claude/index.vue
+ M app/pages/domain/[q].vue
+ M app/pages/faq.vue
+ M app/pages/fuck-claude.vue
+ M app/pages/index.vue
+ M app/pages/ip-calc.vue
+ M app/pages/ip-leak.vue
+ M app/pages/ip-types.vue
+ M app/pages/ipv6.vue
+ M app/pages/leak/guide.vue
+ M app/pages/my-ip.vue
+ M app/pages/nearby.vue
+ M app/pages/net-check.vue
+ M app/pages/purity/[ip].vue
+ M app/pages/rank.vue
+ M app/pages/scoring.vue
+ M app/pages/spam-test.vue
+ M app/pages/subnet/[...slug].vue
+ M app/pages/subnet/[q].vue
+ M app/pages/subnet/index.vue
+ M app/pages/top.vue
+ M app/pages/ua-parser.vue
+ M app/utils/check-view.ts
+ M app/utils/duoniu-assessment-view.ts
+ M app/utils/duoniu-intel-view.ts
+ M app/utils/duoniu-report-tabs.ts
+ M app/utils/fingerprint-view.ts
+ M app/utils/history-view.ts
+ M app/utils/nav-icons.ts
+ M app/utils/navigation.ts
+ M app/utils/relations-view.ts
+ M app/utils/structured-data.ts
+ M app/utils/whois-view.ts
+ D db/migrations/0053_technical_data_governance.sql
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/README.md
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/git-baseline.txt
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/increment-since-accepted-design.txt
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/input-sha256.txt
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/q2-canonical-vectors.json
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/q2-q6-revision-verification.txt
+ D docs/evidence/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201/revision-git-baseline.txt
+ D docs/evidence/ipatlas-p0-01-s0-remote-test-db-designation-20261201/DATABASE_USAGE_AND_IDENTITY.md
+ D docs/evidence/ipatlas-p0-01-s0-remote-test-db-designation-20261201/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-20261202/README.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-20261202/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-20261202/STATIC_VERIFICATION.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-20261202/verify-static.mjs
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/DEPENDENCY_AUDIT.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/README.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/blocker-check.txt
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/execution-log.txt
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/git-baseline.txt
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/migration-sha256.txt
+ D docs/evidence/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202/preflight-output.txt
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/DEPENDENCY_GRAPH.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/DIRECT_DEPENDENCIES.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/README.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/RECURSIVE_DEPENDENCIES.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/SOURCE_INDEX.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/VERIFICATION.md
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/git-baseline.txt
+ D docs/evidence/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202/verify-static.mjs
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/README.md
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/git-baseline.txt
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/input-sha256.txt
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/negative-input-check.txt
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/negative-test-output.txt
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/negative-tests.sh
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/preflight.sh
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/raw-output.txt
+ D docs/evidence/ipatlas-p0-01-s1-start-gate-preflight-20261201/revision-baseline.txt
+ D docs/evidence/ipatlas-p0-01-technical-data-governance-20261201/BASELINE.md
+ D docs/evidence/ipatlas-p0-01-technical-data-governance-20261201/SHA256SUMS
+ D docs/evidence/ipatlas-p0-01-technical-data-governance-20261201/git-baseline.txt
+ D docs/evidence/ipatlas-p0-01-technical-data-governance-20261201/input-sha256.txt
+ D docs/evidence/ipatlas-p0-01-technical-data-governance-20261201/remote-ipatlas-catalog.sql
+ D docs/evidence/ipatlas-p0-01-technical-data-governance-20261201/remote-ipatlas-catalog.txt
+ M docs/evidence/ipscopes-p0-02-20261129/browser/home-auto-ready-alpha.png
+ M docs/evidence/ipscopes-p0-02-20261129/browser/home-target-1024.png
+ M docs/evidence/ipscopes-p0-02-20261129/browser/home-target-1280.png
+ M docs/evidence/ipscopes-p0-02-20261129/browser/home-target-1440.png
+ M docs/evidence/ipscopes-p0-02-20261129/browser/home-target-320.png
+ M docs/evidence/ipscopes-p0-02-20261129/browser/home-target-768.png
+ M docs/evidence/ipscopes-p0-02-20261129/browser/p0-02-result-target-results.json
+ M docs/evidence/ipscopes-p0-02-20261129/browser/slow-a-switched-to-b.png
+ M docs/evidence/ipscopes-wbs-gov-003-20261201/EVIDENCE_INDEX.md
+ D docs/evidence/ipscopes-wbs-gov-003-d01-original-evidence-20261201/context/PROVENANCE.md
+ D docs/evidence/ipscopes-wbs-gov-003-d01-original-evidence-20261201/context/SHA256SUMS
+ D docs/evidence/ipscopes-wbs-gov-003-d01-original-evidence-20261201/core/PROVENANCE.md
+ D docs/evidence/ipscopes-wbs-gov-003-d01-original-evidence-20261201/core/SHA256SUMS
+ D docs/evidence/ipscopes-wbs-gov-003-final-file-set-review-20261116/final-file-set-review.csv
+ D docs/evidence/ipscopes-wbs-gov-003-final-file-set-review-20261116/final-file-set-review.md
+ M docs/ipscopes-cleanip-master-product-plan.md
+ M docs/ipscopes-v2-first-batch-implementation-plan.md
+ M docs/ipscopes-v2-open-decisions.md
+ D docs/reports/ipatlas-m02-state-board-independent-review-20261201.md
+ D docs/reports/ipatlas-p0-01-df0-q1-q6-delivery-20261201.md
+ D docs/reports/ipatlas-p0-01-df0-q1-q6-design-freeze-20261201.md
+ D docs/reports/ipatlas-p0-01-implementation-plan-20261201.md
+ D docs/reports/ipatlas-p0-01-plan-historical-independent-review-archive-20261201.md
+ D docs/reports/ipatlas-p0-01-plan-realignment-20261201.md
+ D docs/reports/ipatlas-p0-01-plan-realignment-independent-review-archive-20261201.md
+ D docs/reports/ipatlas-p0-01-postgresql-start-readonly-catalog-check-20261201.md
+ D docs/reports/ipatlas-p0-01-remote-test-db-preflight-20261201.md
+ D docs/reports/ipatlas-p0-01-remote-test-db-preflight-revision-2-20261201.md
+ D docs/reports/ipatlas-p0-01-s0-baseline-freeze-20261201.md
+ D docs/reports/ipatlas-p0-01-s0-database-designation-supplemental-assessment-20261201.md
+ D docs/reports/ipatlas-p0-01-s1-migration-0053-creation-acceptance-archive-finalization-20261202.md
+ D docs/reports/ipatlas-p0-01-s1-migration-0053-creation-independent-review-archive-20261202.md
+ D docs/reports/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-20261202.md
+ D docs/reports/ipatlas-p0-01-s1-migration-0053-remote-test-db-execution-independent-review-archive-20261202.md
+ D docs/reports/ipatlas-p0-01-s1-migration-prerequisite-dependency-assessment-20261202.md
+ D docs/reports/ipatlas-p0-01-s1-start-gate-preflight-20261201.md
+ D docs/reports/ipatlas-p0-01-s1-start-gate-preflight-independent-review-archive-20261201.md
+ D docs/reports/ipatlas-p0-01-test-db-preflight-20261201.md
+ D docs/reports/ipatlas-remote-production-database-creation-20261201.md
+ D docs/reports/ipatlas-remote-production-database-readonly-verification-20261201.md
+ D docs/reports/ipscopes-v2-progress-calibration-20261201.md
+ D docs/reports/ipscopes-v2-wbs-row-reconciliation-20261201.md
+ D docs/reports/ipscopes-wbs-gov-003-d01-evidence-link-map-20261201.md
+ D docs/reports/ipscopes-wbs-gov-003-d01-evidence-link-map-addendum-20261201.md
+ M docs/superpowers/plans/2026-12-01-ipatlas-p0-01-license-ledger.md
+ D docs/superpowers/plans/2026-12-01-ipatlas-p0-01-technical-data-governance-ledger.md
+ D docs/tasks/wbs-gov-003-execution-20261201.md
+ M docs/version-governance/IPScopes-Version-Governance-20261105.md
+ M nuxt.config.ts
+ M ops/release/README.md
+ M ops/release/deploy-release.sh
+ M ops/static-cdn/README.md
+ M package-lock.json
+ M package.json
+ M public/favicon.svg
+ M public/images/ipscopes-logo.svg
+ M public/llms.txt
+ M public/vendor/fontawesome/solid-subset.css
+ M scripts/release/build-isolated.mjs
+ M scripts/release/build-locked.sh
+ M scripts/replay/probe-home-parity.mjs
+ M scripts/seed-admin-config.mjs
+ M scripts/static-cdn/browser-verify.mjs
+ M scripts/static-cdn/capture-html.mjs
+ M scripts/static-cdn/cloudflare-transaction.mjs
+ M scripts/static-cdn/pages-wrangler.mjs
+ M scripts/static-cdn/permission-evidence.mjs
+ M scripts/static-cdn/publish.mjs
+ M scripts/static-cdn/release-safety.mjs
+ M scripts/static-cdn/release.mjs
+ M scripts/static-cdn/remote-lock-verifier.mjs
+ M scripts/static-cdn/rollback-pages.mjs
+ M scripts/static-cdn/transaction-authority.mjs
+ M scripts/static-cdn/transaction-journal.mjs
+ M scripts/zero-inline-css/generate-utilities.mjs
+ M server/api/__sitemap__/urls.ts
+ M server/api/card/view.get.ts
+ M server/api/intel/batch.post.ts
+ M server/api/intel/ip.ts
+ M server/api/intel/version.ts
+ M server/api/search/parse.get.ts
+ M server/middleware/asn-canonical.ts
+ M server/middleware/env-redirect.ts
+ M server/providers/local-network-facts.ts
+ M server/routes/c/[code].get.ts
+ M server/services/intelligence/history.ts
+ M server/services/intelligence/intel-builder.ts
+ M server/services/intelligence/scenario-fit.ts
+ M server/services/intelligence/score.ts
+ M server/types/intel-contract.ts
+ M server/utils/card-intel.ts
+ M server/utils/card-svg.ts
+ M server/utils/data-source-registry.ts
+ M server/utils/tor-exit-store.ts
+ M shared/constants/card.ts
+ M shared/constants/locale-routes.ts
+ M shared/data/geo-questions.ts
+ M shared/utils/static-cdn.ts
+ M tests/dn-traffic-combined-layout.test.ts
+ M tests/duoniu-family-s4-s11.test.ts
+ M tests/duoniu-home-parity.test.ts
+ M tests/en-legacy-redirects.test.ts
+ M tests/en-locale-navigation.test.ts
+ M tests/en-page-copy.test.ts
+ M tests/en-real-urls.test.ts
+ M tests/five-pages-visual-layout.test.ts
+ M tests/frontend-assessment-view.test.ts
+ M tests/geo-collectors.test.ts
+ M tests/geo-compare-dbip-notice.test.ts
+ M tests/geo-phase2-p0-page-identity.test.ts
+ M tests/geo-phase2-p2-monitoring.test.ts
+ D tests/home-cleanip-card-parity.test.ts
+ M tests/home-three-mobile-ui-fixes.test.ts
+ M tests/home-visitor-ip-resilience.test.ts
+ M tests/icon-font-migration.test.ts
+ M tests/intel-decision.test.ts
+ M tests/intel-index-gate.test.ts
+ M tests/intel-ip-local-geo.test.ts
+ M tests/intel-ip-tor-exit.test.ts
+ M tests/intel-page-seo-noindex.test.ts
+ M tests/intel-score.test.ts
+ M tests/internetdb-home-integration.test.ts
+ M tests/ips-footer-theme-layout.test.ts
+ M tests/local-verified-output.test.ts
+ M tests/mobile-nav-primary-entries.test.ts
+ M tests/phase13-report-tab-ip-retention.test.ts
+ M tests/phase13-special-use-ip-and-probe-honesty.test.ts
+ M tests/phase5-2-relations.test.ts
+ M tests/phase5-3-history.test.ts
+ M tests/phase5-4-seo-ownership.test.ts
+ M tests/phase6-p0-1-navigation.test.ts
+ M tests/phase6-p0-2-page-parity.test.ts
+ M tests/phase6-p0-3-ip-tabs.test.ts
+ M tests/phase6-p0-7-homepage-risk-matrix.test.ts
+ M tests/phase6-p1-1-content-pages.test.ts
+ M tests/phase6-p1-2-llms-txt.test.ts
+ M tests/phase7-g1-network-check.test.ts
+ M tests/phase7-grade-consistency.test.ts
+ M tests/qqwry-geo-integration.test.ts
+ M tests/release-rollback-safety.test.ts
+ M tests/release-round2-safety.test.ts
+ M tests/release-transaction-safety.test.ts
+ M tests/report-info-card-regression.test.ts
+ M tests/second-phase-functional-ui-regressions.test.ts
+ M tests/site-config-consumption.test.ts
+ M tests/site-layout-navigation-contract.test.ts
+ M tests/static-cdn-release-integration.test.ts
+ M tests/tor-exit-store-active.test.ts
+ M tests/zero-inline-css.test.ts
+ M versions/README.md
+ M versions/state.json
+?? "-name package.json -o -name *manifest* -o -name *meta* ) \\"
+?? .governance-work/
+?? .output-build.lock
+?? .tmp/
+?? GOV-003-CLOSURE-EXECUTION-REPORT.md
+?? HOME_FUNCTIONALITY_GAP_AUDIT.md
+?? "IPScopes-\345\211\251\344\275\231\344\270\273\347\272\277\344\270\200\346\254\241\346\200\247\346\211\247\350\241\214\350\247\204\345\210\222.md"
+?? "IPScopes-\351\246\226\351\241\265\345\212\237\350\203\275\345\267\256\350\267\235\345\210\206\346\256\265\346\225\264\346\224\271\350\247\204\345\210\222\344\271\246.md"
+?? IPScopes_V2/
+?? app/assets/images/ipscopes-logo-mark.svg
+?? app/assets/ipscopes/first-batch-v2.css
+?? app/assets/ipscopes/ui-003-accessibility.css
+?? app/assets/ipscopes/v2/
+?? app/components/asn/AsnCompanyRegistrationCard.vue
+?? app/components/asn/AsnIdentityCard.vue
+?? app/components/v2/
+?? app/islands/
+?? app/middleware/public-url-canonical.global.ts
+?? app/pages/ai.vue
+?? app/pages/asn/graph.vue
+?? app/pages/asn/history.vue
+?? app/pages/browser-tools/
+?? app/pages/codex.vue
+?? app/pages/ipcalc.vue
+?? app/pages/ipleak.vue
+?? app/pages/iptypes.vue
+?? app/pages/myip.vue
+?? app/pages/netcheck.vue
+?? app/pages/spamtest.vue
+?? app/pages/uaparser.vue
+?? app/utils/admin-media-client.ts
+?? app/utils/browser-tool-routes.ts
+?? app/utils/native-assessment.ts
+?? app/utils/native-score-display.ts
+?? app/utils/native-visitor-ip.ts
+?? app/utils/nativeness-evidence.ts
+?? app/utils/v2-route-registry.generated.ts
+?? app/utils/v2-visual-runtime.ts
+?? backups/
+?? "cleanip\345\205\250\347\253\231\345\244\215\345\210\273\347\211\210_V2.zip"
+?? "docs/IPScopes_V2\344\272\247\345\223\201\345\205\250\346\231\257\344\270\216\351\241\265\351\235\242\350\277\233\345\272\246\346\200\273\350\247\210.md"
+?? "docs/IPScopes_V2\345\205\250\347\253\231\345\256\236\346\226\275\350\256\260\345\275\225.md"
+?? "docs/IPScopes_V2\345\205\250\347\253\231\346\265\213\350\257\225\351\252\214\346\224\266\346\212\245\345\221\212.md"
+?? "docs/IPScopes_V2\345\205\250\347\253\231\351\241\265\351\235\242\346\270\205\345\215\225.md"
+?? "docs/IPScopes_V2\346\234\252\345\256\214\346\210\220\344\272\213\351\241\271\344\270\216\351\230\273\346\226\255\346\270\205\345\215\225.md"
+?? "docs/IPScopes_V2\351\241\265\351\235\242\345\212\237\350\203\275\344\270\216API\346\230\240\345\260\204.md"
+?? docs/OPD-07-OWNER-AND-TECHNICAL-SIGNOFF.md
+?? docs/OPD-08-10-11-12-13-OWNER-SIGNOFF.md
+?? docs/OPD-10-ENTITY-RECOGNITION-AND-NAVIGATION-CONTRACT.md
+?? docs/OPD-11-EXTENDED-SCOPE-SUPPLEMENTAL-DECISION.md
+?? docs/evidence/cleanip-v2-restore-20261203/
+?? docs/evidence/cleanip-v2-vue-deployment-20261203/
+?? docs/evidence/ipatlas-to-ipscopes-production-readonly-audit-20261124/
+?? docs/evidence/ipscopes-brand-icon-replacement-20261128/
+?? docs/evidence/ipscopes-browser-tools-cleanip-v2-faithful-20261128/
+?? docs/evidence/ipscopes-browser-tools-v2-migration-20261128/
+?? docs/evidence/ipscopes-cache-rules-permission-mapping-20261105/
+?? docs/evidence/ipscopes-cleanip-v2-scoring-width-fix-r2-20261124/
+?? docs/evidence/ipscopes-cleanip-v2-template-integration-baseline-20261124/
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/ASSET_LICENSE_GATE_MATRIX.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/EVIDENCE_INDEX.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/OPEN_DECISION_IMPACT_MATRIX.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/ORIGINAL_DECISION_REFERENCES.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/RESPONSIVE_BREAKPOINT_CONFLICT_MATRIX.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/SHA256SUMS
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/V1_V2_SHELL_CONFLICT_MATRIX.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/VERIFICATION.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/W1_START_PRECONDITIONS.md
+?? docs/evidence/ipscopes-cleanip-v2-w0-visual-migration-decision-20261124/W1_W7_AUTHORIZATION_BOUNDARY.md
+?? docs/evidence/ipscopes-cleanip-v2-w1-scoring-width-fix-20261124/
+?? docs/evidence/ipscopes-cleanip-v2-w1-visual-runtime-scoring-20261124/
+?? docs/evidence/ipscopes-d-fb-01-three-page-upgrade-20261122/
+?? docs/evidence/ipscopes-d-fb-02-three-page-upgrade-20261124/
+?? docs/evidence/ipscopes-database-standard-compliance-20261117/
+?? docs/evidence/ipscopes-database-standard-compliance-f1-remediation-20261118/
+?? docs/evidence/ipscopes-database-standard-compliance-f1-third-independent-review-20261118/
+?? docs/evidence/ipscopes-database-standard-compliance-final-closure-review-20261118/
+?? docs/evidence/ipscopes-database-standard-compliance-incremental-independent-review-20261118/
+?? docs/evidence/ipscopes-database-standard-compliance-independent-review-20261118/
+?? docs/evidence/ipscopes-database-standard-compliance-targeted-remediation-20261118/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-independent-review-r3-rm1-20261117/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-independent-review-rm01-final-20261118/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-independent-review-rm01-semantic-engine-20261118/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-independent-review-rm01-semantic-engine-round2-20261118/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-remediation-r3-20261117/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-remediation-rm01-final-20261118/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-remediation-rm01-semantic-engine-20261118/
+?? docs/evidence/ipscopes-global-network-entity-data-governance-remediation-rm01-semantic-engine-round2-20261118/
+?? docs/evidence/ipscopes-home-cleanip-v2-faithful-20261129/
+?? docs/evidence/ipscopes-home-final-20261129/
+?? docs/evidence/ipscopes-home-functionality-gap-independent-review-20261129/
+?? docs/evidence/ipscopes-html-native-first-batch-release-candidate-20261114/
+?? docs/evidence/ipscopes-independent-architecture-assessment-20261117/
+?? docs/evidence/ipscopes-next-wbs-task-selection-20261118/
+?? docs/evidence/ipscopes-opd-07-formal-decision-closeout-20261121/
+?? docs/evidence/ipscopes-opd-07-governance-closure-20261121/
+?? docs/evidence/ipscopes-opd-07-hydration-race-decision-evidence-20261121/
+?? docs/evidence/ipscopes-opd-07-owner-appointment-signoff-preparation-20261121/
+?? docs/evidence/ipscopes-opd-08-accessibility-closeout-review-20261121/
+?? docs/evidence/ipscopes-opd-08-accessibility-remediation-20261122/
+?? docs/evidence/ipscopes-opd-08-dns-header-decision-evidence-20261121/
+?? docs/evidence/ipscopes-opd-10-entity-contract-closure-20261121/
+?? docs/evidence/ipscopes-opd-10-search-route-decision-evidence-20261121/
+?? docs/evidence/ipscopes-opd-11-extended-scope-closure-20261121/
+?? docs/evidence/ipscopes-opd-11-score-components-20261121/
+?? docs/evidence/ipscopes-opd-12-home-report-boundary-20261121/
+?? docs/evidence/ipscopes-open-decisions-dependency-analysis-20261121/
+?? docs/evidence/ipscopes-p0-01-fourth-round-20261129/
+?? docs/evidence/ipscopes-p0-01-third-round-20261129/
+?? docs/evidence/ipscopes-p0-02-20261129/browser/home-nested-record-mismatch.png
+?? docs/evidence/ipscopes-p0-02-20261129/same-page-race/
+?? docs/evidence/ipscopes-p1-human-decision-checklist-20261121/
+?? docs/evidence/ipscopes-public-cache-audit-20261105/
+?? docs/evidence/ipscopes-pulse-geo-candidates-20261105/
+?? docs/evidence/ipscopes-release-preflight-20261105/
+?? docs/evidence/ipscopes-scoring-p0-truth-remediation-20261124/
+?? docs/evidence/ipscopes-scoring-p1-truth-remediation-20261124/
+?? docs/evidence/ipscopes-scoring-p2-nav-footer-alignment-20261124/
+?? docs/evidence/ipscopes-seo-p0-20261115/
+?? docs/evidence/ipscopes-ui-product-decisions-owner-signoff-20261121/
+?? docs/evidence/ipscopes-ui002-t01-prehydration-search-protection-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-bfcache-fix-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-bfcache-verification-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-remediation-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-remediation-analysis-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-result-search-prehydration-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-runtime-acceptance-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-runtime-retest-20261122/
+?? docs/evidence/ipscopes-ui002-t01-r1-scope-reconciliation-20261122/
+?? docs/evidence/ipscopes-url-normalization-asn-tools-20261126/
+?? docs/evidence/ipscopes-url-normalization-ipcalc-20261125/
+?? docs/evidence/ipscopes-url-normalization-ipleak-20261126/
+?? docs/evidence/ipscopes-url-normalization-iptypes-20261125/
+?? docs/evidence/ipscopes-url-normalization-myip-20261126/
+?? docs/evidence/ipscopes-url-normalization-netcheck-20261126/
+?? docs/evidence/ipscopes-url-normalization-spamtest-20261126/
+?? docs/evidence/ipscopes-url-normalization-uaparser-20261126/
+?? docs/evidence/ipscopes-v2-04-c-first-batch-20261115/
+?? docs/evidence/ipscopes-v2-duoniu-dependency-boundary-20261117/
+?? docs/evidence/ipscopes-v2-duoniu-dependency-incremental-independent-review-20261118/
+?? docs/evidence/ipscopes-v2-duoniu-dependency-remediation-20261117/
+?? docs/evidence/ipscopes-v2-duonui-dependency-independent-review-20261118/
+?? docs/evidence/ipscopes-v2-duonui-dependency-targeted-remediation-20261118/
+?? docs/evidence/ipscopes-v2-full-integration-20261124/
+?? docs/evidence/ipscopes-v2-home-assessment-readonly-audit-20261116/
+?? docs/evidence/ipscopes-v2-page-completion-20261125/
+?? docs/evidence/ipscopes-v2-visual-gap-assessment-20261128/
+?? docs/evidence/ipscopes-wbs-data-001-field-contract-matrix-20261116/
+?? docs/evidence/ipscopes-wbs-data-002-provider-gates-20261116/
+?? docs/evidence/ipscopes-wbs-gov-003-20261116/
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/DECISION_EVIDENCE_INDEX_20261201.md
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/DECISION_SHA256SUMS
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/DECISION_SHA256SUMS.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/FINAL_EVIDENCE_INDEX.md
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/FINAL_SHA256SUMS
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/FINAL_SHA256SUMS.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/asset-source-license-decisions-20261201.csv
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/asset-source-license-unresolved-decisions-20261201.csv
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/asset-source-license-unresolved-ledger.csv
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/capture-final-git-state.py
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/d09-archive-reference-20261201.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-closeout-verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-closeout-verification.json.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-git-state-after.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-git-state-before.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-git-status-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-git-status-paths-before.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-landing-summary.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-staged-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-tracked-diff-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/decision-untracked-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-closeout-verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-file-decisions-20261201.csv
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-file-ownership-hash-ledger.csv
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-git-state-after.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-git-state-before.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-git-status-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-git-status-paths-before.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-ledger-summary.json
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-staged-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-staged-paths-before.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-tracked-diff-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-tracked-diff-paths-before.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-untracked-paths-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/final-untracked-paths-before.txt
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/generate-decision-landing.py
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/generate-final-ledgers.py
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/seal-decision-deliverables.py
+?? docs/evidence/ipscopes-wbs-gov-003-20261201/seal-final-deliverables.py
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/README.md
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/SHA256SUMS
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/SHA256SUMS.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/favicon-verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/findings.json
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/generate-evidence.mjs
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/git-status-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/git-status-before.txt
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/source-and-license-matrix.csv
+?? docs/evidence/ipscopes-wbs-gov-003-asset-provenance-20261117/verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-asset-remediation-queue-20261117/README.md
+?? docs/evidence/ipscopes-wbs-gov-003-asset-remediation-queue-20261117/SHA256SUMS
+?? docs/evidence/ipscopes-wbs-gov-003-asset-remediation-queue-20261117/SHA256SUMS.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-asset-remediation-queue-20261117/correction-20261117/
+?? docs/evidence/ipscopes-wbs-gov-003-asset-remediation-queue-20261117/remediation-summary.json
+?? docs/evidence/ipscopes-wbs-gov-003-asset-remediation-queue-20261117/verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-d08-native-island-20261201/
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/README.md
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/SHA256SUMS
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/SHA256SUMS.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/SHA256SUMS.verify-second.txt
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/SHA256SUMS.verify-second.txt.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/SHA256SUMS.verify.txt
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/SHA256SUMS.verify.txt.sha256
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/authorization-check.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/decision-summary.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/file-set-classification.csv
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/git-baseline.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/git-status-after.txt
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/owner-exceptions-20261116.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/post-sha256-verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/ratification-summary.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/ratify-and-verify.mjs
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/service-port-check.txt
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/verification.json
+?? docs/evidence/ipscopes-wbs-gov-003-ratification-20261116/wbs-recount.json
+?? docs/evidence/ipscopes-wbs-pg-002-local-acceptance-20261128/
+?? docs/evidence/ipscopes-wbs-pg-017-p0-20261116/
+?? docs/evidence/ipscopes-wbs-pg-017-p0-final-20261116/
+?? docs/evidence/ipscopes-wbs-pg-025-028-reacceptance-20261128/
+?? docs/evidence/ipscopes-wbs-pg-057-ip-calc-20261205/
+?? docs/evidence/ipscopes-wbs-ui-001-final-decision-20261116/
+?? docs/evidence/ipscopes-wbs-ui-001-user-decisions-update-20261116/
+?? docs/evidence/ipscopes-wbs-ui-002-gate-review-20261122/
+?? docs/evidence/ipscopes-wbs-ui-002-shared-components-20261116/
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-six-viewports-20261116/
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/ACCESSIBLE_NAME_REMEDIATION.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/EVIDENCE_INDEX.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/FROZEN_BOUNDARY.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/MODIFIED_FILES.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/PROGRESS_RECORD.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/SHA256SUMS
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/SHA256SUMS.sha256
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/TEST_RESULTS.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/TOUCH_TARGET_REMEDIATION.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/VIEWPORT_MATRIX.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/VISUAL_REGRESSION.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/WORKSPACE_STATE.md
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/accessible-name-remediation.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/after/
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/frozen-hashes-before.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/source-hashes-after.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/source-hashes-before.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/worktree-status-after.txt
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/worktree-status-before.txt
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/worktree-summary-after.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/baseline/worktree-summary-before.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/before/
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/final/
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/keyboard-focus.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/scope-negative-control.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/scope.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/touch-target-remediation.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/verification-summary.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/viewport-matrix.json
+?? docs/evidence/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118/visual-diffs/
+?? docs/evidence/ipscopes-wbs-ui-003-current-approved-20261116/
+?? docs/ipscopes-html-native-first-batch-release-candidate-acceptance.md
+?? docs/ipscopes-seo-keyword-geo-growth-master-plan-20261115.md
+?? docs/ipscopes-seo-p0-html-native-acceptance-20261115.md
+?? docs/ipscopes-v2-04-c-closeout-acceptance-20261115.md
+?? docs/ipscopes-v2-04-c-first-batch-implementation.md
+?? docs/ipscopes-v2-baseline-acceptance.md
+?? docs/ipscopes-v2-baseline-analysis.md
+?? docs/ipscopes-v2-current-state-acceptance.md
+?? docs/ipscopes-v2-current-state-inventory.md
+?? docs/ipscopes-v2-first-batch-final-acceptance.md
+?? docs/ipscopes-v2-first-batch-final-acceptance.md.sha256
+?? docs/ipscopes-v2-first-batch-html-css-js-1to1-acceptance.md
+?? docs/ipscopes-v2-first-batch-preview-port-closeout-20261112.md
+?? docs/ipscopes-v2-first-batch-reference-parity.md
+?? docs/ipscopes-v2-first-execution-readiness-20261115.md
+?? docs/ipscopes-v2-html-native-first-batch-implementation-acceptance.md
+?? docs/ipscopes-v2-html-native-migration-architecture-assessment.md
+?? docs/ipscopes-v2-open-decisions-evidence-20261115.md
+?? docs/ipscopes-v2-page-upgrade-acceptance.md
+?? docs/ipscopes-v2-page-upgrade-final-acceptance.md
+?? docs/ipscopes-v2-page-upgrade-matrix.md
+?? docs/ipscopes-v2-page-upgrade-reacceptance.md
+?? docs/ipscopes-v2-page-upgrade-remediation-v2.md
+?? docs/ipscopes-v2-page-upgrade-remediation.md
+?? docs/ipscopes-v2-remaining-scope-roadmap-audit-20261115.md
+?? docs/reports/ipatlas-to-ipscopes-production-readonly-audit-archive-20261124.md
+?? docs/reports/ipscopes-account-token-permission-evidence-20261107/
+?? docs/reports/ipscopes-brand-icon-replacement-acceptance-20261128.md
+?? docs/reports/ipscopes-cache-rules-readonly-audit-20261105/
+?? docs/reports/ipscopes-cdn-transaction-final-governance-20261107/
+?? docs/reports/ipscopes-cdn-transaction-final-independent-review-20261107/
+?? docs/reports/ipscopes-cdn-transaction-p1-r1-remediation-20261107/
+?? docs/reports/ipscopes-cdn-transaction-remediation-round2-20261106/
+?? docs/reports/ipscopes-cleanip-v2-scoring-width-fix-r2-20261124.md
+?? docs/reports/ipscopes-cleanip-v2-template-integration-baseline.md
+?? docs/reports/ipscopes-cleanip-v2-w0-visual-migration-decision-plan.md
+?? docs/reports/ipscopes-cleanip-v2-w1-scoring-width-fix-20261124.md
+?? docs/reports/ipscopes-cleanip-v2-w1-visual-runtime-scoring-20261124.md
+?? docs/reports/ipscopes-cleanip-v2-w1-visual-runtime-scoring-20261124.md.sha256
+?? docs/reports/ipscopes-cleanip-v2-wbs-pg-015-asn-implementation-20261208.md
+?? docs/reports/ipscopes-cleanip-v2-wbs-pg-015-asn-preflight-20261207.md
+?? docs/reports/ipscopes-cleanip-v2-wbs-pg-015-asn-review-supplement-20261208.md
+?? docs/reports/ipscopes-cloudflare-admin-token-policy-audit-20261105/
+?? docs/reports/ipscopes-cloudflare-token-403-credential-source-20261107/
+?? docs/reports/ipscopes-d-fb-01-three-page-upgrade-acceptance-20261122.md
+?? docs/reports/ipscopes-d-fb-02-three-page-upgrade-acceptance-20261124.md
+?? docs/reports/ipscopes-database-standard-compliance-assessment-20261117.md
+?? docs/reports/ipscopes-database-standard-compliance-f1-remediation-addendum-20261118.md
+?? docs/reports/ipscopes-database-standard-compliance-f1-third-independent-review-20261118.md
+?? docs/reports/ipscopes-database-standard-compliance-final-closure-review-20261118.md
+?? docs/reports/ipscopes-database-standard-compliance-incremental-independent-review-20261118.md
+?? docs/reports/ipscopes-database-standard-compliance-independent-review-20261118.md
+?? docs/reports/ipscopes-database-standard-compliance-remediation-addendum-20261118.md
+?? docs/reports/ipscopes-geo-production-mismatch-20261105.md
+?? docs/reports/ipscopes-home-functionality-gap-independent-review-20261129.md
+?? docs/reports/ipscopes-independent-architecture-and-data-asset-assessment-20261117.md
+?? docs/reports/ipscopes-maplibre-worker-final-change-review-20261105/
+?? docs/reports/ipscopes-maplibre-worker-production-preflight-20261105/
+?? docs/reports/ipscopes-maplibre-worker-production-remediation-20261105/
+?? docs/reports/ipscopes-od-18-decision-card-20261128.md
+?? docs/reports/ipscopes-od-18-formal-decision-20261128.md
+?? docs/reports/ipscopes-opd-07-evidence-statistics-clarification-revision-20261121.md
+?? docs/reports/ipscopes-opd-07-formal-decision-closeout-20261121.md
+?? docs/reports/ipscopes-opd-07-governance-closure-20261121.md
+?? docs/reports/ipscopes-opd-07-hydration-race-decision-evidence-20261121.md
+?? docs/reports/ipscopes-opd-07-owner-appointment-signoff-preparation-20261121.md
+?? docs/reports/ipscopes-opd-08-11-state-sync-verification-20261122.md
+?? docs/reports/ipscopes-opd-08-accessibility-closeout-review-20261121.md
+?? docs/reports/ipscopes-opd-08-accessibility-remediation-20261122.md
+?? docs/reports/ipscopes-opd-08-dns-header-decision-evidence-20261121.md
+?? docs/reports/ipscopes-opd-10-entity-contract-closure-20261121.md
+?? docs/reports/ipscopes-opd-10-regression-matrix-coverage-20261121.md
+?? docs/reports/ipscopes-opd-10-search-route-decision-evidence-20261121.md
+?? docs/reports/ipscopes-opd-11-extended-scope-closure-20261121.md
+?? docs/reports/ipscopes-opd-11-score-components-decision-evidence-20261121.md
+?? docs/reports/ipscopes-opd-12-home-report-boundary-decision-evidence-20261121.md
+?? docs/reports/ipscopes-open-decisions-dependency-analysis-20261121.md
+?? docs/reports/ipscopes-p0-01-fourth-round-api-cache-truth-gate-20261129.md
+?? docs/reports/ipscopes-p0-01-third-round-remediation-20261129.md
+?? docs/reports/ipscopes-p1-human-decision-checklist-20261121.md
+?? docs/reports/ipscopes-page-wbs-history-recovery-20261122.md
+?? docs/reports/ipscopes-page-wbs-history-recovery-20261122.md.sha256
+?? docs/reports/ipscopes-permission-evidence-p1-remediation-20261107/
+?? docs/reports/ipscopes-release-rollback-safety-remediation-20261106/
+?? docs/reports/ipscopes-scoring-content-audit-20261124.md
+?? docs/reports/ipscopes-scoring-p0-truth-remediation-20261124.md
+?? docs/reports/ipscopes-scoring-p1-truth-remediation-20261124.md
+?? docs/reports/ipscopes-scoring-p2-nav-footer-alignment-20261124.md
+?? docs/reports/ipscopes-tor-p0-cloudflare-permission-unlock-20261107/
+?? docs/reports/ipscopes-ui-product-decisions-owner-signoff-20261121.md
+?? docs/reports/ipscopes-ui002-basic-issue-investigation-20261122.md
+?? docs/reports/ipscopes-ui002-t01-prehydration-search-protection-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-bfcache-fix-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-bfcache-fix-20261122.md.sha256
+?? docs/reports/ipscopes-ui002-t01-r1-bfcache-verification-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-bfcache-verification-20261122.md.sha256
+?? docs/reports/ipscopes-ui002-t01-r1-remediation-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-remediation-20261122.md.sha256
+?? docs/reports/ipscopes-ui002-t01-r1-remediation-analysis-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-result-search-prehydration-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-runtime-acceptance-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-runtime-retest-20261122.md
+?? docs/reports/ipscopes-ui002-t01-r1-runtime-retest-20261122.md.sha256
+?? docs/reports/ipscopes-ui002-t01-r1-scope-reconciliation-20261122.md
+?? docs/reports/ipscopes-v2-duoniu-dependency-acceptance-20261117.md
+?? docs/reports/ipscopes-v2-duoniu-dependency-boundary-20261117.md
+?? docs/reports/ipscopes-v2-duoniu-dependency-incremental-independent-review-20261118.md
+?? docs/reports/ipscopes-v2-duoniu-dependency-remediation-20261117.md
+?? docs/reports/ipscopes-v2-duonui-dependency-independent-review-20261118.md
+?? docs/reports/ipscopes-v2-duonui-dependency-remediation-addendum-20261118.md
+?? docs/reports/ipscopes-v2-home-assessment-readonly-audit-20261116.md
+?? docs/reports/ipscopes-v2-next-page-batch-readiness-20261122.md
+?? docs/reports/ipscopes-v2-next-page-batch-readiness-20261122.md.sha256
+?? docs/reports/ipscopes-v2-page-002-status-reconciliation-20261128.md
+?? docs/reports/ipscopes-v2-visual-gap-assessment-20261128.md
+?? docs/reports/ipscopes-version-governance-cleanup-20261106/
+?? docs/reports/ipscopes-wbs-data-001-field-contract-matrix-20261116.md
+?? docs/reports/ipscopes-wbs-data-002-provider-gates-20261116.md
+?? docs/reports/ipscopes-wbs-gov-001-authority-baseline-freeze-20261115.md
+?? docs/reports/ipscopes-wbs-gov-002-open-decisions-accountability-20261116.md
+?? docs/reports/ipscopes-wbs-gov-003-asset-provenance-review-20261117.md
+?? docs/reports/ipscopes-wbs-gov-003-asset-remediation-queue-20261117.md
+?? docs/reports/ipscopes-wbs-gov-003-asset-remediation-queue-correction-20261117.md
+?? docs/reports/ipscopes-wbs-gov-003-decision-record-20261201.md
+?? docs/reports/ipscopes-wbs-gov-003-file-ownership-git-boundary-20261116.md
+?? docs/reports/ipscopes-wbs-gov-003-final-execution-report-20261201.md
+?? docs/reports/ipscopes-wbs-gov-003-implementation-acceptance-20261116.md
+?? docs/reports/ipscopes-wbs-gov-004-data-commercial-privacy-legal-governance-20261116.md
+?? docs/reports/ipscopes-wbs-pg-002-local-acceptance-closeout-20261128.md
+?? docs/reports/ipscopes-wbs-pg-017-assessment-p0-remediation-20261116.md
+?? docs/reports/ipscopes-wbs-pg-017-assessment-p0-remediation-20261116.md.sha256
+?? docs/reports/ipscopes-wbs-pg-025-028-reacceptance-20261128.md
+?? docs/reports/ipscopes-wbs-ui-001-decision-package-20261116.md
+?? docs/reports/ipscopes-wbs-ui-001-decision-package-20261116.md.sha256
+?? docs/reports/ipscopes-wbs-ui-001-final-decision-20261116.md
+?? docs/reports/ipscopes-wbs-ui-001-final-decision-20261116.md.sha256
+?? docs/reports/ipscopes-wbs-ui-001-user-decisions-update-20261116.md
+?? docs/reports/ipscopes-wbs-ui-001-visual-acceptance-freeze-gate-20261116.md
+?? docs/reports/ipscopes-wbs-ui-002-gate-dependency-matrix-20261122.md
+?? docs/reports/ipscopes-wbs-ui-002-gate-review-20261122.md
+?? docs/reports/ipscopes-wbs-ui-002-implementation-package-20261122.md
+?? docs/reports/ipscopes-wbs-ui-002-next-task-selection-20261122.md
+?? docs/reports/ipscopes-wbs-ui-002-shared-components-evidence-20261116.md
+?? docs/reports/ipscopes-wbs-ui-003-accessibility-six-viewport-program-20261116.md
+?? docs/reports/ipscopes-wbs-ui-003-accessibility-six-viewport-program-20261116.md.sha256
+?? docs/reports/ipscopes-wbs-ui-003-accessibility-visual-regression-20261118.md
+?? docs/reports/ipscopes-wbs-ui-003-current-approved-scope-20261116.md
+?? docs/reports/peeringdb-readonly-api-assessment-20261117.md
+?? docs/reports/wbs-gov-003-final-user-decision-register-20261201.md
+?? docs/superpowers/plans/2026-11-13-ipscopes-v2-first-batch-1to1.md
+?? docs/superpowers/plans/2026-11-25-ipscopes-url-normalization-migration.md
+?? docs/superpowers/plans/2026-11-25-ipscopes-v2-p1-gate-cleanup.md
+?? docs/superpowers/plans/2026-11-26-ipscopes-asn-tools-url-migration.md
+?? integrate-pulse-geo-unified-20261105/
+?? ops/media-backup/
+?? ops/media-edge/
+?? ops/release/deploy-pages-only.sh
+?? ops/release/nginx/ipscopes-media-origin.conf
+?? ops/remote-transaction/
+?? "ort -nr"
+?? public/apple-touch-icon.png
+?? public/favicon-1024.png
+?? public/favicon-16.png
+?? public/favicon-180.png
+?? public/favicon-192.png
+?? public/favicon-32.png
+?? public/favicon-48.png
+?? public/favicon-512.png
+?? public/favicon.ico
+?? public/icon-192.png
+?? public/icon-512.png
+?? public/images/ipscopes-logo-mark.svg
+?? public/ipscopes/
+?? reports/
+?? scripts/b2/
+?? scripts/release/version-governance.mjs
+?? scripts/remote-transaction/
+?? scripts/static-cdn/local-lock-verifier.mjs
+?? scripts/static-cdn/pages-only-preflight.mjs
+?? scripts/static-cdn/pages-only-release.mjs
+?? scripts/tor-production-readonly-acceptance.sh
+?? scripts/ui/
+?? server/api/admin/media/
+?? server/assets/
+?? server/middleware/ipscopes-native.ts
+?? server/middleware/public-url-canonical.ts
+?? server/routes/cdn-cgi/
+?? server/routes/ipscopes/
+?? server/utils/admin-media.ts
+?? server/utils/ipscopes-native.ts
+?? server/utils/tor-readonly-shadow.ts
+?? shared/constants/public-routes.ts
+?? shared/ipscopes-native-en.ts
+?? shared/seo-index-gate.ts
+?? shared/utils/asn-url.ts
+?? shared/utils/result-target.ts
+?? shared/utils/score-evidence.ts
+?? static-staging/
+?? "tatus --short"
+?? tests/admin-media-client.test.ts
+?? tests/admin-media-upload-route.test.ts
+?? tests/admin-media-upload.test.ts
+?? tests/asn-query-race.test.ts
+?? tests/asn-tools-url-migration.test.ts
+?? tests/asn-url-codec.test.ts
+?? tests/b2-sidecar-contract.test.ts
+?? tests/browser-tools-cleanip-v2-faithful-migration.test.ts
+?? tests/browser-tools-dynamic-route-404.test.ts
+?? tests/d-fb-01-three-page-upgrade.test.ts
+?? tests/d-fb-02-three-page-upgrade.test.ts
+?? tests/first-batch-v2-1to1.test.ts
+?? tests/first-batch-v2-ui.test.ts
+?? tests/ga4-private-test-opt-out.test.ts
+?? tests/helpers/remote-ack-fixture.ts
+?? tests/home-cleanip-v2-faithful-migration.test.ts
+?? tests/home-ipscopes-card-parity.test.ts
+?? tests/home-score-scenario-truth-gate.test.ts
+?? tests/ipcalc-url-migration.test.ts
+?? tests/ipleak-url-migration.test.ts
+?? tests/ipscopes-brand-icon-replacement.test.ts
+?? tests/ipscopes-native-assessment-p0.test.ts
+?? tests/ipscopes-native-en-localization.test.ts
+?? tests/ipscopes-native-first-batch.test.ts
+?? tests/ipscopes-native-seo.test.ts
+?? tests/ipscopes-native-visitor-ip.test.ts
+?? tests/ipscopes-ui-003-png-diff.test.ts
+?? tests/ipscopes-ui-003-program.test.ts
+?? tests/iptypes-url-migration.test.ts
+?? tests/media-edge-worker.test.ts
+?? tests/myip-url-migration.test.ts
+?? tests/netcheck-url-migration.test.ts
+?? tests/opd-07-prehydration-search-protection.test.ts
+?? tests/p0-01-native-prehydration.browser.mjs
+?? tests/p0-01-native-prehydration.test.ts
+?? tests/p0-01-truth-gate-remediation.test.ts
+?? tests/p0-02-result-target-state.test.ts
+?? tests/p0-02-result-target.browser.mjs
+?? tests/p0-02-same-page-race.browser.mjs
+?? tests/pages-only-release.test.ts
+?? tests/permission-evidence-link-errors.test.ts
+?? tests/permission-evidence-p1.test.ts
+?? tests/projection-sealer-unseal-recovery.test.ts
+?? tests/public-url-route-registry.test.ts
+?? tests/release-recovery-uuid.test.ts
+?? tests/remote-transaction-agent.test.ts
+?? tests/remote-transaction-completion-ack.test.ts
+?? tests/remote-transaction-fault-injection.test.ts
+?? tests/remote-transaction-final-authority.test.ts
+?? tests/remote-transaction-guard-reentrancy.test.ts
+?? tests/remote-transaction-observer.test.ts
+?? tests/remote-transaction-registry.test.ts
+?? tests/remote-transaction-release-contract.test.ts
+?? tests/remote-transaction-systemd-contract.test.ts
+?? tests/remote-transaction-trusted-ack.test.ts
+?? tests/score-evidence.test.ts
+?? tests/scoring-p1-content-truth.test.ts
+?? tests/spamtest-url-migration.test.ts
+?? tests/tor-p0-api-postgres.test.ts
+?? tests/tor-p0-postgres.test.ts
+?? tests/tor-p0-store-regression.test.ts
+?? tests/tor-production-readonly-acceptance.test.ts
+?? tests/tor-readonly-shadow.test.ts
+?? tests/uaparser-url-migration.test.ts
+?? tests/v2-claude-china-guide.test.ts
+?? tests/v2-full-runtime.test.ts
+?? tests/v2-seven-feature-consolidation.test.ts
+?? tests/v2-visual-runtime-w1.test.ts
+?? tests/version-governance.test.ts
+?? tests/wbs-pg-015-asn.browser.mjs
+?? tests/wbs-pg-015-asn.test.ts
+?? tests/wbs-pg-029-card-upgrade.test.ts
+?? versions/artifacts/
+?? versions/latest
+?? versions/rolling

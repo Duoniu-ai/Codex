@@ -1,0 +1,524 @@
+diff --git a/tests/wbs-pg-029-card-upgrade.test.ts b/tests/wbs-pg-029-card-upgrade.test.ts
+new file mode 100644
+index 0000000000000000000000000000000000000000..63ad206355d458f904a14122b59ea401499f5214
+--- /dev/null
++++ b/tests/wbs-pg-029-card-upgrade.test.ts
+@@ -0,0 +1,103 @@
++import { describe, expect, it } from "vitest"
++import { renderCard } from "../server/utils/card-svg"
++import { parseCardCode } from "../server/utils/card-intel"
++import { CARD_THEMES, type CardView } from "../shared/constants/card"
++
++const VIEW: CardView = {
++  ip: "8.8.8.8",
++  family: "IPv4",
++  available: true,
++  reason: "",
++  organization: "Google LLC",
++  asn: 15169,
++  asnName: "GOOGLE",
++  location: "United States · California · Mountain View",
++  purityValue: 92,
++  purityCategory: "Clean native IP",
++  purityGrade: "S",
++  purityTone: "good",
++  riskFlags: 0,
++  checkedAt: "2026-12-06T07:00:00.000Z",
++  note: "Fixed IP (specified in the URL)",
++}
++
++describe("WBS-PG-029 card generator contract", () => {
++  it("parses the V2 Traditional Chinese card language without splitting it as the width/theme", () => {
++    expect(parseCardCode("report-clean-480-zh-TW.svg")).toEqual({
++      variant: "report",
++      theme: "clean",
++      width: 480,
++      lang: "zh-TW",
++    })
++    expect(parseCardCode("report-clean-480-zh-tw.svg")).toEqual({
++      variant: "report",
++      theme: "clean",
++      width: 480,
++      lang: "zh-TW",
++    })
++  })
++
++  it("renders declared gradient and texture properties instead of silently using only the first flat color", () => {
++    const svg = renderCard(VIEW, "report", "mist", 480, "zh")
++
++    expect(svg).toContain('<linearGradient id="card-bg"')
++    expect(svg).toContain('<stop offset="0" stop-color="#f3f4f6"/>')
++    expect(svg).toContain('<stop offset="1" stop-color="#e5e7eb"/>')
++    expect(svg).toContain('fill="url(#card-bg)"')
++    expect(svg).toContain('<pattern id="card-pattern"')
++    expect(svg).toContain('fill="url(#card-pattern)"')
++  })
++
++  it("applies the theme font, radius and glow properties to the generated SVG", () => {
++    const svg = renderCard(VIEW, "card", "terminal", 480, "zh")
++
++    expect(svg).toContain('<filter id="card-glow"')
++    expect(svg).toContain("filter=\"url(#card-glow)\"")
++    expect(svg).toContain(".card-mono{font-family:")
++    expect(svg).toContain('class="card-mono"')
++    expect(svg).toContain('rx="10"')
++  })
++
++  it("uses Traditional Chinese labels in the SVG", () => {
++    const svg = renderCard(VIEW, "report", "clean", 480, "zh-TW")
++
++    expect(svg).toContain('width="480" height="443"')
++    expect(svg).toContain("IP 資訊報告")
++    expect(svg).toContain("純淨度評分")
++    expect(svg).toContain("歸屬地")
++    expect(svg).toContain("風險標記")
++  })
++
++  it("keeps every declared theme property connected to the real SVG renderer", () => {
++    expect(CARD_THEMES).toHaveLength(44)
++
++    for (const theme of CARD_THEMES) {
++      const svg = renderCard(VIEW, "report", theme.id, 480, "zh")
++      expect(svg, theme.id).toContain("class=\"card-text\"")
++
++      if (theme.bgStops.length > 1) {
++        expect(svg, `${theme.id} gradient`).toContain('<linearGradient id="card-bg"')
++      }
++      if (theme.pattern !== "none") {
++        expect(svg, `${theme.id} pattern`).toContain('<pattern id="card-pattern"')
++      }
++      if (theme.frame) {
++        expect(svg, `${theme.id} frame`).toContain(`stroke-width="${theme.frame === "thick" ? 2 : theme.frame === "double" ? 1.5 : 1}"`)
++      }
++      if (theme.radius !== undefined) {
++        expect(svg, `${theme.id} radius`).toContain(`rx="${theme.radius}"`)
++      }
++      if (theme.font) {
++        const family = theme.font === "mono"
++          ? "ui-monospace"
++          : theme.font === "serif"
++            ? "Georgia"
++            : "-apple-system"
++        expect(svg, `${theme.id} font`).toContain(family)
++      }
++      if (theme.glow) {
++        expect(svg, `${theme.id} glow`).toContain('<filter id="card-glow"')
++      }
++    }
++  })
++})
+diff --git a/scripts/ui/verify-wbs-pg-029-card.mjs b/scripts/ui/verify-wbs-pg-029-card.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..1c9550e6da158610b5bcfff62c37e5adfa2a5a7d
+--- /dev/null
++++ b/scripts/ui/verify-wbs-pg-029-card.mjs
+@@ -0,0 +1,409 @@
++#!/usr/bin/env node
++
++import { createHash } from 'node:crypto'
++import { createRequire } from 'node:module'
++import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
++import path from 'node:path'
++import process from 'node:process'
++
++const DEFAULT_CANDIDATE = 'http://127.0.0.1:3278'
++const DEFAULT_OUTPUT = path.join(
++  process.cwd(),
++  'output/playwright/cleanip-v2-wbs-pg-029-card-20261206',
++)
++const VIEWPORTS = [
++  { width: 1440, height: 1000 },
++  { width: 1280, height: 900 },
++  { width: 1024, height: 900 },
++  { width: 768, height: 900 },
++  { width: 390, height: 844 },
++  { width: 320, height: 844 },
++]
++
++function parseArgs(argv) {
++  const options = {
++    candidate: DEFAULT_CANDIDATE,
++    output: DEFAULT_OUTPUT,
++  }
++  for (let index = 0; index < argv.length; index += 1) {
++    const argument = argv[index]
++    if (argument === '--candidate') options.candidate = argv[++index] || ''
++    else if (argument === '--output') options.output = path.resolve(argv[++index] || '')
++    else if (argument === '--help' || argument === '-h') {
++      console.log(
++        'Usage: node scripts/ui/verify-wbs-pg-029-card.mjs '
++        + '[--candidate URL] [--output PATH]',
++      )
++      process.exit(0)
++    } else {
++      throw new Error(`Unknown argument: ${argument}`)
++    }
++  }
++  if (!options.candidate || !options.output) {
++    throw new Error('--candidate and --output must not be empty')
++  }
++  options.candidate = options.candidate.replace(/\/+$/, '')
++  return options
++}
++
++async function loadPlaywright() {
++  for (const root of [
++    '/home/ubuntu/tiannet-web/package.json',
++    path.join(process.cwd(), 'package.json'),
++  ]) {
++    try {
++      await readFile(root)
++      return createRequire(root)('playwright')
++    } catch {
++      // Try the next known installation root.
++    }
++  }
++  throw new Error('Playwright is unavailable')
++}
++
++function diagnosticsFor(page) {
++  const state = {
++    consoleErrors: [],
++    pageErrors: [],
++    requestFailures: [],
++    httpErrors: [],
++    svgRequests: 0,
++  }
++  page.on('console', (message) => {
++    if (message.type() === 'error') state.consoleErrors.push(message.text())
++  })
++  page.on('pageerror', (error) => {
++    state.pageErrors.push(String(error?.stack || error))
++  })
++  page.on('requestfailed', (request) => {
++    state.requestFailures.push({
++      url: request.url(),
++      reason: request.failure()?.errorText || 'unknown',
++    })
++  })
++  page.on('request', (request) => {
++    const pathname = new URL(request.url()).pathname
++    if (pathname.startsWith('/c/') && pathname.endsWith('.svg')) state.svgRequests += 1
++  })
++  page.on('response', (response) => {
++    if (response.status() >= 400) {
++      state.httpErrors.push({
++        url: response.url(),
++        status: response.status(),
++        resourceType: response.request().resourceType(),
++      })
++    }
++  })
++  return state
++}
++
++function resetDiagnostics(state) {
++  state.consoleErrors.length = 0
++  state.pageErrors.length = 0
++  state.requestFailures.length = 0
++  state.httpErrors.length = 0
++}
++
++async function inspectMatrixPage(page, viewport, locale, status, diagnostics) {
++  await page.waitForSelector('.card-studio', { state: 'visible', timeout: 60000 })
++  await page.waitForSelector('.card-preview__facts', { state: 'visible', timeout: 60000 })
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0
++  }, null, { timeout: 60000 })
++
++  const metrics = await page.evaluate(({ width, locale }) => {
++    const visible = (element) => {
++      if (!element) return false
++      const rect = element.getBoundingClientRect()
++      const style = getComputedStyle(element)
++      return rect.width > 0
++        && rect.height > 0
++        && style.display !== 'none'
++        && style.visibility !== 'hidden'
++    }
++    const inputs = [...document.querySelectorAll('input:not([type="hidden"]),select,textarea')]
++      .filter(visible)
++    const stamp = document.querySelector('[aria-label="印章能力状态"]')
++    const stampButtons = stamp
++      ? [...stamp.querySelectorAll('button:not([disabled])')].filter(visible)
++      : []
++    const code = document.querySelector('.style-code b')?.textContent?.trim() || ''
++    const preview = document.querySelector('.preview__img')
++    const expectedToken = locale === 'en' ? 'Configure your card' : '配置卡片'
++    const expectedStamp = locale === 'en' ? 'Not connected' : '尚未接入'
++    return {
++      pathname: location.pathname,
++      h1Count: document.querySelectorAll('h1').length,
++      bodyOverflow: document.body.scrollWidth - document.documentElement.clientWidth,
++      htmlOverflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
++      hasLocaleToken: document.body.innerText.includes(expectedToken),
++      inputFontSizes: width <= 640
++        ? inputs.map((node) => Number.parseFloat(getComputedStyle(node).fontSize))
++        : [],
++      stampVisible: Boolean(stamp && visible(stamp)),
++      stampText: stamp?.textContent?.replace(/\s+/g, ' ').trim() || '',
++      stampHasExpectedStatus: stamp?.textContent?.includes(expectedStamp) || false,
++      enabledStampButtons: stampButtons.length,
++      code,
++      codeIsReadableLongFormat: /^(report|card|banner|badge)-(clean|minimal|mist|graphite|ink|notebook|terminal|amber|matrix|github|dracula|nord|monokai|solar-light|solar-dark|blueprint|circuit|ocean|deepsea|glacier|forest|matcha|desert|sakura|sunset|aurora|starry|rain|snow|firefly|kraft|newspaper|passport|pixel|gameboy|cassette|synthwave|cyberpunk|neon|holo|candy|lava|royal|tangerine)-(240|360|480|560|720)-(zh|zh-TW|en)$/.test(code),
++      previewWidth: preview?.getAttribute('width') || '',
++      previewHeight: preview?.getAttribute('height') || '',
++      previewSrc: preview?.getAttribute('src') || '',
++    }
++  }, { width: viewport.width, locale })
++
++  const failures = []
++  if (status !== 200) failures.push(`HTTP ${status}`)
++  if (metrics.h1Count !== 1) failures.push(`h1 count ${metrics.h1Count}`)
++  if (metrics.bodyOverflow > 0 || metrics.htmlOverflow > 0) failures.push('page-level horizontal overflow')
++  if (!metrics.hasLocaleToken) failures.push('locale token missing')
++  if (!metrics.stampVisible || !metrics.stampHasExpectedStatus) failures.push('stamp capability truth missing')
++  if (metrics.enabledStampButtons !== 0) failures.push('unsupported stamp controls are enabled')
++  if (!metrics.codeIsReadableLongFormat) failures.push('style code is not the documented long format')
++  if (metrics.previewWidth !== '480' || metrics.previewHeight !== '443') {
++    failures.push(`report preview geometry ${metrics.previewWidth || '?'}x${metrics.previewHeight || '?'}`)
++  }
++  if (!metrics.previewSrc.includes('/c/')) failures.push('SVG preview source missing')
++  if (metrics.inputFontSizes.some((size) => size < 16)) failures.push('input font below 16px')
++  if (diagnostics.pageErrors.length) failures.push('page error')
++  if (diagnostics.httpErrors.length) failures.push('HTTP error')
++
++  return {
++    locale,
++    viewport,
++    status,
++    metrics,
++    diagnostics: structuredClone(diagnostics),
++    failures,
++    pass: failures.length === 0,
++  }
++}
++
++async function runMatrix(browser, candidate, output) {
++  const rows = []
++  const screenshotDir = path.join(output, 'screenshots')
++  await mkdir(screenshotDir, { recursive: true })
++
++  for (const viewport of VIEWPORTS) {
++    for (const locale of ['zh', 'en']) {
++      const context = await browser.newContext({
++        viewport,
++        locale: locale === 'zh' ? 'zh-CN' : 'en-US',
++        colorScheme: 'light',
++        reducedMotion: 'reduce',
++      })
++      const page = await context.newPage()
++      const diagnostics = diagnosticsFor(page)
++      const route = locale === 'en' ? '/en/card' : '/card'
++      const response = await page.goto(candidate + route, {
++        waitUntil: 'domcontentloaded',
++        timeout: 60000,
++      })
++      const row = await inspectMatrixPage(
++        page,
++        viewport,
++        locale,
++        response?.status() ?? 0,
++        diagnostics,
++      )
++      rows.push(row)
++      await page.screenshot({
++        path: path.join(screenshotDir, `${locale}-${viewport.width}.png`),
++        fullPage: true,
++      })
++      await context.close()
++    }
++  }
++
++  const summary = {
++    candidate,
++    generatedAt: new Date().toISOString(),
++    viewports: VIEWPORTS,
++    routes: ['/card', '/en/card'],
++    rows: rows.length,
++    passed: rows.filter((row) => row.pass).length,
++    failed: rows.filter((row) => !row.pass).length,
++    results: rows,
++  }
++  await writeJson(path.join(output, 'MATRIX.json'), summary)
++  return summary
++}
++
++async function runFunctional(browser, candidate, output) {
++  const context = await browser.newContext({
++    viewport: { width: 390, height: 844 },
++    locale: 'zh-CN',
++    colorScheme: 'light',
++    reducedMotion: 'reduce',
++  })
++  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: candidate })
++  const page = await context.newPage()
++  const diagnostics = diagnosticsFor(page)
++  await page.goto(`${candidate}/card?layout=report&theme=clean&w=480`, {
++    waitUntil: 'domcontentloaded',
++    timeout: 60000,
++  })
++  await page.waitForSelector('.card-studio', { state: 'visible', timeout: 60000 })
++  await page.waitForSelector('.card-preview__facts', { state: 'visible', timeout: 60000 })
++
++  const controls = page.locator('.card-controls')
++  await controls.getByRole('button', { name: '指定 IP', exact: true }).click()
++  const fixedInput = page.locator('input.fixed-ip__input')
++  await fixedInput.fill('10.0.0.1')
++  await controls.getByRole('button', { name: '检测并生成', exact: true }).click()
++  await page.waitForFunction(() => {
++    const facts = document.querySelector('.card-preview__facts')?.textContent || ''
++    return facts.includes('10.0.0.1')
++      && /暂无数据|情报不可用/.test(facts)
++  }, null, { timeout: 60000 })
++  const fixedInputFont = await fixedInput.evaluate(
++    (node) => Number.parseFloat(getComputedStyle(node).fontSize),
++  )
++
++  await controls.getByRole('button', { name: '雾灰', exact: true }).click()
++  await controls.getByRole('button', { name: '繁體中文', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('-mist-480-zh-TW.svg')
++  })
++
++  const gradientSvg = await page.locator('.preview__img').evaluate(async (image) => {
++    const response = await fetch(image.getAttribute('src'))
++    return {
++      status: response.status,
++      cacheControl: response.headers.get('cache-control'),
++      robots: response.headers.get('x-robots-tag'),
++      text: await response.text(),
++    }
++  })
++
++  await controls.getByRole('button', { name: '信息卡', exact: true }).click()
++  await controls.getByRole('button', { name: '终端', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('/c/card-terminal-480-zh-TW.svg')
++  })
++  const glowSvg = await page.locator('.preview__img').evaluate(async (image) => {
++    const response = await fetch(image.getAttribute('src'))
++    return { status: response.status, text: await response.text() }
++  })
++  const artifactDir = path.join(output, 'artifacts')
++  await mkdir(artifactDir, { recursive: true })
++  await writeFile(path.join(artifactDir, 'report-mist-zh-TW.svg'), gradientSvg.text)
++  await writeFile(path.join(artifactDir, 'card-terminal-zh-TW.svg'), glowSvg.text)
++
++  await page.getByRole('tab', { name: 'HTML', exact: true }).click()
++  const htmlCode = await page.locator('.codes__pre').textContent()
++
++  const svgRequestsBeforeRefresh = diagnostics.svgRequests
++  await page.getByRole('button', { name: '刷新预览', exact: true }).click()
++  await page.waitForFunction(
++    (count) => document.querySelectorAll('.preview__img').length === 1
++      && count !== undefined,
++    svgRequestsBeforeRefresh,
++  )
++  await page.waitForTimeout(1000)
++  const svgRequestsAfterRefresh = diagnostics.svgRequests
++
++  await page.getByRole('button', { name: '随机组合', exact: true }).click()
++  await page.waitForFunction(() => {
++    const code = document.querySelector('.style-code b')?.textContent?.trim() || ''
++    return /^(report|card|banner|badge)-.+-(240|360|480|560|720)-(zh|zh-TW|en)$/.test(code)
++  })
++  const randomCode = await page.locator('.style-code b').textContent()
++
++  await page.getByRole('button', { name: '复制', exact: true }).click()
++  await page.waitForFunction(() => document.body.innerText.includes('已复制'))
++  const copied = await page.getByRole('button', { name: '已复制', exact: true }).isVisible()
++
++  await page.screenshot({
++    path: path.join(output, 'screenshots', 'functional-390.png'),
++    fullPage: true,
++  })
++
++  const checks = {
++    fixedInputTouchFont: fixedInputFont >= 16,
++    traditionalRequest: gradientSvg.status === 200
++      && gradientSvg.cacheControl?.includes('no-store')
++      && gradientSvg.robots === 'noindex',
++    gradientRendered: gradientSvg.text.includes('<linearGradient id="card-bg"'),
++    textureRendered: gradientSvg.text.includes('<pattern id="card-pattern"'),
++    traditionalLabels: gradientSvg.text.includes('IP 資訊報告')
++      && gradientSvg.text.includes('固定展示指定的 IP'),
++    glowRendered: glowSvg.status === 200
++      && glowSvg.text.includes('<filter id="card-glow"')
++      && glowSvg.text.includes('class="card-mono"')
++      && glowSvg.text.includes('rx="10"'),
++    htmlHasDimensions: Boolean(htmlCode?.includes('width="480"'))
++      && Boolean(htmlCode?.includes('height="208"')),
++    refreshRequestedSvg: svgRequestsAfterRefresh > svgRequestsBeforeRefresh,
++    randomLongCode: Boolean(randomCode?.trim()),
++    copied,
++    noPageErrors: diagnostics.pageErrors.length === 0,
++    noHttpErrors: diagnostics.httpErrors.length === 0,
++  }
++  const report = {
++    candidate,
++    generatedAt: new Date().toISOString(),
++    checks,
++    randomCode: randomCode?.trim() || '',
++    htmlCode: htmlCode?.trim() || '',
++    svgRequestsBeforeRefresh,
++    svgRequestsAfterRefresh,
++    diagnostics,
++    pass: Object.values(checks).every(Boolean),
++  }
++  await writeJson(path.join(output, 'FUNCTIONAL.json'), report)
++  await context.close()
++  return report
++}
++
++async function writeJson(file, value) {
++  await writeFile(file, `${JSON.stringify(value, null, 2)}\n`)
++}
++
++async function hashFile(file) {
++  return createHash('sha256').update(await readFile(file)).digest('hex')
++}
++
++async function writeChecksums(output) {
++  const files = []
++  const walk = async (directory) => {
++    for (const entry of await readdir(directory, { withFileTypes: true })) {
++      const fullPath = path.join(directory, entry.name)
++      if (entry.isDirectory()) await walk(fullPath)
++      else if (entry.name !== 'SHA256SUMS') files.push(path.relative(output, fullPath))
++    }
++  }
++  await walk(output)
++  files.sort()
++  const lines = []
++  for (const file of files) {
++    lines.push(`${await hashFile(path.join(output, file))}  ${file}`)
++  }
++  await writeFile(path.join(output, 'SHA256SUMS'), `${lines.join('\n')}\n`)
++}
++
++async function main() {
++  const options = parseArgs(process.argv.slice(2))
++  await mkdir(options.output, { recursive: true })
++  const { chromium } = await loadPlaywright()
++  const browser = await chromium.launch({ headless: true })
++  try {
++    const matrix = await runMatrix(browser, options.candidate, options.output)
++    const functional = await runFunctional(browser, options.candidate, options.output)
++    await writeChecksums(options.output)
++    console.log(JSON.stringify({
++      output: options.output,
++      matrix: { passed: matrix.passed, failed: matrix.failed },
++      functional: functional.pass ? 'PASS' : 'FAIL',
++      checks: functional.checks,
++    }, null, 2))
++    if (matrix.failed || !functional.pass) process.exitCode = 1
++  } finally {
++    await browser.close()
++  }
++}
++
++await main()

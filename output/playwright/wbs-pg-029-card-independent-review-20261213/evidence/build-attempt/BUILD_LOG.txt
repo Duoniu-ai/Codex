@@ -1,0 +1,44 @@
+IPScopes isolated build
+runId=20261206T072628913Z-wbs-pg-029-card-dffc3282ea01
+head=dffc3282ea014519133f73aa945e7c6ae8bb6045
+branch=main
+
+$ npm run build
+
+> duoniu-new-vue@0.1.0 prebuild
+> npm run build:geo-runtime
+
+
+> duoniu-new-vue@0.1.0 build:geo-runtime
+> node scripts/release/build-geo-collector-runtime.mjs
+
+▲ [WARNING] Cannot find base config file "./.nuxt/tsconfig.json" [tsconfig.json]
+
+    tsconfig.json:2:13:
+      2 │   "extends": "./.nuxt/tsconfig.json",
+        ╵              ~~~~~~~~~~~~~~~~~~~~~~~
+
+[geo-runtime] wrote /home/ubuntu/IPScopes-builds/snapshots/20261206T072628913Z-wbs-pg-029-card-dffc3282ea01/src/scripts/collectors/runtime/geo-monitoring.mjs
+
+> duoniu-new-vue@0.1.0 build
+> bash scripts/release/build-locked.sh
+
+[build-lock] acquired /home/ubuntu/IPScopes-builds/snapshots/20261206T072628913Z-wbs-pg-029-card-dffc3282ea01/src/.output-build.lock (pid=82)
+
+> duoniu-new-vue@0.1.0 verify:native-island
+> node scripts/ui/build-native-island.mjs --check
+
+▲ [WARNING] Cannot find base config file "./.nuxt/tsconfig.json" [tsconfig.json]
+
+    tsconfig.json:2:13:
+      2 │   "extends": "./.nuxt/tsconfig.json",
+        ╵              ~~~~~~~~~~~~~~~~~~~~~~~
+
+native-island.js is stale: current=dcb0eae85c9ac3999d44a92b024787ee59518896e5474319fd0471273d87550b generated=bc5d2fc5fac2793648fd50933c86302c59a76ac0245f4eccf826364610dd09d5
+
+[exit 1]
+
+[isolated-build-error] Error: npm run build failed with exit 1
+    at runLogged (file:///home/ubuntu/IPScopes/scripts/release/build-isolated.mjs:211:13)
+    at async build (file:///home/ubuntu/IPScopes/scripts/release/build-isolated.mjs:331:5)
+    at async main (file:///home/ubuntu/IPScopes/scripts/release/build-isolated.mjs:254:5)
