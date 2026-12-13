@@ -1,0 +1,41 @@
+{
+  "task": "WBS-PG-029",
+  "sourceHead": "3552ceb624d29bce9a144c16c10ee43331bc6589",
+  "rawIsolatedBuild": {
+    "command": "npm run build:isolated -- --lane wbs-pg-029-card-language-20261213 --skip-install",
+    "status": "FAIL",
+    "exitCode": 1,
+    "failure": "native-island.js is stale",
+    "currentSha256": "e72d99a028b9def288e8ea5ad2b37e2049b26fc2d7e27dd0aa233c1c16430f73",
+    "generatedSha256": "a7b37fb46c08055d32aaeb0c2dd4dc1b1db500799768bb688dc40783e82b249b",
+    "log": "BUILD_ISOLATED_RAW.log",
+    "snapshot": "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2"
+  },
+  "fallbackBuild": {
+    "commands": [
+      "npm run build:nuxt",
+      "npm run build:post"
+    ],
+    "status": "PASS",
+    "buildId": "51ab3d96-9d77-44dc-9501-4587cf809616",
+    "buildTag": "7e5bb4ffd4",
+    "outputAggregateSha256": "5125bebf263e474cfb7e83e85b8eea7f2b9ed27de4d97820e2dce38d2dcc9f23",
+    "outputFileCount": 2249,
+    "logs": [
+      "BUILD_NUXT_FALLBACK.log",
+      "BUILD_POST_FALLBACK.log"
+    ]
+  },
+  "browser": {
+    "development": {
+      "candidate": "http://127.0.0.1:3278",
+      "matrix": "12/12 PASS",
+      "functional": "PASS"
+    },
+    "builtArtifact": {
+      "candidate": "http://127.0.0.1:3279",
+      "matrix": "12/12 PASS",
+      "functional": "PASS"
+    }
+  }
+}

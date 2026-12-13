@@ -1,0 +1,36 @@
+{
+  "task": "WBS-PG-029",
+  "sourceHead": "3552ceb624d29bce9a144c16c10ee43331bc6589",
+  "masterArchive": {
+    "path": "cleanip全站复刻版_V2.zip",
+    "sha256": "c96ca37a44206f6238d8abd7205eb311e539ac1ee8285569cdbd21ebca411e37",
+    "cardHtmlSha256": "a371876090dc7b0f98003c772940cdc741ab475a445ff584a182515740b7a74b",
+    "rhekSvgSha256": "1a0e07ff4ba30546a8db068299540e902ff28700f31188b79900d65ee49b980c",
+    "demoCardSvgSha256": "96253804fd42778673efb2bf1355f2df96d53d816c817012334b3921994e8032"
+  },
+  "fields": [
+    {
+      "field": "language-default",
+      "status": "SUPPORTED",
+      "detail": "/card defaults to zh and /en/card defaults to en. Explicit zh, zh-TW and en choices remain available."
+    },
+    {
+      "field": "four-character-style-code",
+      "status": "OBSERVED",
+      "conformance": "NOT_VERIFIED",
+      "detail": "The master card page displays RHEK and embeds /c/RHEK.svg, and the static RHEK.svg exists. The complete mapping and all combinations are not present in the available master evidence."
+    },
+    {
+      "field": "stamps",
+      "status": "NOT_VERIFIED",
+      "conformance": "NOT_VERIFIED",
+      "detail": "The master page exposes no-stamp, automatic and 24 named stamp options. No executable stamp parameter, automatic-selection algorithm or stamped SVG artifact was verified, so conformance must not be claimed."
+    },
+    {
+      "field": "demo-query",
+      "status": "OBSERVED",
+      "conformance": "NOT_VERIFIED",
+      "detail": "All 44 gallery URLs in the master card page include demo=1, and card.svg contains the example address 203.0.113.42. Dynamic server-side demo semantics are not present in the available master evidence."
+    }
+  ]
+}

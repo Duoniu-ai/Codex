@@ -1,0 +1,747 @@
+{
+  "candidate": "http://127.0.0.1:3279",
+  "generatedAt": "2026-12-13T07:09:38.737Z",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "width": 1024,
+      "height": 900
+    },
+    {
+      "width": 768,
+      "height": 900
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 844
+    }
+  ],
+  "routes": [
+    "/card",
+    "/en/card"
+  ],
+  "rows": 12,
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "documentLang": "zh-CN",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-zh.svg",
+        "previewLanguage": "zh",
+        "expectedPreviewLanguage": "zh",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "zh",
+          "expectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP Report · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "PURITY SCORE"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgArtifact": "artifacts/matrix-zh-1440.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "documentLang": "en",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-en",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-en.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-en.svg",
+        "previewLanguage": "en",
+        "expectedPreviewLanguage": "en",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "en",
+          "expectedLabels": [
+            "IP Report · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "纯净度评分"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgArtifact": "artifacts/matrix-en-1440.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "documentLang": "zh-CN",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-zh.svg",
+        "previewLanguage": "zh",
+        "expectedPreviewLanguage": "zh",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "zh",
+          "expectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP Report · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "PURITY SCORE"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgArtifact": "artifacts/matrix-zh-1280.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "documentLang": "en",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-en",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-en.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-en.svg",
+        "previewLanguage": "en",
+        "expectedPreviewLanguage": "en",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "en",
+          "expectedLabels": [
+            "IP Report · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "纯净度评分"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgArtifact": "artifacts/matrix-en-1280.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "documentLang": "zh-CN",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-zh.svg",
+        "previewLanguage": "zh",
+        "expectedPreviewLanguage": "zh",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "zh",
+          "expectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP Report · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "PURITY SCORE"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgArtifact": "artifacts/matrix-zh-1024.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "documentLang": "en",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-en",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-en.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-en.svg",
+        "previewLanguage": "en",
+        "expectedPreviewLanguage": "en",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "en",
+          "expectedLabels": [
+            "IP Report · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "纯净度评分"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgArtifact": "artifacts/matrix-en-1024.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "documentLang": "zh-CN",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-zh.svg",
+        "previewLanguage": "zh",
+        "expectedPreviewLanguage": "zh",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "zh",
+          "expectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP Report · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "PURITY SCORE"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgArtifact": "artifacts/matrix-zh-768.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "documentLang": "en",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-en",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-en.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-en.svg",
+        "previewLanguage": "en",
+        "expectedPreviewLanguage": "en",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "en",
+          "expectedLabels": [
+            "IP Report · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "纯净度评分"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgArtifact": "artifacts/matrix-en-768.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 47
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "documentLang": "zh-CN",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-zh.svg",
+        "previewLanguage": "zh",
+        "expectedPreviewLanguage": "zh",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "zh",
+          "expectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP Report · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "PURITY SCORE"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgArtifact": "artifacts/matrix-zh-390.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 35
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "documentLang": "en",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-en",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-en.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-en.svg",
+        "previewLanguage": "en",
+        "expectedPreviewLanguage": "en",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "en",
+          "expectedLabels": [
+            "IP Report · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "纯净度评分"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgArtifact": "artifacts/matrix-en-390.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 25
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "zh",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/card",
+        "documentLang": "zh-CN",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "印章尚未接入当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-zh",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-zh.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-zh.svg",
+        "previewLanguage": "zh",
+        "expectedPreviewLanguage": "zh",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "zh",
+          "expectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP Report · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "PURITY SCORE"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "4114ddbe14a96c5f5b693b13f6be48ebb3d30f1d61c3101891fec5732cff6850",
+        "svgArtifact": "artifacts/matrix-zh-320.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 15
+      },
+      "failures": [],
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "status": 200,
+      "metrics": {
+        "pathname": "/en/card",
+        "documentLang": "en",
+        "h1Count": 1,
+        "bodyOverflow": 0,
+        "htmlOverflow": 0,
+        "hasLocaleToken": true,
+        "inputFontSizes": [],
+        "stampVisible": true,
+        "stampText": "StampsNot connectedThe SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.",
+        "stampHasExpectedStatus": true,
+        "enabledStampButtons": 0,
+        "code": "report-clean-480-en",
+        "codeIsReadableLongFormat": true,
+        "previewWidth": "480",
+        "previewHeight": "443",
+        "previewSrc": "/c/report-clean-480-en.svg?v=1&fresh=1",
+        "previewPathname": "/c/report-clean-480-en.svg",
+        "previewLanguage": "en",
+        "expectedPreviewLanguage": "en",
+        "previewLanguageMatches": true,
+        "previewPathnameMatches": true,
+        "svgStatus": 200,
+        "svgCacheControl": "no-store, no-cache, no-transform",
+        "svgRobots": "noindex",
+        "svgLanguageEvidence": {
+          "lang": "en",
+          "expectedLabels": [
+            "IP Report · IPSCOPES.COM"
+          ],
+          "unexpectedLabels": [
+            "IP 信息报告 · IPSCOPES.COM",
+            "IP 資訊報告 · IPSCOPES.COM",
+            "纯净度评分"
+          ],
+          "expectedLabelsPresent": true,
+          "unexpectedLabelsAbsent": true,
+          "matches": true
+        },
+        "svgSha256": "f578dc2a2ac2f38a46be5f4ff2e2337cbf72ee6ae97148ac47c2b12d5d506590",
+        "svgArtifact": "artifacts/matrix-en-320.svg"
+      },
+      "diagnostics": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "requestFailures": [],
+        "httpErrors": [],
+        "svgRequests": 7
+      },
+      "failures": [],
+      "pass": true
+    }
+  ]
+}

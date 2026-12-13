@@ -1,0 +1,1548 @@
+
+> duoniu-new-vue@0.1.0 build:nuxt
+> nuxt build
+
+[nuxi] Nuxt 3.17.5 with Nitro 2.13.4
+[nuxt] ℹ Running with compatibility version 4
+[nuxi] ℹ Building for Nitro preset: node-server
+
+ WARN  Duplicated imports "monitorPrefixPattern", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "LATEST_SAMPLE_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "DAILY_SELECT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "dailySelectParams", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "buildDailySelectSql", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "DAILY_UPSERT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "SAMPLE_INSERT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+
+
+ WARN  Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/nearby-store.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/rank-store.ts" is used
+
+
+ WARN  Duplicated imports "intelProviderBases", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "enforceProjectRateLimit", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "authenticateProject", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "parseProjectKeys", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "hashApiKey", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "resetIntelGuard", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "INTEL_RATE_WINDOW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "INTEL_RATE_LIMIT_DEFAULT", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+
+
+ WARN  Duplicated imports "WallStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/types/wall.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/wall-store.ts" is used
+
+
+ WARN  Duplicated imports "SiteFeedbackAdminItem", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/types/site-feedback.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/site-feedback-store.ts" is used
+
+
+ WARN  Duplicated imports "familyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/ip.ts" is used
+
+
+ WARN  Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/rank-store.ts" is used
+
+
+ WARN  Duplicated imports "RANK_K_ANONYMITY_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/nearby-store.ts" is used
+
+
+ WARN  Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+
+
+ WARN  Duplicated imports "normalizeCloudflarePreferredSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "cloudflarePreferredUnavailable", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "buildCloudflarePreferredPayload", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CloudflarePreferredValidationError", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_SOURCE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_SCHEMA_VERSION", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_MAX_FUTURE_SKEW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_GROUP_KEYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_FRESHNESS_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_ZH", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_EN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_CACHE_TTL_SECONDS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+[nuxt]  WARN  Route name generated for /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/ip/index.vue is the same as /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/[ip].vue. You may wish to set a custom name using definePageMeta within the page file.
+
+
+[nuxt]  WARN  Route name generated for /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/asn/graph.vue is the same as /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/asn-graph.vue. You may wish to set a custom name using definePageMeta within the page file.
+
+
+[nuxt]  WARN  Route name generated for /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/bgp/[...q].vue is the same as /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/bgp/[q].vue. You may wish to set a custom name using definePageMeta within the page file.
+
+
+[nuxt]  WARN  Route name generated for /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/asn/history.vue is the same as /home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/pages/asn-history.vue. You may wish to set a custom name using definePageMeta within the page file.
+
+
+ WARN  Duplicated imports "ProbeState", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useAiProbe.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" is used
+
+
+ WARN  Duplicated imports "verdictOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-asn-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" is used
+
+
+ WARN  Duplicated imports "sameFamily", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/platform-check-view.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_SOURCE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_SCHEMA_VERSION", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_CACHE_TTL_SECONDS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_FRESHNESS_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_MAX_FUTURE_SKEW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_GROUP_KEYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_ZH", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_EN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "CloudflarePreferredValidationError", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "normalizeCloudflarePreferredSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "buildCloudflarePreferredPayload", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "cloudflarePreferredUnavailable", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+
+
+ WARN  Duplicated imports "GLOBALPING_LOCATIONS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "GLOBALPING_PACKETS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "defaultNetworkCheckMessage", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "SPEED_TEST_TIERS_MB", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "SPEED_TEST_DEFAULT_DOWNLOAD_MB", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "SPEED_TEST_DEFAULT_UPLOAD_MB", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "EMPTY_SPEED_TEST_METRICS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "GlobalpingLocation", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "NetworkNodeStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "NetworkNode", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "NetworkCheckStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "NetworkCheckReport", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "SpeedTestTier", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "SpeedTestPhase", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "SpeedTestMetrics", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+
+
+ WARN  Duplicated imports "verdictOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" is used
+
+
+ WARN  Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" is used
+
+
+ WARN  Duplicated imports "RANK_K_ANONYMITY_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RANK_TOP_GRADE_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RANGE_POLICY", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RANGE_DAYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "rangesFor", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "rangeAllowed", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RANK_TIMEZONE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "dayKeyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "parseRankingDate", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "percentileOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "gradeOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingKind", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingQuickRange", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingRange", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankPageStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingRow", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingAsnRef", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingSelf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingStats", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "RankingPage", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+
+
+ WARN  Duplicated imports "scoreTruthStateOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-intel-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/score-evidence.ts" is used
+
+
+ WARN  Duplicated imports "sameTimezone", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/timezone.ts" is used
+
+
+ WARN  Duplicated imports "timezoneMatchesCountry", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/timezone.ts" is used
+
+
+ WARN  Duplicated imports "CloudflareTrace", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/trace-parse.ts" is used
+
+
+ WARN  Duplicated imports "DomainExitProbe", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/trace-parse.ts" is used
+
+
+ WARN  Duplicated imports "Grade", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+
+
+ WARN  Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+
+
+ WARN  Duplicated imports "isPrivateAddr", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+
+ WARN  Duplicated imports "familyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/leak-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+
+ WARN  Duplicated imports "sameFamily", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/platform-check-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+
+ WARN  Duplicated imports "leakVerdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+
+ WARN  Duplicated imports "IceCandidateInfo", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+
+ WARN  Duplicated imports "WebRtcProbe", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+ℹ Building client...
+ℹ vite v6.4.3 building for production...
+ℹ transforming...
+Duplicated imports "ProbeState", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useAiProbe.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" is used
+Duplicated imports "verdictOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-asn-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" is used
+Duplicated imports "sameFamily", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/platform-check-view.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_SOURCE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_SCHEMA_VERSION", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_CACHE_TTL_SECONDS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_FRESHNESS_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_MAX_FUTURE_SKEW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_GROUP_KEYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_ZH", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_EN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CloudflarePreferredValidationError", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "normalizeCloudflarePreferredSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "buildCloudflarePreferredPayload", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "cloudflarePreferredUnavailable", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "GLOBALPING_LOCATIONS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "GLOBALPING_PACKETS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "defaultNetworkCheckMessage", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "SPEED_TEST_TIERS_MB", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "SPEED_TEST_DEFAULT_DOWNLOAD_MB", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "SPEED_TEST_DEFAULT_UPLOAD_MB", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "EMPTY_SPEED_TEST_METRICS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "GlobalpingLocation", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "NetworkNodeStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "NetworkNode", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "NetworkCheckStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "NetworkCheckReport", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "SpeedTestTier", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "SpeedTestPhase", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "SpeedTestMetrics", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/network-check.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/network-check.ts" is used
+Duplicated imports "verdictOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" is used
+Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" is used
+Duplicated imports "RANK_K_ANONYMITY_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RANK_TOP_GRADE_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RANGE_POLICY", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RANGE_DAYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "rangesFor", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "rangeAllowed", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RANK_TIMEZONE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "dayKeyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "parseRankingDate", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "percentileOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "gradeOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingKind", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingQuickRange", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingRange", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankPageStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingRow", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingAsnRef", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingSelf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingStats", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "RankingPage", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" is used
+Duplicated imports "scoreTruthStateOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-intel-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/score-evidence.ts" is used
+Duplicated imports "sameTimezone", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/timezone.ts" is used
+Duplicated imports "timezoneMatchesCountry", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/timezone.ts" is used
+Duplicated imports "CloudflareTrace", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/trace-parse.ts" is used
+Duplicated imports "DomainExitProbe", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/trace-parse.ts" is used
+Duplicated imports "Grade", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/duoniu-risk.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+Duplicated imports "isPrivateAddr", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+Duplicated imports "familyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/leak-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+Duplicated imports "sameFamily", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/utils/platform-check-view.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+Duplicated imports "leakVerdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+Duplicated imports "IceCandidateInfo", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+Duplicated imports "WebRtcProbe", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/app/composables/useEnvCheck.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" is used
+
+ WARN  [vite:css][postcss] Gradient has outdated direction syntax. New syntax is like closest-side at 0 0 instead of 0 0, closest-side.
+
+
+
+ WARN  [vite:css][postcss] Gradient has outdated direction syntax. New syntax is like closest-side at 0 0 instead of 0 0, closest-side.
+ (x2)
+
+ℹ ✓ 1142 modules transformed.
+ℹ rendering chunks...
+ℹ computing gzip size...
+ℹ ../.nuxt/dist/client/manifest.json                68.89 kB │ gzip:   7.20 kB
+ℹ ../.nuxt/dist/client/_nuxt/style.BsuZYu8x.css  2,279.24 kB │ gzip: 331.20 kB
+ℹ ../.nuxt/dist/client/_nuxt/x_rD_Ya3.js             0.04 kB │ gzip:   0.06 kB
+ℹ ../.nuxt/dist/client/_nuxt/DCSl13Ge.js             0.13 kB │ gzip:   0.13 kB
+ℹ ../.nuxt/dist/client/_nuxt/DLbSEXJs.js             0.15 kB │ gzip:   0.15 kB
+ℹ ../.nuxt/dist/client/_nuxt/D4l2hAYI.js             0.21 kB │ gzip:   0.18 kB
+ℹ ../.nuxt/dist/client/_nuxt/BFZqf7Br.js             0.28 kB │ gzip:   0.24 kB
+ℹ ../.nuxt/dist/client/_nuxt/CF6ekoUQ.js             0.31 kB │ gzip:   0.24 kB
+ℹ ../.nuxt/dist/client/_nuxt/Id8t87k4.js             0.32 kB │ gzip:   0.23 kB
+ℹ ../.nuxt/dist/client/_nuxt/D98tbsKB.js             0.34 kB │ gzip:   0.24 kB
+ℹ ../.nuxt/dist/client/_nuxt/BEXM9BzX.js             0.34 kB │ gzip:   0.23 kB
+ℹ ../.nuxt/dist/client/_nuxt/Bi8rL4Ye.js             0.41 kB │ gzip:   0.26 kB
+ℹ ../.nuxt/dist/client/_nuxt/BZbFIvwp.js             0.42 kB │ gzip:   0.29 kB
+ℹ ../.nuxt/dist/client/_nuxt/Ccvnp7oW.js             0.42 kB │ gzip:   0.33 kB
+ℹ ../.nuxt/dist/client/_nuxt/DIyD3i12.js             0.44 kB │ gzip:   0.30 kB
+ℹ ../.nuxt/dist/client/_nuxt/CDZbDI2t.js             0.45 kB │ gzip:   0.37 kB
+ℹ ../.nuxt/dist/client/_nuxt/BEC8g5Vb.js             0.47 kB │ gzip:   0.38 kB
+ℹ ../.nuxt/dist/client/_nuxt/BVp5kUuz.js             0.48 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/DJbS_FVf.js             0.48 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/B_TLHOBe.js             0.48 kB │ gzip:   0.32 kB
+ℹ ../.nuxt/dist/client/_nuxt/q_VNi8AV.js             0.49 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/LueAooah.js             0.49 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/oJkG4BLf.js             0.50 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/D3I5muSl.js             0.50 kB │ gzip:   0.41 kB
+ℹ ../.nuxt/dist/client/_nuxt/DJk9yCOG.js             0.50 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/DNnA4lE4.js             0.50 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/dUlF5b_Z.js             0.50 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/Cgdh_f8-.js             0.50 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/CKrHHLzi.js             0.51 kB │ gzip:   0.32 kB
+ℹ ../.nuxt/dist/client/_nuxt/CaGXvVu9.js             0.51 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/DiAsB-Ml.js             0.51 kB │ gzip:   0.37 kB
+ℹ ../.nuxt/dist/client/_nuxt/CnoJLjB7.js             0.52 kB │ gzip:   0.34 kB
+ℹ ../.nuxt/dist/client/_nuxt/CTbaQeal.js             0.53 kB │ gzip:   0.43 kB
+ℹ ../.nuxt/dist/client/_nuxt/Zfm1ddXh.js             0.55 kB │ gzip:   0.42 kB
+ℹ ../.nuxt/dist/client/_nuxt/DUlS-Ey1.js             0.55 kB │ gzip:   0.35 kB
+ℹ ../.nuxt/dist/client/_nuxt/DTMI7sw4.js             0.57 kB │ gzip:   0.40 kB
+ℹ ../.nuxt/dist/client/_nuxt/C5qiyLYl.js             0.60 kB │ gzip:   0.39 kB
+ℹ ../.nuxt/dist/client/_nuxt/ABDo2QNn.js             0.62 kB │ gzip:   0.49 kB
+ℹ ../.nuxt/dist/client/_nuxt/DpmdOUec.js             0.63 kB │ gzip:   0.44 kB
+ℹ ../.nuxt/dist/client/_nuxt/DXolwlla.js             0.64 kB │ gzip:   0.49 kB
+ℹ ../.nuxt/dist/client/_nuxt/DSKmumwc.js             0.67 kB │ gzip:   0.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/CygzbqMj.js             0.73 kB │ gzip:   0.46 kB
+ℹ ../.nuxt/dist/client/_nuxt/BTg2lvxA.js             0.74 kB │ gzip:   0.43 kB
+ℹ ../.nuxt/dist/client/_nuxt/_r4VcAPp.js             0.75 kB │ gzip:   0.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/CQ8LGu82.js             0.77 kB │ gzip:   0.53 kB
+ℹ ../.nuxt/dist/client/_nuxt/zdO4B0bl.js             0.78 kB │ gzip:   0.51 kB
+ℹ ../.nuxt/dist/client/_nuxt/cdBvwqtN.js             0.82 kB │ gzip:   0.47 kB
+ℹ ../.nuxt/dist/client/_nuxt/Cns816RU.js             0.85 kB │ gzip:   0.44 kB
+ℹ ../.nuxt/dist/client/_nuxt/CpKtkeZ6.js             0.89 kB │ gzip:   0.43 kB
+ℹ ../.nuxt/dist/client/_nuxt/Dg2C3o2Y.js             0.89 kB │ gzip:   0.43 kB
+ℹ ../.nuxt/dist/client/_nuxt/qrDEaMFd.js             0.90 kB │ gzip:   0.65 kB
+ℹ ../.nuxt/dist/client/_nuxt/CF7l6Sqo.js             0.93 kB │ gzip:   0.52 kB
+ℹ ../.nuxt/dist/client/_nuxt/BCInDWwc.js             0.94 kB │ gzip:   0.58 kB
+ℹ ../.nuxt/dist/client/_nuxt/D6qg0gz4.js             0.99 kB │ gzip:   0.52 kB
+ℹ ../.nuxt/dist/client/_nuxt/fwioHtft.js             1.10 kB │ gzip:   0.64 kB
+ℹ ../.nuxt/dist/client/_nuxt/BHwzb6AK.js             1.11 kB │ gzip:   0.72 kB
+ℹ ../.nuxt/dist/client/_nuxt/Dkl3LVYi.js             1.15 kB │ gzip:   0.70 kB
+ℹ ../.nuxt/dist/client/_nuxt/DiRxyVVL.js             1.15 kB │ gzip:   0.53 kB
+ℹ ../.nuxt/dist/client/_nuxt/CRwwO7Hv.js             1.15 kB │ gzip:   0.64 kB
+ℹ ../.nuxt/dist/client/_nuxt/B5OwTxFi.js             1.19 kB │ gzip:   0.72 kB
+ℹ ../.nuxt/dist/client/_nuxt/bgVc-f2M.js             1.21 kB │ gzip:   0.70 kB
+ℹ ../.nuxt/dist/client/_nuxt/DcSB_zWc.js             1.27 kB │ gzip:   0.71 kB
+ℹ ../.nuxt/dist/client/_nuxt/Dp0ZM-5w.js             1.27 kB │ gzip:   0.62 kB
+ℹ ../.nuxt/dist/client/_nuxt/BrKqst9i.js             1.30 kB │ gzip:   0.78 kB
+ℹ ../.nuxt/dist/client/_nuxt/DcFq3LGb.js             1.31 kB │ gzip:   0.65 kB
+ℹ ../.nuxt/dist/client/_nuxt/Cg-FVqWy.js             1.38 kB │ gzip:   0.83 kB
+ℹ ../.nuxt/dist/client/_nuxt/CguS4L0X.js             1.38 kB │ gzip:   0.83 kB
+ℹ ../.nuxt/dist/client/_nuxt/SyzjZZfs.js             1.39 kB │ gzip:   0.74 kB
+ℹ ../.nuxt/dist/client/_nuxt/BKUCqLCl.js             1.40 kB │ gzip:   0.81 kB
+ℹ ../.nuxt/dist/client/_nuxt/B9mRVNcq.js             1.41 kB │ gzip:   0.83 kB
+ℹ ../.nuxt/dist/client/_nuxt/DiIkDBjW.js             1.41 kB │ gzip:   0.83 kB
+ℹ ../.nuxt/dist/client/_nuxt/C76cVdnB.js             1.41 kB │ gzip:   0.83 kB
+ℹ ../.nuxt/dist/client/_nuxt/BHLhb1zu.js             1.43 kB │ gzip:   0.84 kB
+ℹ ../.nuxt/dist/client/_nuxt/BeaUg9Xz.js             1.44 kB │ gzip:   0.89 kB
+ℹ ../.nuxt/dist/client/_nuxt/BCvgzOFj.js             1.45 kB │ gzip:   0.84 kB
+ℹ ../.nuxt/dist/client/_nuxt/CzPyQyv2.js             1.46 kB │ gzip:   0.82 kB
+ℹ ../.nuxt/dist/client/_nuxt/B5kkcnyl.js             1.66 kB │ gzip:   0.72 kB
+ℹ ../.nuxt/dist/client/_nuxt/JbBNU3O3.js             1.76 kB │ gzip:   0.81 kB
+ℹ ../.nuxt/dist/client/_nuxt/C4uSPkQh.js             1.87 kB │ gzip:   0.99 kB
+ℹ ../.nuxt/dist/client/_nuxt/CcL4OHST.js             2.07 kB │ gzip:   0.88 kB
+ℹ ../.nuxt/dist/client/_nuxt/DMy_Y5RH.js             2.09 kB │ gzip:   1.00 kB
+ℹ ../.nuxt/dist/client/_nuxt/BVVFH0uN.js             2.27 kB │ gzip:   1.20 kB
+ℹ ../.nuxt/dist/client/_nuxt/CsgE2ZSq.js             2.50 kB │ gzip:   0.99 kB
+ℹ ../.nuxt/dist/client/_nuxt/ISOk4eBT.js             2.53 kB │ gzip:   1.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/DvCjGlFb.js             2.62 kB │ gzip:   1.33 kB
+ℹ ../.nuxt/dist/client/_nuxt/CWz99rWY.js             2.87 kB │ gzip:   1.53 kB
+ℹ ../.nuxt/dist/client/_nuxt/C1rZqVLQ.js             3.05 kB │ gzip:   1.50 kB
+ℹ ../.nuxt/dist/client/_nuxt/BLdx3cs8.js             3.23 kB │ gzip:   1.59 kB
+ℹ ../.nuxt/dist/client/_nuxt/CveoDVi8.js             3.35 kB │ gzip:   1.29 kB
+ℹ ../.nuxt/dist/client/_nuxt/ZwTS0AMV.js             3.40 kB │ gzip:   1.82 kB
+ℹ ../.nuxt/dist/client/_nuxt/Bu8K29re.js             3.53 kB │ gzip:   1.59 kB
+ℹ ../.nuxt/dist/client/_nuxt/xCG8C1U3.js             3.59 kB │ gzip:   2.09 kB
+ℹ ../.nuxt/dist/client/_nuxt/DnrKM51L.js             3.78 kB │ gzip:   1.60 kB
+ℹ ../.nuxt/dist/client/_nuxt/HlMtiU4A.js             3.98 kB │ gzip:   1.70 kB
+ℹ ../.nuxt/dist/client/_nuxt/CL6QsOU-.js             4.29 kB │ gzip:   1.87 kB
+ℹ ../.nuxt/dist/client/_nuxt/B9ehL6FY.js             4.96 kB │ gzip:   2.38 kB
+ℹ ../.nuxt/dist/client/_nuxt/CFjjeNt7.js             4.98 kB │ gzip:   2.36 kB
+ℹ ../.nuxt/dist/client/_nuxt/ZZTaUwSY.js             5.04 kB │ gzip:   2.55 kB
+ℹ ../.nuxt/dist/client/_nuxt/D1LSS1CM.js             5.23 kB │ gzip:   2.32 kB
+ℹ ../.nuxt/dist/client/_nuxt/GzyQgSK5.js             5.30 kB │ gzip:   2.59 kB
+ℹ ../.nuxt/dist/client/_nuxt/CmzBRQQD.js             5.46 kB │ gzip:   3.09 kB
+ℹ ../.nuxt/dist/client/_nuxt/B90fAJk0.js             5.48 kB │ gzip:   2.47 kB
+ℹ ../.nuxt/dist/client/_nuxt/1yHGU_1p.js             5.53 kB │ gzip:   3.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/BR4D2Zx6.js             5.65 kB │ gzip:   2.71 kB
+ℹ ../.nuxt/dist/client/_nuxt/Bc6Yfost.js             5.76 kB │ gzip:   3.10 kB
+ℹ ../.nuxt/dist/client/_nuxt/CyCE4o3_.js             6.08 kB │ gzip:   1.70 kB
+ℹ ../.nuxt/dist/client/_nuxt/oe9GJxIu.js             6.12 kB │ gzip:   2.26 kB
+ℹ ../.nuxt/dist/client/_nuxt/BgJQNEO6.js             6.21 kB │ gzip:   2.92 kB
+ℹ ../.nuxt/dist/client/_nuxt/DJwrL0S6.js             6.37 kB │ gzip:   2.46 kB
+ℹ ../.nuxt/dist/client/_nuxt/vuIClsZ1.js             6.53 kB │ gzip:   2.97 kB
+ℹ ../.nuxt/dist/client/_nuxt/adoGQVi3.js             6.68 kB │ gzip:   2.64 kB
+ℹ ../.nuxt/dist/client/_nuxt/CA1QjXbN.js             6.93 kB │ gzip:   3.32 kB
+ℹ ../.nuxt/dist/client/_nuxt/CWb21wtB.js             7.06 kB │ gzip:   2.66 kB
+ℹ ../.nuxt/dist/client/_nuxt/DRMuN5td.js             7.30 kB │ gzip:   3.08 kB
+ℹ ../.nuxt/dist/client/_nuxt/BtPgNe9n.js             7.63 kB │ gzip:   3.35 kB
+ℹ ../.nuxt/dist/client/_nuxt/CwwxO_Nm.js             7.79 kB │ gzip:   3.60 kB
+ℹ ../.nuxt/dist/client/_nuxt/Dk147Ytt.js             8.11 kB │ gzip:   3.15 kB
+ℹ ../.nuxt/dist/client/_nuxt/CQGz_jjA.js             8.15 kB │ gzip:   3.82 kB
+ℹ ../.nuxt/dist/client/_nuxt/C-dNbcrE.js             8.19 kB │ gzip:   4.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/CPrrdMTV.js             8.21 kB │ gzip:   3.90 kB
+ℹ ../.nuxt/dist/client/_nuxt/CTP4Uq7L.js             8.77 kB │ gzip:   3.55 kB
+ℹ ../.nuxt/dist/client/_nuxt/D9_FSK67.js             9.19 kB │ gzip:   4.35 kB
+ℹ ../.nuxt/dist/client/_nuxt/B6_48m5Z.js             9.53 kB │ gzip:   4.56 kB
+ℹ ../.nuxt/dist/client/_nuxt/B8g-9Vj-.js             9.62 kB │ gzip:   3.30 kB
+ℹ ../.nuxt/dist/client/_nuxt/BJRphlOX.js             9.82 kB │ gzip:   4.15 kB
+ℹ ../.nuxt/dist/client/_nuxt/DKAV8Mta.js            10.04 kB │ gzip:   4.93 kB
+ℹ ../.nuxt/dist/client/_nuxt/BCVXJTF-.js            10.18 kB │ gzip:   5.09 kB
+ℹ ../.nuxt/dist/client/_nuxt/DlBbP6QA.js            10.21 kB │ gzip:   3.80 kB
+ℹ ../.nuxt/dist/client/_nuxt/C8S70apP.js            10.23 kB │ gzip:   3.92 kB
+ℹ ../.nuxt/dist/client/_nuxt/DXMZ7jMB.js            10.34 kB │ gzip:   4.90 kB
+ℹ ../.nuxt/dist/client/_nuxt/C4rxP8qE.js            10.44 kB │ gzip:   5.23 kB
+ℹ ../.nuxt/dist/client/_nuxt/DZyWDsec.js            10.73 kB │ gzip:   4.94 kB
+ℹ ../.nuxt/dist/client/_nuxt/BPxJ4GVn.js            10.73 kB │ gzip:   5.66 kB
+ℹ ../.nuxt/dist/client/_nuxt/xnrcL2WE.js            10.78 kB │ gzip:   5.21 kB
+ℹ ../.nuxt/dist/client/_nuxt/DTn4l8XZ.js            10.80 kB │ gzip:   3.81 kB
+ℹ ../.nuxt/dist/client/_nuxt/B1g6-kxk.js            10.91 kB │ gzip:   4.74 kB
+ℹ ../.nuxt/dist/client/_nuxt/DQDehNNU.js            11.00 kB │ gzip:   4.58 kB
+ℹ ../.nuxt/dist/client/_nuxt/Bn0Jzane.js            11.26 kB │ gzip:   4.58 kB
+ℹ ../.nuxt/dist/client/_nuxt/uOCNxg33.js            11.45 kB │ gzip:   5.38 kB
+ℹ ../.nuxt/dist/client/_nuxt/_FmKJxuG.js            11.96 kB │ gzip:   4.65 kB
+ℹ ../.nuxt/dist/client/_nuxt/DS3VPbxZ.js            12.52 kB │ gzip:   5.07 kB
+ℹ ../.nuxt/dist/client/_nuxt/BSFVUoVp.js            13.63 kB │ gzip:   5.79 kB
+ℹ ../.nuxt/dist/client/_nuxt/P-YQyt5U.js            13.72 kB │ gzip:   6.36 kB
+ℹ ../.nuxt/dist/client/_nuxt/DZ97_XMN.js            14.63 kB │ gzip:   6.00 kB
+ℹ ../.nuxt/dist/client/_nuxt/Dhw2Qrn1.js            14.76 kB │ gzip:   5.80 kB
+ℹ ../.nuxt/dist/client/_nuxt/Ct7bfS8j.js            14.84 kB │ gzip:   6.51 kB
+ℹ ../.nuxt/dist/client/_nuxt/D_Yixovr.js            14.90 kB │ gzip:   6.61 kB
+ℹ ../.nuxt/dist/client/_nuxt/B1pXq8X2.js            15.18 kB │ gzip:   6.50 kB
+ℹ ../.nuxt/dist/client/_nuxt/Cx3Kv8c-.js            15.56 kB │ gzip:   5.19 kB
+ℹ ../.nuxt/dist/client/_nuxt/CCrwgESk.js            15.70 kB │ gzip:   6.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/5dcvrcnc.js            16.14 kB │ gzip:   6.58 kB
+ℹ ../.nuxt/dist/client/_nuxt/B7T0cY4k.js            16.29 kB │ gzip:   6.97 kB
+ℹ ../.nuxt/dist/client/_nuxt/CTu1Jwuw.js            16.60 kB │ gzip:   6.74 kB
+ℹ ../.nuxt/dist/client/_nuxt/BOLFLfni.js            16.63 kB │ gzip:   7.13 kB
+ℹ ../.nuxt/dist/client/_nuxt/D7jzk3A7.js            16.66 kB │ gzip:   6.57 kB
+ℹ ../.nuxt/dist/client/_nuxt/Cs4VBOTk.js            18.93 kB │ gzip:   8.76 kB
+ℹ ../.nuxt/dist/client/_nuxt/C6abBSZJ.js            19.59 kB │ gzip:   7.89 kB
+ℹ ../.nuxt/dist/client/_nuxt/DMGNhXPZ.js            19.95 kB │ gzip:   8.08 kB
+ℹ ../.nuxt/dist/client/_nuxt/mVXsDyOY.js            20.00 kB │ gzip:   6.66 kB
+ℹ ../.nuxt/dist/client/_nuxt/BpSEBjKG.js            20.59 kB │ gzip:   8.58 kB
+ℹ ../.nuxt/dist/client/_nuxt/BoePyVGn.js            20.67 kB │ gzip:   7.38 kB
+ℹ ../.nuxt/dist/client/_nuxt/sjYY9HIp.js            20.94 kB │ gzip:   6.95 kB
+ℹ ../.nuxt/dist/client/_nuxt/CfY0vBUT.js            21.61 kB │ gzip:  10.27 kB
+ℹ ../.nuxt/dist/client/_nuxt/B7HA0d5F.js            21.93 kB │ gzip:   9.04 kB
+ℹ ../.nuxt/dist/client/_nuxt/CyEzElxX.js            22.21 kB │ gzip:   7.80 kB
+ℹ ../.nuxt/dist/client/_nuxt/CZmGOHm2.js            22.61 kB │ gzip:   9.36 kB
+ℹ ../.nuxt/dist/client/_nuxt/zR68a-rf.js            24.09 kB │ gzip:  10.18 kB
+ℹ ../.nuxt/dist/client/_nuxt/BNng9R0j.js            24.28 kB │ gzip:   9.26 kB
+ℹ ../.nuxt/dist/client/_nuxt/aVCPjZ-B.js            24.84 kB │ gzip:   8.41 kB
+ℹ ../.nuxt/dist/client/_nuxt/WDQsTfNC.js            25.52 kB │ gzip:   9.96 kB
+ℹ ../.nuxt/dist/client/_nuxt/C8quRk6Z.js            25.57 kB │ gzip:  11.22 kB
+ℹ ../.nuxt/dist/client/_nuxt/BnOLoON9.js            26.59 kB │ gzip:   9.88 kB
+ℹ ../.nuxt/dist/client/_nuxt/BSXvYSqa.js            26.60 kB │ gzip:   9.55 kB
+ℹ ../.nuxt/dist/client/_nuxt/BGbQGMFM.js            27.29 kB │ gzip:  10.50 kB
+ℹ ../.nuxt/dist/client/_nuxt/BhUp3cfm.js            28.15 kB │ gzip:  11.41 kB
+ℹ ../.nuxt/dist/client/_nuxt/DBluRy4g.js            29.53 kB │ gzip:  12.39 kB
+ℹ ../.nuxt/dist/client/_nuxt/BD-nrqcy.js            30.09 kB │ gzip:  12.69 kB
+ℹ ../.nuxt/dist/client/_nuxt/CLIabuJX.js            31.45 kB │ gzip:  11.70 kB
+ℹ ../.nuxt/dist/client/_nuxt/6lUUwHvA.js            32.16 kB │ gzip:   9.84 kB
+ℹ ../.nuxt/dist/client/_nuxt/0iI6v8-l.js            32.53 kB │ gzip:  11.91 kB
+ℹ ../.nuxt/dist/client/_nuxt/Byb5dbwB.js            32.57 kB │ gzip:  12.76 kB
+ℹ ../.nuxt/dist/client/_nuxt/DH2veML-.js            34.80 kB │ gzip:  13.37 kB
+ℹ ../.nuxt/dist/client/_nuxt/hW8WmtrR.js            37.24 kB │ gzip:  13.61 kB
+ℹ ../.nuxt/dist/client/_nuxt/DWMHH1Vz.js            37.74 kB │ gzip:  16.28 kB
+ℹ ../.nuxt/dist/client/_nuxt/C9erRict.js            39.04 kB │ gzip:  15.45 kB
+ℹ ../.nuxt/dist/client/_nuxt/p7z-bL1w.js            40.23 kB │ gzip:  16.57 kB
+ℹ ../.nuxt/dist/client/_nuxt/CdgeJgsW.js            41.32 kB │ gzip:  13.87 kB
+ℹ ../.nuxt/dist/client/_nuxt/D3LXkLSG.js            44.26 kB │ gzip:  12.19 kB
+ℹ ../.nuxt/dist/client/_nuxt/B0trdg2N.js            46.53 kB │ gzip:  16.88 kB
+ℹ ../.nuxt/dist/client/_nuxt/gZRshn5n.js            48.19 kB │ gzip:  13.56 kB
+ℹ ../.nuxt/dist/client/_nuxt/BacRWydN.js            49.30 kB │ gzip:  17.98 kB
+ℹ ../.nuxt/dist/client/_nuxt/DsPz_k81.js            52.13 kB │ gzip:  18.07 kB
+ℹ ../.nuxt/dist/client/_nuxt/dyULphWu.js            53.02 kB │ gzip:  16.89 kB
+ℹ ../.nuxt/dist/client/_nuxt/K0loghp0.js            59.49 kB │ gzip:  21.96 kB
+ℹ ../.nuxt/dist/client/_nuxt/D1QGFKCx.js            65.43 kB │ gzip:  24.15 kB
+ℹ ../.nuxt/dist/client/_nuxt/BKLRXL0N.js            74.84 kB │ gzip:  27.36 kB
+ℹ ../.nuxt/dist/client/_nuxt/B9u4fKbO.js            76.20 kB │ gzip:  26.01 kB
+ℹ ../.nuxt/dist/client/_nuxt/ByLVdLcN.js            80.43 kB │ gzip:  30.22 kB
+ℹ ../.nuxt/dist/client/_nuxt/CpLmgdvz.js           108.39 kB │ gzip:  34.77 kB
+ℹ ../.nuxt/dist/client/_nuxt/DD69Kqa6.js           181.77 kB │ gzip:  59.29 kB
+ℹ ../.nuxt/dist/client/_nuxt/Bl1pMWc3.js           335.34 kB │ gzip: 117.31 kB
+ℹ ✓ built in 10.90s
+✔ Client built in 10905ms
+ℹ Building server...
+ℹ vite v6.4.3 building SSR bundle for production...
+ℹ transforming...
+
+ WARN  [vite:css][postcss] Gradient has outdated direction syntax. New syntax is like closest-side at 0 0 instead of 0 0, closest-side.
+
+
+
+ WARN  [vite:css][postcss] Gradient has outdated direction syntax. New syntax is like closest-side at 0 0 instead of 0 0, closest-side.
+ (x2)
+
+ℹ ✓ 1020 modules transformed.
+ℹ rendering chunks...
+ℹ ✓ built in 10.51s
+✔ Server built in 10515ms
+[nitro] ✔ Generated public .output/public
+Duplicated imports "monitorPrefixPattern", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "LATEST_SAMPLE_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "DAILY_SELECT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "dailySelectParams", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "buildDailySelectSql", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "DAILY_UPSERT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "SAMPLE_INSERT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/nearby-store.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/rank-store.ts" is used
+Duplicated imports "intelProviderBases", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "enforceProjectRateLimit", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "authenticateProject", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "parseProjectKeys", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "hashApiKey", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "resetIntelGuard", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "INTEL_RATE_WINDOW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "INTEL_RATE_LIMIT_DEFAULT", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "WallStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/types/wall.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/wall-store.ts" is used
+Duplicated imports "SiteFeedbackAdminItem", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/types/site-feedback.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/site-feedback-store.ts" is used
+Duplicated imports "familyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/ip.ts" is used
+Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/rank-store.ts" is used
+Duplicated imports "RANK_K_ANONYMITY_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/nearby-store.ts" is used
+Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+Duplicated imports "normalizeCloudflarePreferredSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "cloudflarePreferredUnavailable", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "buildCloudflarePreferredPayload", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CloudflarePreferredValidationError", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_SOURCE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_SCHEMA_VERSION", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_MAX_FUTURE_SKEW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_GROUP_KEYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_FRESHNESS_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_ZH", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_EN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_CACHE_TTL_SECONDS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+[nitro] ℹ Building Nuxt Nitro server (preset: node-server, compatibility date: 2025-05-15)
+Duplicated imports "monitorPrefixPattern", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "LATEST_SAMPLE_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "DAILY_SELECT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "dailySelectParams", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "buildDailySelectSql", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "DAILY_UPSERT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "SAMPLE_INSERT_SQL", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-sql.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/service-status-store.ts" is used
+Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/nearby-store.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/rank-store.ts" is used
+Duplicated imports "intelProviderBases", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "enforceProjectRateLimit", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "authenticateProject", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "parseProjectKeys", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "hashApiKey", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "resetIntelGuard", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "INTEL_RATE_WINDOW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "INTEL_RATE_LIMIT_DEFAULT", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard-core.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/guard.ts" is used
+Duplicated imports "WallStatus", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/types/wall.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/wall-store.ts" is used
+Duplicated imports "SiteFeedbackAdminItem", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/types/site-feedback.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/site-feedback-store.ts" is used
+Duplicated imports "familyOf", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/webrtc-classify.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/ip.ts" is used
+Duplicated imports "maskIp", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/rank-store.ts" is used
+Duplicated imports "RANK_K_ANONYMITY_MIN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/ranking.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/server/utils/nearby-store.ts" is used
+Duplicated imports "Verdict", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/outbound-catalog.ts" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/verdict.ts" is used
+Duplicated imports "normalizeCloudflarePreferredSnapshot", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "cloudflarePreferredUnavailable", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "buildCloudflarePreferredPayload", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CloudflarePreferredValidationError", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_SOURCE", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_SCHEMA_VERSION", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_MAX_FUTURE_SKEW_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_GROUP_KEYS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_FRESHNESS_MS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_ZH", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_DISCLAIMER_EN", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+Duplicated imports "CLOUDFLARE_PREFERRED_CACHE_TTL_SECONDS", the one from "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.mjs" has been ignored and "/home/ubuntu/IPScopes-builds/snapshots/20261213T070754608Z-wbs-pg-029-card-language-20261213-3552ceb624d2/src/shared/utils/cloudflare-preferred.ts" is used
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:199:33) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:199:39) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:199:47) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:199:55) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:199:85) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:217:33) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:217:39) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:217:47) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:217:55) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:217:92) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:244:16) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:244:30) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:246:23) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:246:30) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:247:23) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:247:30) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:248:23) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:248:29) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:249:21) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:252:14) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:252:29) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:252:35) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:252:43) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:260:15) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:294:29) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:295:55) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/ip.ts: [esbuild] (server/utils/ip.ts:297:17) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/visitor-ip.ts: [esbuild] (server/utils/visitor-ip.ts:60:47) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/visitor-ip.ts: [esbuild] (server/utils/visitor-ip.ts:60:76) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/visitor-ip.ts: [esbuild] (server/utils/visitor-ip.ts:76:30) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/visitor-ip.ts: [esbuild] (server/utils/visitor-ip.ts:76:37) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/visitor-ip.ts: [esbuild] (server/utils/visitor-ip.ts:76:61) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:176:16) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:176:22) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:176:30) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:177:15) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:185:14) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:188:20) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:200:12) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:203:18) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:219:27) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:220:14) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:220:36) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:220:45) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:221:19) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:224:21) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/utils/geoip-store.ts: [esbuild] (server/utils/geoip-store.ts:225:18) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/services/intelligence/asn-normalize.ts: [esbuild] (server/services/intelligence/asn-normalize.ts:336:15) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/services/intelligence/asn-normalize.ts: [esbuild] (server/services/intelligence/asn-normalize.ts:337:32) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/services/intelligence/asn-normalize.ts: [esbuild] (server/services/intelligence/asn-normalize.ts:338:15) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/services/intelligence/asn-normalize.ts: [esbuild] (server/services/intelligence/asn-normalize.ts:341:27) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] server/services/intelligence/asn-normalize.ts: [esbuild] (server/services/intelligence/asn-normalize.ts:341:49) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:2:23) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:65:33) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:65:39) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:65:47) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:65:53) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:65:77) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:67:26) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:67:52) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:68:16) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[plugin esbuild] .nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js: [esbuild] (.nuxt/dist/server/_nuxt/ip-calc-CQKZaJdj.js:108:70) Big integer literals are not available in the configured target environment ("es2019") and may crash at run-time
+[nitro] ✔ Nuxt Nitro server built
+  ├─ .output/server/chunks/_/admin-api.mjs (10.7 kB) (3.03 kB gzip)
+  ├─ .output/server/chunks/_/admin-api.mjs.map (10.7 kB) (2.15 kB gzip)
+  ├─ .output/server/chunks/_/admin-content-parse.mjs (3.12 kB) (1.28 kB gzip)
+  ├─ .output/server/chunks/_/admin-content-parse.mjs.map (2.99 kB) (771 B gzip)
+  ├─ .output/server/chunks/_/admin-content-store.mjs (13.7 kB) (3.08 kB gzip)
+  ├─ .output/server/chunks/_/admin-content-store.mjs.map (13.1 kB) (2.15 kB gzip)
+  ├─ .output/server/chunks/_/api.mjs (3.52 kB) (1.22 kB gzip)
+  ├─ .output/server/chunks/_/api.mjs.map (3.24 kB) (716 B gzip)
+  ├─ .output/server/chunks/_/asn-normalize.mjs (30.2 kB) (7.86 kB gzip)
+  ├─ .output/server/chunks/_/asn-normalize.mjs.map (40.1 kB) (7.29 kB gzip)
+  ├─ .output/server/chunks/_/asn-rdap.mjs (1.86 kB) (656 B gzip)
+  ├─ .output/server/chunks/_/asn-rdap.mjs.map (2.05 kB) (629 B gzip)
+  ├─ .output/server/chunks/_/assembler.mjs (1.42 kB) (626 B gzip)
+  ├─ .output/server/chunks/_/assembler.mjs.map (1.81 kB) (432 B gzip)
+  ├─ .output/server/chunks/_/attribution-store.mjs (8.88 kB) (2.08 kB gzip)
+  ├─ .output/server/chunks/_/attribution-store.mjs.map (7.63 kB) (1.44 kB gzip)
+  ├─ .output/server/chunks/_/cache.mjs (1.08 kB) (447 B gzip)
+  ├─ .output/server/chunks/_/cache.mjs.map (1.4 kB) (472 B gzip)
+  ├─ .output/server/chunks/_/card-intel.mjs (9.72 kB) (3.34 kB gzip)
+  ├─ .output/server/chunks/_/card-intel.mjs.map (8.45 kB) (2.02 kB gzip)
+  ├─ .output/server/chunks/_/card.mjs (21.6 kB) (6.21 kB gzip)
+  ├─ .output/server/chunks/_/card.mjs.map (23.7 kB) (2.14 kB gzip)
+  ├─ .output/server/chunks/_/cloudflare-check.mjs (5.09 kB) (1.76 kB gzip)
+  ├─ .output/server/chunks/_/cloudflare-check.mjs.map (4.37 kB) (1.08 kB gzip)
+  ├─ .output/server/chunks/_/country-meta.mjs (10.5 kB) (3.81 kB gzip)
+  ├─ .output/server/chunks/_/country-meta.mjs.map (9.03 kB) (1.06 kB gzip)
+  ├─ .output/server/chunks/_/data-source-registry.mjs (71.5 kB) (14.6 kB gzip)
+  ├─ .output/server/chunks/_/data-source-registry.mjs.map (62.1 kB) (8.19 kB gzip)
+  ├─ .output/server/chunks/_/dnsbl.mjs (15.1 kB) (4.72 kB gzip)
+  ├─ .output/server/chunks/_/dnsbl.mjs.map (16.8 kB) (2.32 kB gzip)
+  ├─ .output/server/chunks/_/doh.mjs (1.58 kB) (816 B gzip)
+  ├─ .output/server/chunks/_/doh.mjs.map (1.55 kB) (584 B gzip)
+  ├─ .output/server/chunks/_/entity-store.mjs (13 kB) (3.96 kB gzip)
+  ├─ .output/server/chunks/_/entity-store.mjs.map (13.4 kB) (2.96 kB gzip)
+  ├─ .output/server/chunks/_/envelope.mjs (2.21 kB) (789 B gzip)
+  ├─ .output/server/chunks/_/envelope.mjs.map (2.51 kB) (751 B gzip)
+  ├─ .output/server/chunks/_/error-500.mjs (4.88 kB) (2.06 kB gzip)
+  ├─ .output/server/chunks/_/error-500.mjs.map (199 B) (163 B gzip)
+  ├─ .output/server/chunks/_/evidence-store.mjs (5.28 kB) (1.93 kB gzip)
+  ├─ .output/server/chunks/_/evidence-store.mjs.map (4.82 kB) (1.29 kB gzip)
+  ├─ .output/server/chunks/_/geo-api.mjs (57.9 kB) (12.5 kB gzip)
+  ├─ .output/server/chunks/_/geo-api.mjs.map (47 kB) (5.54 kB gzip)
+  ├─ .output/server/chunks/_/geoip-store.mjs (13.5 kB) (3.76 kB gzip)
+  ├─ .output/server/chunks/_/geoip-store.mjs.map (14.8 kB) (3.27 kB gzip)
+  ├─ .output/server/chunks/_/globalping.mjs (14.8 kB) (3.51 kB gzip)
+  ├─ .output/server/chunks/_/globalping.mjs.map (16.3 kB) (3.29 kB gzip)
+  ├─ .output/server/chunks/_/guard.mjs (6.63 kB) (1.98 kB gzip)
+  ├─ .output/server/chunks/_/guard.mjs.map (7.38 kB) (1.47 kB gzip)
+  ├─ .output/server/chunks/_/hackertarget.mjs (1.07 kB) (547 B gzip)
+  ├─ .output/server/chunks/_/hackertarget.mjs.map (978 B) (425 B gzip)
+  ├─ .output/server/chunks/_/history-cursor.mjs (955 B) (464 B gzip)
+  ├─ .output/server/chunks/_/history-cursor.mjs.map (1.24 kB) (472 B gzip)
+  ├─ .output/server/chunks/_/history-time.mjs (322 B) (235 B gzip)
+  ├─ .output/server/chunks/_/history-time.mjs.map (393 B) (239 B gzip)
+  ├─ .output/server/chunks/_/intel-builder.mjs (73.3 kB) (15.9 kB gzip)
+  ├─ .output/server/chunks/_/intel-builder.mjs.map (73.1 kB) (11.8 kB gzip)
+  ├─ .output/server/chunks/_/intel-contract.mjs (1.93 kB) (831 B gzip)
+  ├─ .output/server/chunks/_/intel-contract.mjs.map (1.29 kB) (432 B gzip)
+  ├─ .output/server/chunks/_/internetdb.mjs (123 B) (118 B gzip)
+  ├─ .output/server/chunks/_/internetdb.mjs.map (140 B) (131 B gzip)
+  ├─ .output/server/chunks/_/ip-category.mjs (546 B) (333 B gzip)
+  ├─ .output/server/chunks/_/ip-category.mjs.map (650 B) (311 B gzip)
+  ├─ .output/server/chunks/_/ip-network.mjs (64.6 kB) (13.5 kB gzip)
+  ├─ .output/server/chunks/_/ip-network.mjs.map (68.3 kB) (9.61 kB gzip)
+  ├─ .output/server/chunks/_/ip-normalize.mjs (25.3 kB) (6.44 kB gzip)
+  ├─ .output/server/chunks/_/ip-normalize.mjs.map (29.8 kB) (5.59 kB gzip)
+  ├─ .output/server/chunks/_/ip.mjs (9.54 kB) (2.59 kB gzip)
+  ├─ .output/server/chunks/_/ip.mjs.map (12.5 kB) (2.6 kB gzip)
+  ├─ .output/server/chunks/_/ipf.mjs (743 B) (387 B gzip)
+  ├─ .output/server/chunks/_/ipf.mjs.map (742 B) (261 B gzip)
+  ├─ .output/server/chunks/_/ipquery.mjs (1.98 kB) (825 B gzip)
+  ├─ .output/server/chunks/_/ipquery.mjs.map (2.24 kB) (481 B gzip)
+  ├─ .output/server/chunks/_/latency-meta.mjs (3.29 kB) (1.13 kB gzip)
+  ├─ .output/server/chunks/_/latency-meta.mjs.map (2.9 kB) (643 B gzip)
+  ├─ .output/server/chunks/_/location-history.mjs (1.11 kB) (539 B gzip)
+  ├─ .output/server/chunks/_/location-history.mjs.map (1.35 kB) (415 B gzip)
+  ├─ .output/server/chunks/_/map-view.mjs (490 B) (252 B gzip)
+  ├─ .output/server/chunks/_/map-view.mjs.map (524 B) (261 B gzip)
+  ├─ .output/server/chunks/_/nearby-egress.mjs (2.22 kB) (802 B gzip)
+  ├─ .output/server/chunks/_/nearby-egress.mjs.map (2.6 kB) (712 B gzip)
+  ├─ .output/server/chunks/_/nearby-store.mjs (18.6 kB) (5.06 kB gzip)
+  ├─ .output/server/chunks/_/nearby-store.mjs.map (17.4 kB) (2.34 kB gzip)
+  ├─ .output/server/chunks/_/network-check.mjs (20.8 kB) (5.68 kB gzip)
+  ├─ .output/server/chunks/_/network-check.mjs.map (20.3 kB) (3.52 kB gzip)
+  ├─ .output/server/chunks/_/normalize.mjs (3.25 kB) (1.19 kB gzip)
+  ├─ .output/server/chunks/_/normalize.mjs.map (4.37 kB) (1.17 kB gzip)
+  ├─ .output/server/chunks/_/platform-profiles.mjs (9.28 kB) (2.61 kB gzip)
+  ├─ .output/server/chunks/_/platform-profiles.mjs.map (5.44 kB) (837 B gzip)
+  ├─ .output/server/chunks/_/platform-risk.mjs (18.2 kB) (4.88 kB gzip)
+  ├─ .output/server/chunks/_/platform-risk.mjs.map (16 kB) (3.01 kB gzip)
+  ├─ .output/server/chunks/_/prefix-store.mjs (8.88 kB) (2.26 kB gzip)
+  ├─ .output/server/chunks/_/prefix-store.mjs.map (8.7 kB) (1.9 kB gzip)
+  ├─ .output/server/chunks/_/presence-store.mjs (6.44 kB) (2.13 kB gzip)
+  ├─ .output/server/chunks/_/presence-store.mjs.map (5.44 kB) (977 B gzip)
+  ├─ .output/server/chunks/_/provenance.mjs (4.82 kB) (1.6 kB gzip)
+  ├─ .output/server/chunks/_/provenance.mjs.map (6.19 kB) (1.54 kB gzip)
+  ├─ .output/server/chunks/_/public-query-challenge.mjs (4.07 kB) (1.5 kB gzip)
+  ├─ .output/server/chunks/_/public-query-challenge.mjs.map (3.87 kB) (719 B gzip)
+  ├─ .output/server/chunks/_/purity.mjs (2.09 kB) (955 B gzip)
+  ├─ .output/server/chunks/_/purity.mjs.map (2 kB) (666 B gzip)
+  ├─ .output/server/chunks/_/qqwry.mjs (10.7 kB) (3.16 kB gzip)
+  ├─ .output/server/chunks/_/qqwry.mjs.map (12.5 kB) (2.82 kB gzip)
+  ├─ .output/server/chunks/_/quality.mjs (6.47 kB) (1.96 kB gzip)
+  ├─ .output/server/chunks/_/quality.mjs.map (7.72 kB) (1.17 kB gzip)
+  ├─ .output/server/chunks/_/radar.mjs (19.6 kB) (4.48 kB gzip)
+  ├─ .output/server/chunks/_/radar.mjs.map (24.1 kB) (3.63 kB gzip)
+  ├─ .output/server/chunks/_/rank-store.mjs (4.32 kB) (1.66 kB gzip)
+  ├─ .output/server/chunks/_/rank-store.mjs.map (4.61 kB) (831 B gzip)
+  ├─ .output/server/chunks/_/ranking.mjs (5.54 kB) (1.91 kB gzip)
+  ├─ .output/server/chunks/_/ranking.mjs.map (6.78 kB) (1.68 kB gzip)
+  ├─ .output/server/chunks/_/rdap.mjs (8.03 kB) (2.37 kB gzip)
+  ├─ .output/server/chunks/_/rdap.mjs.map (8.56 kB) (2.06 kB gzip)
+  ├─ .output/server/chunks/_/recognizer.mjs (2.74 kB) (973 B gzip)
+  ├─ .output/server/chunks/_/recognizer.mjs.map (3.65 kB) (902 B gzip)
+  ├─ .output/server/chunks/_/reverse-dns-store.mjs (4.01 kB) (1.49 kB gzip)
+  ├─ .output/server/chunks/_/reverse-dns-store.mjs.map (3.88 kB) (1.15 kB gzip)
+  ├─ .output/server/chunks/_/ripestat.mjs (4.12 kB) (1.28 kB gzip)
+  ├─ .output/server/chunks/_/ripestat.mjs.map (4.01 kB) (1.05 kB gzip)
+  ├─ .output/server/chunks/_/risk-checks.mjs (21.8 kB) (5.33 kB gzip)
+  ├─ .output/server/chunks/_/risk-checks.mjs.map (9.55 kB) (1.19 kB gzip)
+  ├─ .output/server/chunks/_/risk-feedback-store.mjs (14.1 kB) (4.48 kB gzip)
+  ├─ .output/server/chunks/_/risk-feedback-store.mjs.map (12.8 kB) (1.96 kB gzip)
+  ├─ .output/server/chunks/_/risk-verdict.mjs (28.1 kB) (6.94 kB gzip)
+  ├─ .output/server/chunks/_/risk-verdict.mjs.map (30 kB) (5.78 kB gzip)
+  ├─ .output/server/chunks/_/rpki-store.mjs (5.91 kB) (1.83 kB gzip)
+  ├─ .output/server/chunks/_/rpki-store.mjs.map (6.15 kB) (1.51 kB gzip)
+  ├─ .output/server/chunks/_/score-evidence.mjs (3.12 kB) (980 B gzip)
+  ├─ .output/server/chunks/_/score-evidence.mjs.map (3.24 kB) (930 B gzip)
+  ├─ .output/server/chunks/_/segment24-priority.mjs (728 B) (334 B gzip)
+  ├─ .output/server/chunks/_/segment24-priority.mjs.map (772 B) (359 B gzip)
+  ├─ .output/server/chunks/_/selfprobe.mjs (3.57 kB) (1.3 kB gzip)
+  ├─ .output/server/chunks/_/selfprobe.mjs.map (4.13 kB) (1.02 kB gzip)
+  ├─ .output/server/chunks/_/service-status-center.mjs (4.28 kB) (1.65 kB gzip)
+  ├─ .output/server/chunks/_/service-status-center.mjs.map (4.58 kB) (1.35 kB gzip)
+  ├─ .output/server/chunks/_/service-status-range.mjs (3.17 kB) (1.15 kB gzip)
+  ├─ .output/server/chunks/_/service-status-range.mjs.map (3.48 kB) (702 B gzip)
+  ├─ .output/server/chunks/_/service-status-store.mjs (6.76 kB) (2.06 kB gzip)
+  ├─ .output/server/chunks/_/service-status-store.mjs.map (6.14 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/_/service-status.mjs (5.44 kB) (1.79 kB gzip)
+  ├─ .output/server/chunks/_/service-status.mjs.map (6.31 kB) (1.51 kB gzip)
+  ├─ .output/server/chunks/_/site-feedback-store.mjs (10.1 kB) (3.02 kB gzip)
+  ├─ .output/server/chunks/_/site-feedback-store.mjs.map (9.47 kB) (1.48 kB gzip)
+  ├─ .output/server/chunks/_/site-feedback.mjs (236 B) (177 B gzip)
+  ├─ .output/server/chunks/_/site-feedback.mjs.map (229 B) (167 B gzip)
+  ├─ .output/server/chunks/_/site.mjs (352 B) (240 B gzip)
+  ├─ .output/server/chunks/_/site.mjs.map (441 B) (248 B gzip)
+  ├─ .output/server/chunks/_/ssrf-guard.mjs (2.08 kB) (879 B gzip)
+  ├─ .output/server/chunks/_/ssrf-guard.mjs.map (2.55 kB) (790 B gzip)
+  ├─ .output/server/chunks/_/static-cdn.mjs (937 B) (322 B gzip)
+  ├─ .output/server/chunks/_/static-cdn.mjs.map (625 B) (225 B gzip)
+  ├─ .output/server/chunks/_/timezone.mjs (2.03 kB) (839 B gzip)
+  ├─ .output/server/chunks/_/timezone.mjs.map (2.45 kB) (660 B gzip)
+  ├─ .output/server/chunks/_/tor-readonly-shadow.mjs (1.22 kB) (589 B gzip)
+  ├─ .output/server/chunks/_/tor-readonly-shadow.mjs.map (910 B) (415 B gzip)
+  ├─ .output/server/chunks/_/types.mjs (2.71 kB) (692 B gzip)
+  ├─ .output/server/chunks/_/types.mjs.map (3.63 kB) (708 B gzip)
+  ├─ .output/server/chunks/_/verdict.mjs (17.1 kB) (5.08 kB gzip)
+  ├─ .output/server/chunks/_/verdict.mjs.map (15 kB) (3.04 kB gzip)
+  ├─ .output/server/chunks/_/visitor-ip.mjs (3.63 kB) (1.38 kB gzip)
+  ├─ .output/server/chunks/_/visitor-ip.mjs.map (3.69 kB) (1.03 kB gzip)
+  ├─ .output/server/chunks/_/wall-store.mjs (11.9 kB) (4.37 kB gzip)
+  ├─ .output/server/chunks/_/wall-store.mjs.map (11.1 kB) (1.7 kB gzip)
+  ├─ .output/server/chunks/_/wall.mjs (167 B) (150 B gzip)
+  ├─ .output/server/chunks/_/wall.mjs.map (181 B) (157 B gzip)
+  ├─ .output/server/chunks/_/webrtc-classify.mjs (3.61 kB) (1.21 kB gzip)
+  ├─ .output/server/chunks/_/webrtc-classify.mjs.map (4.48 kB) (1.16 kB gzip)
+  ├─ .output/server/chunks/build/_...q_-InJ192pM.mjs (1.99 kB) (865 B gzip)
+  ├─ .output/server/chunks/build/_...q_-InJ192pM.mjs.map (717 B) (327 B gzip)
+  ├─ .output/server/chunks/build/_...slug_-BAyJBHUl.mjs (2.26 kB) (1 kB gzip)
+  ├─ .output/server/chunks/build/_...slug_-BAyJBHUl.mjs.map (962 B) (418 B gzip)
+  ├─ .output/server/chunks/build/_...slug_-C7leEcV4.mjs (2.28 kB) (1.01 kB gzip)
+  ├─ .output/server/chunks/build/_...slug_-C7leEcV4.mjs.map (1.14 kB) (469 B gzip)
+  ├─ .output/server/chunks/build/_asn_-C-dikmzX.mjs (132 kB) (22.1 kB gzip)
+  ├─ .output/server/chunks/build/_asn_-C-dikmzX.mjs.map (96.9 kB) (15.4 kB gzip)
+  ├─ .output/server/chunks/build/_asn_-DgFJ4-bB.mjs (2.39 kB) (1.09 kB gzip)
+  ├─ .output/server/chunks/build/_asn_-DgFJ4-bB.mjs.map (1.25 kB) (486 B gzip)
+  ├─ .output/server/chunks/build/_guide_-KVM10Icb.mjs (4.28 kB) (1.51 kB gzip)
+  ├─ .output/server/chunks/build/_guide_-KVM10Icb.mjs.map (2.11 kB) (681 B gzip)
+  ├─ .output/server/chunks/build/_ip_-2Xl1Q_dq.mjs (58.8 kB) (9.34 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-2Xl1Q_dq.mjs.map (29.1 kB) (5.12 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-C_kRgSmX.mjs (2.78 kB) (1.16 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-C_kRgSmX.mjs.map (163 B) (94 B gzip)
+  ├─ .output/server/chunks/build/_ip_-CLWmzhtO.mjs (2.38 kB) (1.04 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-CLWmzhtO.mjs.map (1.53 kB) (543 B gzip)
+  ├─ .output/server/chunks/build/_ip_-Dak7kALh.mjs (2.78 kB) (1.16 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-Dak7kALh.mjs.map (163 B) (94 B gzip)
+  ├─ .output/server/chunks/build/_ip_-E1aKOX6Y.mjs (61.6 kB) (15 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-E1aKOX6Y.mjs.map (40.9 kB) (7.91 kB gzip)
+  ├─ .output/server/chunks/build/_ip_-hvib3XNw.mjs (2.05 kB) (862 B gzip)
+  ├─ .output/server/chunks/build/_ip_-hvib3XNw.mjs.map (647 B) (321 B gzip)
+  ├─ .output/server/chunks/build/_q_--aqJfzHh.mjs (2.81 kB) (1.2 kB gzip)
+  ├─ .output/server/chunks/build/_q_--aqJfzHh.mjs.map (1.37 kB) (501 B gzip)
+  ├─ .output/server/chunks/build/_q_-BJuKUevA.mjs (2 kB) (853 B gzip)
+  ├─ .output/server/chunks/build/_q_-BJuKUevA.mjs.map (509 B) (263 B gzip)
+  ├─ .output/server/chunks/build/_q_-Bz_0x3jf.mjs (74.1 kB) (10.5 kB gzip)
+  ├─ .output/server/chunks/build/_q_-Bz_0x3jf.mjs.map (38 kB) (5.87 kB gzip)
+  ├─ .output/server/chunks/build/_q_-C9xokNgM.mjs (1.9 kB) (820 B gzip)
+  ├─ .output/server/chunks/build/_q_-C9xokNgM.mjs.map (507 B) (268 B gzip)
+  ├─ .output/server/chunks/build/_q_-CiX6VLeD.mjs (1.85 kB) (802 B gzip)
+  ├─ .output/server/chunks/build/_q_-CiX6VLeD.mjs.map (504 B) (265 B gzip)
+  ├─ .output/server/chunks/build/_q_-D1iGR-4l.mjs (1.68 kB) (718 B gzip)
+  ├─ .output/server/chunks/build/_q_-D1iGR-4l.mjs.map (499 B) (264 B gzip)
+  ├─ .output/server/chunks/build/_q_-DR6BGm9J.mjs (2.1 kB) (933 B gzip)
+  ├─ .output/server/chunks/build/_q_-DR6BGm9J.mjs.map (906 B) (407 B gzip)
+  ├─ .output/server/chunks/build/_q_-qLp36ksD.mjs (2.16 kB) (963 B gzip)
+  ├─ .output/server/chunks/build/_q_-qLp36ksD.mjs.map (840 B) (387 B gzip)
+  ├─ .output/server/chunks/build/_slug_-Cj2RVgV6.mjs (4.04 kB) (1.43 kB gzip)
+  ├─ .output/server/chunks/build/_slug_-Cj2RVgV6.mjs.map (1.97 kB) (669 B gzip)
+  ├─ .output/server/chunks/build/_tool_-CJ-Qtu5d.mjs (25.5 kB) (6.39 kB gzip)
+  ├─ .output/server/chunks/build/_tool_-CJ-Qtu5d.mjs.map (16.4 kB) (3.63 kB gzip)
+  ├─ .output/server/chunks/build/about-HP58zqUn.mjs (19.1 kB) (6.08 kB gzip)
+  ├─ .output/server/chunks/build/about-HP58zqUn.mjs.map (7.3 kB) (1.75 kB gzip)
+  ├─ .output/server/chunks/build/admin-CPo0WoZZ.mjs (7.12 kB) (2.31 kB gzip)
+  ├─ .output/server/chunks/build/admin-CPo0WoZZ.mjs.map (4.58 kB) (1.23 kB gzip)
+  ├─ .output/server/chunks/build/AdminNavItems-DmkiJoPe.mjs (12.6 kB) (3.24 kB gzip)
+  ├─ .output/server/chunks/build/AdminNavItems-DmkiJoPe.mjs.map (7.29 kB) (1.82 kB gzip)
+  ├─ .output/server/chunks/build/admins-DSD65b18.mjs (10.9 kB) (2.95 kB gzip)
+  ├─ .output/server/chunks/build/admins-DSD65b18.mjs.map (5.27 kB) (1.28 kB gzip)
+  ├─ .output/server/chunks/build/ads-D_N4DwJ7.mjs (12.9 kB) (3.52 kB gzip)
+  ├─ .output/server/chunks/build/ads-D_N4DwJ7.mjs.map (4.79 kB) (1.26 kB gzip)
+  ├─ .output/server/chunks/build/advertise-EpVpxQCO.mjs (48.8 kB) (13.4 kB gzip)
+  ├─ .output/server/chunks/build/advertise-EpVpxQCO.mjs.map (30.9 kB) (5.7 kB gzip)
+  ├─ .output/server/chunks/build/ai-xMVOsp7K.mjs (7.34 kB) (2.45 kB gzip)
+  ├─ .output/server/chunks/build/ai-xMVOsp7K.mjs.map (3.3 kB) (913 B gzip)
+  ├─ .output/server/chunks/build/aliexpress-CFy1Arch.mjs (3.97 kB) (1.43 kB gzip)
+  ├─ .output/server/chunks/build/aliexpress-CFy1Arch.mjs.map (1.15 kB) (388 B gzip)
+  ├─ .output/server/chunks/build/amazon-BSdz79QX.mjs (3.9 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/build/amazon-BSdz79QX.mjs.map (1.14 kB) (382 B gzip)
+  ├─ .output/server/chunks/build/asn-graph-DraoKUw6.mjs (2.21 kB) (980 B gzip)
+  ├─ .output/server/chunks/build/asn-graph-DraoKUw6.mjs.map (818 B) (377 B gzip)
+  ├─ .output/server/chunks/build/asn-history-Dd_vsmG2.mjs (2.23 kB) (981 B gzip)
+  ├─ .output/server/chunks/build/asn-history-Dd_vsmG2.mjs.map (822 B) (378 B gzip)
+  ├─ .output/server/chunks/build/assessment-CkDPaV6w.mjs (50.8 kB) (12.8 kB gzip)
+  ├─ .output/server/chunks/build/assessment-CkDPaV6w.mjs.map (34.9 kB) (7.11 kB gzip)
+  ├─ .output/server/chunks/build/asyncData-CAgWFmJO.mjs (10.6 kB) (2.7 kB gzip)
+  ├─ .output/server/chunks/build/asyncData-CAgWFmJO.mjs.map (304 B) (201 B gzip)
+  ├─ .output/server/chunks/build/audit-Dq5aQzvk.mjs (9.65 kB) (2.73 kB gzip)
+  ├─ .output/server/chunks/build/audit-Dq5aQzvk.mjs.map (5.99 kB) (1.45 kB gzip)
+  ├─ .output/server/chunks/build/BgpTool-CaUBZkR7.mjs (124 kB) (15.4 kB gzip)
+  ├─ .output/server/chunks/build/BgpTool-CaUBZkR7.mjs.map (78.6 kB) (11.1 kB gzip)
+  ├─ .output/server/chunks/build/card-e7xdSoi1.mjs (65.5 kB) (14.8 kB gzip)
+  ├─ .output/server/chunks/build/card-e7xdSoi1.mjs.map (38.9 kB) (7.64 kB gzip)
+  ├─ .output/server/chunks/build/changelog-B4ntYMsi.mjs (10.7 kB) (3.78 kB gzip)
+  ├─ .output/server/chunks/build/changelog-B4ntYMsi.mjs.map (4.52 kB) (1.05 kB gzip)
+  ├─ .output/server/chunks/build/check-Bv2DYwfa.mjs (130 kB) (29.7 kB gzip)
+  ├─ .output/server/chunks/build/check-Bv2DYwfa.mjs.map (94.4 kB) (16.8 kB gzip)
+  ├─ .output/server/chunks/build/claude-C0XaaL7L.mjs (2.69 kB) (1.08 kB gzip)
+  ├─ .output/server/chunks/build/claude-C0XaaL7L.mjs.map (926 B) (413 B gzip)
+  ├─ .output/server/chunks/build/claude-guides-CaKW7FFO.mjs (57.3 kB) (14.3 kB gzip)
+  ├─ .output/server/chunks/build/claude-guides-CaKW7FFO.mjs.map (16.4 kB) (1.92 kB gzip)
+  ├─ .output/server/chunks/build/cli-BiFjw2x_.mjs (38.2 kB) (7.39 kB gzip)
+  ├─ .output/server/chunks/build/cli-BiFjw2x_.mjs.map (16.3 kB) (3.26 kB gzip)
+  ├─ .output/server/chunks/build/client.manifest.mjs (80.5 kB) (6.69 kB gzip)
+  ├─ .output/server/chunks/build/client.manifest.mjs.map (67 kB) (1.74 kB gzip)
+  ├─ .output/server/chunks/build/cloudflare-Btqk8UJa.mjs (96.4 kB) (18.6 kB gzip)
+  ├─ .output/server/chunks/build/cloudflare-Btqk8UJa.mjs.map (57.6 kB) (10.8 kB gzip)
+  ├─ .output/server/chunks/build/codex-CKtQO1l_.mjs (4.71 kB) (1.59 kB gzip)
+  ├─ .output/server/chunks/build/codex-CKtQO1l_.mjs.map (1.54 kB) (498 B gzip)
+  ├─ .output/server/chunks/build/CountryFlag-C8z70Y4z.mjs (2.52 kB) (1.01 kB gzip)
+  ├─ .output/server/chunks/build/CountryFlag-C8z70Y4z.mjs.map (1.5 kB) (511 B gzip)
+  ├─ .output/server/chunks/build/dashboard-DS-s_6u4.mjs (6.31 kB) (2.05 kB gzip)
+  ├─ .output/server/chunks/build/dashboard-DS-s_6u4.mjs.map (2.55 kB) (737 B gzip)
+  ├─ .output/server/chunks/build/default-BuKMF_Mw.mjs (29.7 kB) (8.07 kB gzip)
+  ├─ .output/server/chunks/build/default-BuKMF_Mw.mjs.map (19.4 kB) (4.12 kB gzip)
+  ├─ .output/server/chunks/build/DetectHero-wATyqDWO.mjs (4.1 kB) (1.22 kB gzip)
+  ├─ .output/server/chunks/build/DetectHero-wATyqDWO.mjs.map (2 kB) (613 B gzip)
+  ├─ .output/server/chunks/build/DnArticle-C89vc8yG.mjs (9.45 kB) (2.49 kB gzip)
+  ├─ .output/server/chunks/build/DnArticle-C89vc8yG.mjs.map (5.29 kB) (1.44 kB gzip)
+  ├─ .output/server/chunks/build/DnButton-Cb6Fy5X9.mjs (1.85 kB) (795 B gzip)
+  ├─ .output/server/chunks/build/DnButton-Cb6Fy5X9.mjs.map (645 B) (287 B gzip)
+  ├─ .output/server/chunks/build/DnCanvasMap-C88EjKDx.mjs (3.59 kB) (1.31 kB gzip)
+  ├─ .output/server/chunks/build/DnCanvasMap-C88EjKDx.mjs.map (2.08 kB) (697 B gzip)
+  ├─ .output/server/chunks/build/DnHomeIntro-BmbETNHj.mjs (40.2 kB) (11.3 kB gzip)
+  ├─ .output/server/chunks/build/DnHomeIntro-BmbETNHj.mjs.map (13.3 kB) (2.13 kB gzip)
+  ├─ .output/server/chunks/build/DnHomeReport-JDlBqAXQ.mjs (281 kB) (57.5 kB gzip)
+  ├─ .output/server/chunks/build/DnHomeReport-JDlBqAXQ.mjs.map (206 kB) (35.7 kB gzip)
+  ├─ .output/server/chunks/build/DnHomeV2Shell-jUMxflsQ.mjs (51 kB) (8.44 kB gzip)
+  ├─ .output/server/chunks/build/DnHomeV2Shell-jUMxflsQ.mjs.map (32.7 kB) (6.46 kB gzip)
+  ├─ .output/server/chunks/build/DnIntelNotice-1_CW3_Im.mjs (5.47 kB) (1.8 kB gzip)
+  ├─ .output/server/chunks/build/DnIntelNotice-1_CW3_Im.mjs.map (1.9 kB) (603 B gzip)
+  ├─ .output/server/chunks/build/DnIpInfoCard-Yoc51STt.mjs (40.3 kB) (9.16 kB gzip)
+  ├─ .output/server/chunks/build/DnIpInfoCard-Yoc51STt.mjs.map (29 kB) (5.8 kB gzip)
+  ├─ .output/server/chunks/build/DnPlatformExplain-2GYhckEY.mjs (6.87 kB) (2.55 kB gzip)
+  ├─ .output/server/chunks/build/DnPlatformExplain-2GYhckEY.mjs.map (3.42 kB) (949 B gzip)
+  ├─ .output/server/chunks/build/DnPlatformMore-BXqIoKEC.mjs (3.18 kB) (1.3 kB gzip)
+  ├─ .output/server/chunks/build/DnPlatformMore-BXqIoKEC.mjs.map (1.87 kB) (694 B gzip)
+  ├─ .output/server/chunks/build/DnPlatformRisk-DVjUPCjN.mjs (18.9 kB) (4.71 kB gzip)
+  ├─ .output/server/chunks/build/DnPlatformRisk-DVjUPCjN.mjs.map (15.4 kB) (3.33 kB gzip)
+  ├─ .output/server/chunks/build/DnSection-CuAfBdWp.mjs (2.7 kB) (1.04 kB gzip)
+  ├─ .output/server/chunks/build/DnSection-CuAfBdWp.mjs.map (1.84 kB) (575 B gzip)
+  ├─ .output/server/chunks/build/DnSpeedTestLink-CwWMIjdL.mjs (23.7 kB) (5.51 kB gzip)
+  ├─ .output/server/chunks/build/DnSpeedTestLink-CwWMIjdL.mjs.map (17.3 kB) (3.45 kB gzip)
+  ├─ .output/server/chunks/build/DnStatusBadge-Bex9K7m3.mjs (2.58 kB) (1.12 kB gzip)
+  ├─ .output/server/chunks/build/DnStatusBadge-Bex9K7m3.mjs.map (1.64 kB) (508 B gzip)
+  ├─ .output/server/chunks/build/DnsTool-s48F_RtG.mjs (31 kB) (7.37 kB gzip)
+  ├─ .output/server/chunks/build/DnsTool-s48F_RtG.mjs.map (16.6 kB) (3.71 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-assessment-view-cQR5i4D7.mjs (46.9 kB) (12.3 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-assessment-view-cQR5i4D7.mjs.map (38.1 kB) (7.72 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-detail-view-CwBzo-QO.mjs (54 kB) (11.7 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-detail-view-CwBzo-QO.mjs.map (57.6 kB) (9.79 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-platform-icon-By-UWt6q.mjs (25.8 kB) (8.18 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-platform-icon-By-UWt6q.mjs.map (24.1 kB) (5.38 kB gzip)
+  ├─ .output/server/chunks/build/duoniu-risk-Dlv9Ayff.mjs (2.17 kB) (695 B gzip)
+  ├─ .output/server/chunks/build/duoniu-risk-Dlv9Ayff.mjs.map (2.15 kB) (523 B gzip)
+  ├─ .output/server/chunks/build/ebay-BwPlF9vy.mjs (3.87 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/build/ebay-BwPlF9vy.mjs.map (1.14 kB) (381 B gzip)
+  ├─ .output/server/chunks/build/egress-view-RaOfqD_C.mjs (5.93 kB) (1.76 kB gzip)
+  ├─ .output/server/chunks/build/egress-view-RaOfqD_C.mjs.map (7.11 kB) (1.58 kB gzip)
+  ├─ .output/server/chunks/build/facebook-D7fMt5_T.mjs (3.94 kB) (1.43 kB gzip)
+  ├─ .output/server/chunks/build/facebook-D7fMt5_T.mjs.map (1.14 kB) (387 B gzip)
+  ├─ .output/server/chunks/build/faq-DAwVpSmR.mjs (42.6 kB) (12.1 kB gzip)
+  ├─ .output/server/chunks/build/faq-DAwVpSmR.mjs.map (16.7 kB) (3.66 kB gzip)
+  ├─ .output/server/chunks/build/feedback-CEFuGj8R.mjs (10.4 kB) (2.99 kB gzip)
+  ├─ .output/server/chunks/build/feedback-CEFuGj8R.mjs.map (4.75 kB) (1.21 kB gzip)
+  ├─ .output/server/chunks/build/feedback-CX9IP-wC.mjs (15.1 kB) (4.75 kB gzip)
+  ├─ .output/server/chunks/build/feedback-CX9IP-wC.mjs.map (8.98 kB) (2.18 kB gzip)
+  ├─ .output/server/chunks/build/fetch-BE1MVzuP.mjs (3.94 kB) (1.43 kB gzip)
+  ├─ .output/server/chunks/build/fetch-BE1MVzuP.mjs.map (187 B) (163 B gzip)
+  ├─ .output/server/chunks/build/fingerprint-XRUoEnAe.mjs (63.2 kB) (15 kB gzip)
+  ├─ .output/server/chunks/build/fingerprint-XRUoEnAe.mjs.map (30.1 kB) (5.83 kB gzip)
+  ├─ .output/server/chunks/build/footer-DUYX9bgj.mjs (2.21 kB) (979 B gzip)
+  ├─ .output/server/chunks/build/footer-DUYX9bgj.mjs.map (315 B) (191 B gzip)
+  ├─ .output/server/chunks/build/fuck-claude-BrTp9J5U.mjs (39.1 kB) (11.9 kB gzip)
+  ├─ .output/server/chunks/build/fuck-claude-BrTp9J5U.mjs.map (23.3 kB) (4.67 kB gzip)
+  ├─ .output/server/chunks/build/gemini-BTeHjd8s.mjs (4.29 kB) (1.41 kB gzip)
+  ├─ .output/server/chunks/build/gemini-BTeHjd8s.mjs.map (1.47 kB) (480 B gzip)
+  ├─ .output/server/chunks/build/geo-DWHqqyvC.mjs (51.6 kB) (11.7 kB gzip)
+  ├─ .output/server/chunks/build/geo-DWHqqyvC.mjs.map (34.1 kB) (6.85 kB gzip)
+  ├─ .output/server/chunks/build/GeoMapLeaflet-DQkVIbiB.mjs (4.83 kB) (1.64 kB gzip)
+  ├─ .output/server/chunks/build/GeoMapLeaflet-DQkVIbiB.mjs.map (2.84 kB) (907 B gzip)
+  ├─ .output/server/chunks/build/graph-DNfOQEfX.mjs (59.8 kB) (16.8 kB gzip)
+  ├─ .output/server/chunks/build/graph-DNfOQEfX.mjs.map (52.4 kB) (10.4 kB gzip)
+  ├─ .output/server/chunks/build/guide-CJfgrMkR.mjs (37.6 kB) (6.56 kB gzip)
+  ├─ .output/server/chunks/build/guide-CJfgrMkR.mjs.map (13.5 kB) (1.87 kB gzip)
+  ├─ .output/server/chunks/build/headers-YBUvFJyf.mjs (29.1 kB) (7.62 kB gzip)
+  ├─ .output/server/chunks/build/headers-YBUvFJyf.mjs.map (15.4 kB) (3.5 kB gzip)
+  ├─ .output/server/chunks/build/history-CDt5rn98.mjs (46.7 kB) (10.4 kB gzip)
+  ├─ .output/server/chunks/build/history-CDt5rn98.mjs.map (20.9 kB) (4.47 kB gzip)
+  ├─ .output/server/chunks/build/homepage-B2Ik0Eka.mjs (8.78 kB) (2.7 kB gzip)
+  ├─ .output/server/chunks/build/homepage-B2Ik0Eka.mjs.map (5.54 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/build/index-74wfNvAA.mjs (78.3 kB) (12.9 kB gzip)
+  ├─ .output/server/chunks/build/index-74wfNvAA.mjs.map (46.2 kB) (7.39 kB gzip)
+  ├─ .output/server/chunks/build/index-B3hAwmBX.mjs (180 kB) (34.4 kB gzip)
+  ├─ .output/server/chunks/build/index-B3hAwmBX.mjs.map (129 kB) (23.4 kB gzip)
+  ├─ .output/server/chunks/build/index-B7GDl-D1.mjs (45.9 kB) (7.34 kB gzip)
+  ├─ .output/server/chunks/build/index-B7GDl-D1.mjs.map (19 kB) (3.22 kB gzip)
+  ├─ .output/server/chunks/build/index-B9k-V4Vu.mjs (2.15 kB) (900 B gzip)
+  ├─ .output/server/chunks/build/index-B9k-V4Vu.mjs.map (613 B) (311 B gzip)
+  ├─ .output/server/chunks/build/index-BFLNnXsZ.mjs (1.82 kB) (768 B gzip)
+  ├─ .output/server/chunks/build/index-BFLNnXsZ.mjs.map (139 B) (95 B gzip)
+  ├─ .output/server/chunks/build/index-BUON56sh.mjs (1.72 kB) (729 B gzip)
+  ├─ .output/server/chunks/build/index-BUON56sh.mjs.map (136 B) (95 B gzip)
+  ├─ .output/server/chunks/build/index-C9eHuz3k.mjs (2.1 kB) (940 B gzip)
+  ├─ .output/server/chunks/build/index-C9eHuz3k.mjs.map (890 B) (398 B gzip)
+  ├─ .output/server/chunks/build/index-Cd9vcVAl.mjs (177 kB) (40.5 kB gzip)
+  ├─ .output/server/chunks/build/index-Cd9vcVAl.mjs.map (105 kB) (18.5 kB gzip)
+  ├─ .output/server/chunks/build/index-CjVaWiZ4.mjs (6.09 kB) (2.02 kB gzip)
+  ├─ .output/server/chunks/build/index-CjVaWiZ4.mjs.map (2.64 kB) (693 B gzip)
+  ├─ .output/server/chunks/build/index-CxPfJUMq.mjs (2 kB) (871 B gzip)
+  ├─ .output/server/chunks/build/index-CxPfJUMq.mjs.map (920 B) (404 B gzip)
+  ├─ .output/server/chunks/build/index-Dj5Uegxp.mjs (1.72 kB) (736 B gzip)
+  ├─ .output/server/chunks/build/index-Dj5Uegxp.mjs.map (136 B) (95 B gzip)
+  ├─ .output/server/chunks/build/index-DLU52U0y.mjs (1.5 kB) (631 B gzip)
+  ├─ .output/server/chunks/build/index-DLU52U0y.mjs.map (130 B) (95 B gzip)
+  ├─ .output/server/chunks/build/index-DxfzVts1.mjs (2.21 kB) (992 B gzip)
+  ├─ .output/server/chunks/build/index-DxfzVts1.mjs.map (890 B) (396 B gzip)
+  ├─ .output/server/chunks/build/index-DYhXDatI.mjs (20.7 kB) (5.64 kB gzip)
+  ├─ .output/server/chunks/build/index-DYhXDatI.mjs.map (8.38 kB) (1.57 kB gzip)
+  ├─ .output/server/chunks/build/index-DzieRujP.mjs (11.6 kB) (3.55 kB gzip)
+  ├─ .output/server/chunks/build/index-DzieRujP.mjs.map (5.59 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/build/index-iJAY6rnP.mjs (1.67 kB) (712 B gzip)
+  ├─ .output/server/chunks/build/index-iJAY6rnP.mjs.map (135 B) (95 B gzip)
+  ├─ .output/server/chunks/build/index-JLFE_slJ.mjs (25.3 kB) (7.64 kB gzip)
+  ├─ .output/server/chunks/build/index-JLFE_slJ.mjs.map (8.16 kB) (1.86 kB gzip)
+  ├─ .output/server/chunks/build/index-Pw2ymMcj.mjs (24.4 kB) (4.47 kB gzip)
+  ├─ .output/server/chunks/build/index-Pw2ymMcj.mjs.map (7.55 kB) (1.52 kB gzip)
+  ├─ .output/server/chunks/build/ip-calc-CQKZaJdj.mjs (5.41 kB) (1.98 kB gzip)
+  ├─ .output/server/chunks/build/ip-calc-CQKZaJdj.mjs.map (6.53 kB) (1.58 kB gzip)
+  ├─ .output/server/chunks/build/ip-calc-DdEbcImS.mjs (2.22 kB) (990 B gzip)
+  ├─ .output/server/chunks/build/ip-calc-DdEbcImS.mjs.map (828 B) (367 B gzip)
+  ├─ .output/server/chunks/build/ip-leak-BlsFFcv-.mjs (2.19 kB) (975 B gzip)
+  ├─ .output/server/chunks/build/ip-leak-BlsFFcv-.mjs.map (812 B) (374 B gzip)
+  ├─ .output/server/chunks/build/ip-types-DI2lfArp.mjs (2.23 kB) (990 B gzip)
+  ├─ .output/server/chunks/build/ip-types-DI2lfArp.mjs.map (830 B) (370 B gzip)
+  ├─ .output/server/chunks/build/ipcalc-hwCJXQOU.mjs (11.9 kB) (3.85 kB gzip)
+  ├─ .output/server/chunks/build/ipcalc-hwCJXQOU.mjs.map (6.06 kB) (1.58 kB gzip)
+  ├─ .output/server/chunks/build/ipleak-BJkySIF_.mjs (55.7 kB) (13.3 kB gzip)
+  ├─ .output/server/chunks/build/ipleak-BJkySIF_.mjs.map (29 kB) (5.42 kB gzip)
+  ├─ .output/server/chunks/build/IpResultPage-X81_3QXy.mjs (9.88 kB) (3.19 kB gzip)
+  ├─ .output/server/chunks/build/IpResultPage-X81_3QXy.mjs.map (8.54 kB) (1.98 kB gzip)
+  ├─ .output/server/chunks/build/ipscopes-console-63ptrmYi.mjs (3.63 kB) (1.43 kB gzip)
+  ├─ .output/server/chunks/build/ipscopes-console-63ptrmYi.mjs.map (1.7 kB) (588 B gzip)
+  ├─ .output/server/chunks/build/iptypes-Cm-cVJnM.mjs (76.5 kB) (16.5 kB gzip)
+  ├─ .output/server/chunks/build/iptypes-Cm-cVJnM.mjs.map (39.2 kB) (6.02 kB gzip)
+  ├─ .output/server/chunks/build/ipv6-QLLuMJj_.mjs (56.7 kB) (13.4 kB gzip)
+  ├─ .output/server/chunks/build/ipv6-QLLuMJj_.mjs.map (34.5 kB) (6.62 kB gzip)
+  ├─ .output/server/chunks/build/knowledge-Crl_9NtP.mjs (122 kB) (32.1 kB gzip)
+  ├─ .output/server/chunks/build/knowledge-Crl_9NtP.mjs.map (31.4 kB) (3.27 kB gzip)
+  ├─ .output/server/chunks/build/lazada-CFcu6gnZ.mjs (3.9 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/build/lazada-CFcu6gnZ.mjs.map (1.14 kB) (383 B gzip)
+  ├─ .output/server/chunks/build/links-CA9JHjmo.mjs (8.19 kB) (2.39 kB gzip)
+  ├─ .output/server/chunks/build/links-CA9JHjmo.mjs.map (3.08 kB) (871 B gzip)
+  ├─ .output/server/chunks/build/my-ip-Bg-eo4B2.mjs (2.2 kB) (985 B gzip)
+  ├─ .output/server/chunks/build/my-ip-Bg-eo4B2.mjs.map (824 B) (367 B gzip)
+  ├─ .output/server/chunks/build/my-ip-page-DoeLU3t4.mjs (14.9 kB) (5.17 kB gzip)
+  ├─ .output/server/chunks/build/my-ip-page-DoeLU3t4.mjs.map (3.9 kB) (761 B gzip)
+  ├─ .output/server/chunks/build/my-ip-view-dXUMiVMH.mjs (8.27 kB) (2.91 kB gzip)
+  ├─ .output/server/chunks/build/my-ip-view-dXUMiVMH.mjs.map (8.47 kB) (1.86 kB gzip)
+  ├─ .output/server/chunks/build/myip-C050cFKW.mjs (29.1 kB) (6.08 kB gzip)
+  ├─ .output/server/chunks/build/myip-C050cFKW.mjs.map (20.4 kB) (4.22 kB gzip)
+  ├─ .output/server/chunks/build/navigation-DMJTJ07D.mjs (2.65 kB) (1.16 kB gzip)
+  ├─ .output/server/chunks/build/navigation-DMJTJ07D.mjs.map (324 B) (195 B gzip)
+  ├─ .output/server/chunks/build/nearby-Bt2BBJbn.mjs (37.6 kB) (7.87 kB gzip)
+  ├─ .output/server/chunks/build/nearby-Bt2BBJbn.mjs.map (521 B) (301 B gzip)
+  ├─ .output/server/chunks/build/net-check-BaX4Ab8j.mjs (2.24 kB) (993 B gzip)
+  ├─ .output/server/chunks/build/net-check-BaX4Ab8j.mjs.map (832 B) (371 B gzip)
+  ├─ .output/server/chunks/build/netcheck-BJNx2rpZ.mjs (31.2 kB) (7.35 kB gzip)
+  ├─ .output/server/chunks/build/netcheck-BJNx2rpZ.mjs.map (10.7 kB) (2.37 kB gzip)
+  ├─ .output/server/chunks/build/notices-sVP_WIUk.mjs (11.4 kB) (3.29 kB gzip)
+  ├─ .output/server/chunks/build/notices-sVP_WIUk.mjs.map (5.58 kB) (1.36 kB gzip)
+  ├─ .output/server/chunks/build/openai-adW7swLR.mjs (53.7 kB) (9.36 kB gzip)
+  ├─ .output/server/chunks/build/openai-adW7swLR.mjs.map (22.2 kB) (4.27 kB gzip)
+  ├─ .output/server/chunks/build/outbound-CBD9O4W_.mjs (94.3 kB) (24.1 kB gzip)
+  ├─ .output/server/chunks/build/outbound-CBD9O4W_.mjs.map (68.1 kB) (11.4 kB gzip)
+  ├─ .output/server/chunks/build/PageHeader-DMozZCTR.mjs (2.25 kB) (741 B gzip)
+  ├─ .output/server/chunks/build/PageHeader-DMozZCTR.mjs.map (715 B) (304 B gzip)
+  ├─ .output/server/chunks/build/PingTool-CKooj1iZ.mjs (46.9 kB) (7.82 kB gzip)
+  ├─ .output/server/chunks/build/PingTool-CKooj1iZ.mjs.map (25.5 kB) (4.8 kB gzip)
+  ├─ .output/server/chunks/build/platform-check-DLvg-kvu.mjs (170 kB) (38.6 kB gzip)
+  ├─ .output/server/chunks/build/platform-check-DLvg-kvu.mjs.map (27.3 kB) (2.3 kB gzip)
+  ├─ .output/server/chunks/build/privacy-D4yKUPGZ.mjs (28.8 kB) (9.41 kB gzip)
+  ├─ .output/server/chunks/build/privacy-D4yKUPGZ.mjs.map (8.5 kB) (1.98 kB gzip)
+  ├─ .output/server/chunks/build/PublicQueryChallengeCard-D2A3FPlD.mjs (18.3 kB) (5.12 kB gzip)
+  ├─ .output/server/chunks/build/PublicQueryChallengeCard-D2A3FPlD.mjs.map (15.9 kB) (3.83 kB gzip)
+  ├─ .output/server/chunks/build/pulse-CPiSf5m8.mjs (29.4 kB) (7.95 kB gzip)
+  ├─ .output/server/chunks/build/pulse-CPiSf5m8.mjs.map (24.4 kB) (4.93 kB gzip)
+  ├─ .output/server/chunks/build/rank-CYG_pl5K.mjs (44.3 kB) (11.1 kB gzip)
+  ├─ .output/server/chunks/build/rank-CYG_pl5K.mjs.map (30.2 kB) (6.26 kB gzip)
+  ├─ .output/server/chunks/build/ranking-CdtA1CJT.mjs (1.74 kB) (686 B gzip)
+  ├─ .output/server/chunks/build/ranking-CdtA1CJT.mjs.map (2.23 kB) (676 B gzip)
+  ├─ .output/server/chunks/build/rdap-fields-04NYfa1q.mjs (6 kB) (2.02 kB gzip)
+  ├─ .output/server/chunks/build/rdap-fields-04NYfa1q.mjs.map (7.57 kB) (1.75 kB gzip)
+  ├─ .output/server/chunks/build/ResultCard-XdVliGR8.mjs (3.03 kB) (973 B gzip)
+  ├─ .output/server/chunks/build/ResultCard-XdVliGR8.mjs.map (973 B) (384 B gzip)
+  ├─ .output/server/chunks/build/RouteTool-DykxVHG3.mjs (52 kB) (7.34 kB gzip)
+  ├─ .output/server/chunks/build/RouteTool-DykxVHG3.mjs.map (24.3 kB) (3.79 kB gzip)
+  ├─ .output/server/chunks/build/ScoreTrajectory-cz7MXMjU.mjs (12.1 kB) (3.73 kB gzip)
+  ├─ .output/server/chunks/build/ScoreTrajectory-cz7MXMjU.mjs.map (10.1 kB) (2.29 kB gzip)
+  ├─ .output/server/chunks/build/scoring-cSqJ_gi-.mjs (82.5 kB) (19.1 kB gzip)
+  ├─ .output/server/chunks/build/scoring-cSqJ_gi-.mjs.map (27.7 kB) (4.87 kB gzip)
+  ├─ .output/server/chunks/build/SectionHead-rzCNTLDZ.mjs (1.91 kB) (721 B gzip)
+  ├─ .output/server/chunks/build/SectionHead-rzCNTLDZ.mjs.map (616 B) (290 B gzip)
+  ├─ .output/server/chunks/build/server.mjs (246 kB) (59.5 kB gzip)
+  ├─ .output/server/chunks/build/server.mjs.map (10.6 kB) (4.39 kB gzip)
+  ├─ .output/server/chunks/build/shopee-Dbn7It94.mjs (3.9 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/build/shopee-Dbn7It94.mjs.map (1.14 kB) (383 B gzip)
+  ├─ .output/server/chunks/build/site-feedback-CHZjTkKA.mjs (10.1 kB) (3 kB gzip)
+  ├─ .output/server/chunks/build/site-feedback-CHZjTkKA.mjs.map (4.89 kB) (1.24 kB gzip)
+  ├─ .output/server/chunks/build/sources-BKvAi0Ff.mjs (7.93 kB) (1.79 kB gzip)
+  ├─ .output/server/chunks/build/sources-BKvAi0Ff.mjs.map (5.98 kB) (492 B gzip)
+  ├─ .output/server/chunks/build/sources-CqoDy66j.mjs (33 kB) (6.92 kB gzip)
+  ├─ .output/server/chunks/build/sources-CqoDy66j.mjs.map (19.8 kB) (3.67 kB gzip)
+  ├─ .output/server/chunks/build/spam-test-IsX-rVw6.mjs (2.24 kB) (994 B gzip)
+  ├─ .output/server/chunks/build/spam-test-IsX-rVw6.mjs.map (832 B) (370 B gzip)
+  ├─ .output/server/chunks/build/spamtest-Dw2EYiYM.mjs (84.1 kB) (16.2 kB gzip)
+  ├─ .output/server/chunks/build/spamtest-Dw2EYiYM.mjs.map (45.6 kB) (7.34 kB gzip)
+  ├─ .output/server/chunks/build/speedtest-CZYO-0Ol.mjs (63 kB) (15.1 kB gzip)
+  ├─ .output/server/chunks/build/speedtest-CZYO-0Ol.mjs.map (42.3 kB) (7.97 kB gzip)
+  ├─ .output/server/chunks/build/status-BKsYYj2d.mjs (93.6 kB) (18.2 kB gzip)
+  ├─ .output/server/chunks/build/status-BKsYYj2d.mjs.map (59.8 kB) (10.8 kB gzip)
+  ├─ .output/server/chunks/build/status-CJUpUaS5.mjs (81.8 kB) (15.8 kB gzip)
+  ├─ .output/server/chunks/build/status-CJUpUaS5.mjs.map (36.8 kB) (7.09 kB gzip)
+  ├─ .output/server/chunks/build/StatusPill-d3FXVX-6.mjs (1.84 kB) (814 B gzip)
+  ├─ .output/server/chunks/build/StatusPill-d3FXVX-6.mjs.map (813 B) (360 B gzip)
+  ├─ .output/server/chunks/build/structured-data-EEqt38y1.mjs (3.25 kB) (1 kB gzip)
+  ├─ .output/server/chunks/build/structured-data-EEqt38y1.mjs.map (3.01 kB) (842 B gzip)
+  ├─ .output/server/chunks/build/temu-N_TK1MZs.mjs (3.87 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/build/temu-N_TK1MZs.mjs.map (1.14 kB) (380 B gzip)
+  ├─ .output/server/chunks/build/terms-BU9Yrgu6.mjs (14.2 kB) (5.23 kB gzip)
+  ├─ .output/server/chunks/build/terms-BU9Yrgu6.mjs.map (2.61 kB) (709 B gzip)
+  ├─ .output/server/chunks/build/tiktok-7jEgNvM5.mjs (15.8 kB) (4.59 kB gzip)
+  ├─ .output/server/chunks/build/tiktok-7jEgNvM5.mjs.map (10.5 kB) (2.5 kB gzip)
+  ├─ .output/server/chunks/build/ToolFaq-eM4S4xMs.mjs (1.96 kB) (853 B gzip)
+  ├─ .output/server/chunks/build/ToolFaq-eM4S4xMs.mjs.map (771 B) (350 B gzip)
+  ├─ .output/server/chunks/build/ToolPage-BfwSiNFw.mjs (961 B) (512 B gzip)
+  ├─ .output/server/chunks/build/ToolPage-BfwSiNFw.mjs.map (293 B) (193 B gzip)
+  ├─ .output/server/chunks/build/tools-CK5G8OsK.mjs (12.8 kB) (3.08 kB gzip)
+  ├─ .output/server/chunks/build/tools-CK5G8OsK.mjs.map (6.63 kB) (1.68 kB gzip)
+  ├─ .output/server/chunks/build/ToolSearchBar-DPeVFe1l.mjs (2.93 kB) (1.14 kB gzip)
+  ├─ .output/server/chunks/build/ToolSearchBar-DPeVFe1l.mjs.map (1.35 kB) (517 B gzip)
+  ├─ .output/server/chunks/build/top-B_uVJzBO.mjs (43.4 kB) (9.44 kB gzip)
+  ├─ .output/server/chunks/build/top-B_uVJzBO.mjs.map (22.2 kB) (4.58 kB gzip)
+  ├─ .output/server/chunks/build/TraceTool-BGuLG5pc.mjs (41.1 kB) (6.26 kB gzip)
+  ├─ .output/server/chunks/build/TraceTool-BGuLG5pc.mjs.map (22.8 kB) (3.89 kB gzip)
+  ├─ .output/server/chunks/build/ua-parser-THC11Nbk.mjs (2.24 kB) (991 B gzip)
+  ├─ .output/server/chunks/build/ua-parser-THC11Nbk.mjs.map (832 B) (371 B gzip)
+  ├─ .output/server/chunks/build/uaparser-BY3gMRfZ.mjs (28.1 kB) (7.38 kB gzip)
+  ├─ .output/server/chunks/build/uaparser-BY3gMRfZ.mjs.map (14.2 kB) (3.06 kB gzip)
+  ├─ .output/server/chunks/build/useAdminAuth-DxQKdlvT.mjs (2.95 kB) (964 B gzip)
+  ├─ .output/server/chunks/build/useAdminAuth-DxQKdlvT.mjs.map (3.49 kB) (973 B gzip)
+  ├─ .output/server/chunks/build/useAdminPage-DWFxlEXo.mjs (1.53 kB) (605 B gzip)
+  ├─ .output/server/chunks/build/useAdminPage-DWFxlEXo.mjs.map (1.83 kB) (570 B gzip)
+  ├─ .output/server/chunks/build/useAiProbe-DZH5IRV8.mjs (4.35 kB) (1.59 kB gzip)
+  ├─ .output/server/chunks/build/useAiProbe-DZH5IRV8.mjs.map (4.75 kB) (1.26 kB gzip)
+  ├─ .output/server/chunks/build/useAsnQuery-C6y5CI7l.mjs (2.75 kB) (991 B gzip)
+  ├─ .output/server/chunks/build/useAsnQuery-C6y5CI7l.mjs.map (3.12 kB) (844 B gzip)
+  ├─ .output/server/chunks/build/useCountryName-CMAjilYW.mjs (344 B) (231 B gzip)
+  ├─ .output/server/chunks/build/useCountryName-CMAjilYW.mjs.map (317 B) (224 B gzip)
+  ├─ .output/server/chunks/build/useDuoniuIntel-CyiC4ogz.mjs (15.3 kB) (4.02 kB gzip)
+  ├─ .output/server/chunks/build/useDuoniuIntel-CyiC4ogz.mjs.map (16.7 kB) (3.46 kB gzip)
+  ├─ .output/server/chunks/build/useEgressIntel-DhVGslSj.mjs (1.44 kB) (710 B gzip)
+  ├─ .output/server/chunks/build/useEgressIntel-DhVGslSj.mjs.map (1.5 kB) (569 B gzip)
+  ├─ .output/server/chunks/build/useEnvCheck-CCa7ZT2N.mjs (23.3 kB) (7.24 kB gzip)
+  ├─ .output/server/chunks/build/useEnvCheck-CCa7ZT2N.mjs.map (26.5 kB) (4.21 kB gzip)
+  ├─ .output/server/chunks/build/useGeoMulti-Rr1dBAp7.mjs (8.5 kB) (2.86 kB gzip)
+  ├─ .output/server/chunks/build/useGeoMulti-Rr1dBAp7.mjs.map (6.53 kB) (1.63 kB gzip)
+  ├─ .output/server/chunks/build/useIpQuery-BKtvfCVA.mjs (6.62 kB) (2.09 kB gzip)
+  ├─ .output/server/chunks/build/useIpQuery-BKtvfCVA.mjs.map (7.51 kB) (1.63 kB gzip)
+  ├─ .output/server/chunks/build/useMapTiles-DjNv6wHZ.mjs (1.34 kB) (671 B gzip)
+  ├─ .output/server/chunks/build/useMapTiles-DjNv6wHZ.mjs.map (1.3 kB) (531 B gzip)
+  ├─ .output/server/chunks/build/usePrefixQuery-DKdTl-My.mjs (2.44 kB) (874 B gzip)
+  ├─ .output/server/chunks/build/usePrefixQuery-DKdTl-My.mjs.map (2.54 kB) (729 B gzip)
+  ├─ .output/server/chunks/build/usePurityComposition-CbFnB1gX.mjs (56.1 kB) (14.8 kB gzip)
+  ├─ .output/server/chunks/build/usePurityComposition-CbFnB1gX.mjs.map (58.6 kB) (11.5 kB gzip)
+  ├─ .output/server/chunks/build/useReportExport-BExiuBlq.mjs (10.3 kB) (3.39 kB gzip)
+  ├─ .output/server/chunks/build/useReportExport-BExiuBlq.mjs.map (10.7 kB) (2.08 kB gzip)
+  ├─ .output/server/chunks/build/useSearchEntry-kbNtHqx2.mjs (2.8 kB) (1.09 kB gzip)
+  ├─ .output/server/chunks/build/useSearchEntry-kbNtHqx2.mjs.map (2.96 kB) (864 B gzip)
+  ├─ .output/server/chunks/build/useSeo-Bc7aJQzU.mjs (77.7 kB) (19.8 kB gzip)
+  ├─ .output/server/chunks/build/useSeo-Bc7aJQzU.mjs.map (24.2 kB) (3.03 kB gzip)
+  ├─ .output/server/chunks/build/useStructuredData-C4l3tqVN.mjs (1.2 kB) (563 B gzip)
+  ├─ .output/server/chunks/build/useStructuredData-C4l3tqVN.mjs.map (981 B) (411 B gzip)
+  ├─ .output/server/chunks/build/V2VisualRuntime-BfWh-zgg.mjs (69.3 kB) (13.2 kB gzip)
+  ├─ .output/server/chunks/build/V2VisualRuntime-BfWh-zgg.mjs.map (41.9 kB) (7.17 kB gzip)
+  ├─ .output/server/chunks/build/wall-CdZp3vjv.mjs (14.7 kB) (4.02 kB gzip)
+  ├─ .output/server/chunks/build/wall-CdZp3vjv.mjs.map (12.4 kB) (2.74 kB gzip)
+  ├─ .output/server/chunks/build/website-xTU5KAWw.mjs (7.85 kB) (2.69 kB gzip)
+  ├─ .output/server/chunks/build/website-xTU5KAWw.mjs.map (4.52 kB) (1.16 kB gzip)
+  ├─ .output/server/chunks/build/WhoisTool-CgOxd450.mjs (54 kB) (11.6 kB gzip)
+  ├─ .output/server/chunks/build/WhoisTool-CgOxd450.mjs.map (34.9 kB) (7.04 kB gzip)
+  ├─ .output/server/chunks/nitro/nitro.mjs (738 kB) (166 kB gzip)
+  ├─ .output/server/chunks/nitro/nitro.mjs.map (8.1 kB) (1.47 kB gzip)
+  ├─ .output/server/chunks/raw/brisbane.mjs (166 kB) (125 kB gzip)
+  ├─ .output/server/chunks/raw/brisbane.mjs.map (88 B) (89 B gzip)
+  ├─ .output/server/chunks/routes/api/__sitemap__/urls.mjs (1.93 kB) (901 B gzip)
+  ├─ .output/server/chunks/routes/api/__sitemap__/urls.mjs.map (1.7 kB) (594 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/admins/_id_.patch.mjs (3.93 kB) (1.32 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/admins/_id_.patch.mjs.map (3.27 kB) (901 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/audit.get.mjs (2.71 kB) (1.03 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/audit.get.mjs.map (2.32 kB) (689 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/auth/login.post.mjs (1.62 kB) (732 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/auth/login.post.mjs.map (1.26 kB) (460 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/auth/logout.post.mjs (1.37 kB) (570 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/auth/logout.post.mjs.map (959 B) (396 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/auth/me.get.mjs (769 B) (353 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/auth/me.get.mjs.map (424 B) (243 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/dashboard.get.mjs (2.13 kB) (931 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/dashboard.get.mjs.map (1.89 kB) (474 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/footer/_id_.delete.mjs (1.14 kB) (499 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/footer/_id_.delete.mjs.map (567 B) (295 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/footer/_id_.put.mjs (1.32 kB) (551 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/footer/_id_.put.mjs.map (645 B) (313 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/citations.get.mjs (1.56 kB) (691 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/citations.get.mjs.map (833 B) (371 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/citations/_runId_.get.mjs (1.48 kB) (669 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/citations/_runId_.get.mjs.map (945 B) (412 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/citations/_runId/review.post.mjs (1.96 kB) (839 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/citations/_runId/review.post.mjs.map (1.46 kB) (555 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/config.get.mjs (12.7 kB) (3.83 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/config.get.mjs.map (7.54 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/config.put.mjs (1.9 kB) (710 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/config.put.mjs.map (1.15 kB) (469 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/crawlers.get.mjs (1.54 kB) (670 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/crawlers.get.mjs.map (903 B) (382 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/overview.get.mjs (1.45 kB) (658 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/overview.get.mjs.map (880 B) (388 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/referrals.get.mjs (1.45 kB) (637 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/referrals.get.mjs.map (783 B) (364 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/reports.get.mjs (1.47 kB) (684 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/geo/reports.get.mjs.map (857 B) (376 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index.get.mjs (1.1 kB) (504 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index.get.mjs.map (697 B) (325 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index.post.mjs (2.5 kB) (890 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index.post.mjs.map (1.97 kB) (602 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index2.get.mjs (812 B) (366 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index2.get.mjs.map (307 B) (207 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index2.post.mjs (1.12 kB) (455 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index2.post.mjs.map (483 B) (264 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index3.get.mjs (1.23 kB) (572 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index3.get.mjs.map (711 B) (347 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index3.post.mjs (1.13 kB) (458 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index3.post.mjs.map (524 B) (271 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index4.get.mjs (945 B) (433 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index4.get.mjs.map (450 B) (260 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index4.post.mjs (1.1 kB) (453 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/index4.post.mjs.map (482 B) (264 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/media/upload.post.mjs (9.7 kB) (3.37 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/media/upload.post.mjs.map (9.03 kB) (2.22 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/navigation/_id_.delete.mjs (1.14 kB) (504 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/navigation/_id_.delete.mjs.map (569 B) (296 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/navigation/_id_.put.mjs (1.3 kB) (552 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/navigation/_id_.put.mjs.map (645 B) (312 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/notices/_id_.delete.mjs (1.13 kB) (497 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/notices/_id_.delete.mjs.map (566 B) (291 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/notices/_id_.put.mjs (1.3 kB) (548 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/notices/_id_.put.mjs.map (644 B) (310 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/risk-feedback.get.mjs (2.64 kB) (1.13 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/risk-feedback.get.mjs.map (1.91 kB) (634 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/risk-feedback/_id_.post.mjs (2.92 kB) (1.21 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/risk-feedback/_id_.post.mjs.map (2.16 kB) (718 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/settings.get.mjs (2.03 kB) (854 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/settings.get.mjs.map (1.61 kB) (579 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/settings.put.mjs (2.8 kB) (1.1 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/settings.put.mjs.map (2.19 kB) (669 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/site-feedback.get.mjs (2.42 kB) (1.07 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/site-feedback.get.mjs.map (1.57 kB) (554 B gzip)
+  ├─ .output/server/chunks/routes/api/admin/site-feedback/_id_.post.mjs (2.98 kB) (1.21 kB gzip)
+  ├─ .output/server/chunks/routes/api/admin/site-feedback/_id_.post.mjs.map (2.16 kB) (715 B gzip)
+  ├─ .output/server/chunks/routes/api/advertise/search-stats.get.mjs (19.5 kB) (5.5 kB gzip)
+  ├─ .output/server/chunks/routes/api/advertise/search-stats.get.mjs.map (23.5 kB) (4.83 kB gzip)
+  ├─ .output/server/chunks/routes/api/asn-detail.mjs (2.34 kB) (974 B gzip)
+  ├─ .output/server/chunks/routes/api/asn-detail.mjs.map (2.32 kB) (488 B gzip)
+  ├─ .output/server/chunks/routes/api/asn-list.mjs (5.63 kB) (1.97 kB gzip)
+  ├─ .output/server/chunks/routes/api/asn-list.mjs.map (6.61 kB) (794 B gzip)
+  ├─ .output/server/chunks/routes/api/bgp.mjs (1.25 kB) (590 B gzip)
+  ├─ .output/server/chunks/routes/api/bgp.mjs.map (860 B) (361 B gzip)
+  ├─ .output/server/chunks/routes/api/card/view.get.mjs (2.38 kB) (937 B gzip)
+  ├─ .output/server/chunks/routes/api/card/view.get.mjs.map (1.46 kB) (503 B gzip)
+  ├─ .output/server/chunks/routes/api/claude/status.get.mjs (10 kB) (3.29 kB gzip)
+  ├─ .output/server/chunks/routes/api/claude/status.get.mjs.map (9.45 kB) (1.51 kB gzip)
+  ├─ .output/server/chunks/routes/api/cloudflare/preferred-ips.get.mjs (11.8 kB) (3.6 kB gzip)
+  ├─ .output/server/chunks/routes/api/cloudflare/preferred-ips.get.mjs.map (11.5 kB) (2.58 kB gzip)
+  ├─ .output/server/chunks/routes/api/cloudflare/probe.get.mjs (7.01 kB) (2.56 kB gzip)
+  ├─ .output/server/chunks/routes/api/cloudflare/probe.get.mjs.map (6.51 kB) (1.72 kB gzip)
+  ├─ .output/server/chunks/routes/api/data-sources.get.mjs (1.25 kB) (493 B gzip)
+  ├─ .output/server/chunks/routes/api/data-sources.get.mjs.map (581 B) (295 B gzip)
+  ├─ .output/server/chunks/routes/api/dns.mjs (1.59 kB) (731 B gzip)
+  ├─ .output/server/chunks/routes/api/dns.mjs.map (965 B) (387 B gzip)
+  ├─ .output/server/chunks/routes/api/entities/_type_.get.mjs (5 kB) (1.92 kB gzip)
+  ├─ .output/server/chunks/routes/api/entities/_type_.get.mjs.map (5 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/routes/api/entities/_type/_value_.get.mjs (3.35 kB) (1.27 kB gzip)
+  ├─ .output/server/chunks/routes/api/entities/_type/_value_.get.mjs.map (2.36 kB) (528 B gzip)
+  ├─ .output/server/chunks/routes/api/env-headers.mjs (2.11 kB) (871 B gzip)
+  ├─ .output/server/chunks/routes/api/env-headers.mjs.map (1.61 kB) (388 B gzip)
+  ├─ .output/server/chunks/routes/api/feedback.get.mjs (1.42 kB) (621 B gzip)
+  ├─ .output/server/chunks/routes/api/feedback.get.mjs.map (797 B) (361 B gzip)
+  ├─ .output/server/chunks/routes/api/feedback.post.mjs (5.04 kB) (1.82 kB gzip)
+  ├─ .output/server/chunks/routes/api/feedback.post.mjs.map (3 kB) (863 B gzip)
+  ├─ .output/server/chunks/routes/api/index.get.mjs (5.38 kB) (1.77 kB gzip)
+  ├─ .output/server/chunks/routes/api/index.get.mjs.map (5 kB) (1.29 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/asn-history.mjs (1.64 kB) (752 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/asn-history.mjs.map (1.38 kB) (476 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/asn.mjs (51 kB) (13.3 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/asn.mjs.map (53 kB) (6.48 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/batch.post.mjs (11.4 kB) (3.4 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/batch.post.mjs.map (9.57 kB) (2.39 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/bgp.mjs (15.3 kB) (4.21 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/bgp.mjs.map (15.2 kB) (2.1 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/cloud-cdn-history.mjs (11.9 kB) (3.38 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/cloud-cdn-history.mjs.map (10.4 kB) (2.54 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/data-health.get.mjs (3.58 kB) (1.25 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/data-health.get.mjs.map (2.9 kB) (916 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/dns-compare.mjs (9.91 kB) (3.13 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/dns-compare.mjs.map (11.9 kB) (1.58 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/dns.mjs (2.47 kB) (1.05 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/dns.mjs.map (1.75 kB) (426 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/geo-recent.get.mjs (4.42 kB) (1.62 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/geo-recent.get.mjs.map (3.57 kB) (1.04 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/geo.get.mjs (66.6 kB) (14.6 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/geo.get.mjs.map (70.3 kB) (10.9 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/geoip-history.mjs (12.4 kB) (3.4 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/geoip-history.mjs.map (11 kB) (2.53 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/internetdb.get.mjs (7.78 kB) (2.51 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/internetdb.get.mjs.map (7.43 kB) (1.81 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/ip-history.mjs (2.23 kB) (977 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/ip-history.mjs.map (1.76 kB) (435 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/ip.mjs (110 kB) (26.3 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/ip.mjs.map (115 kB) (19.3 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/location-history.mjs (1.09 kB) (511 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/location-history.mjs.map (548 B) (287 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/netflows.mjs (2.69 kB) (1.14 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/netflows.mjs.map (2.29 kB) (496 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/ping.mjs (1.43 kB) (620 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/ping.mjs.map (652 B) (236 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/prefix.mjs (6.8 kB) (2.09 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/prefix.mjs.map (5.93 kB) (967 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/profile.get.mjs (16.3 kB) (5.16 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/profile.get.mjs.map (16.3 kB) (3.39 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/ptr24.mjs (4.66 kB) (1.77 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/ptr24.mjs.map (4.45 kB) (764 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/relations.mjs (18.5 kB) (4.71 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/relations.mjs.map (18.9 kB) (3.74 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/risk-feedback.get.mjs (2.44 kB) (1.04 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/risk-feedback.get.mjs.map (1.64 kB) (571 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/risk-feedback.post.mjs (5.95 kB) (2.16 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/risk-feedback.post.mjs.map (4.06 kB) (1.08 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/route.mjs (1.24 kB) (582 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/route.mjs.map (770 B) (254 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/segment24.mjs (21.9 kB) (6.01 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/segment24.mjs.map (23.6 kB) (4.8 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/spam-test.post.mjs (8.08 kB) (2.68 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/spam-test.post.mjs.map (7.63 kB) (1.12 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/trace-geo.mjs (3.21 kB) (1.26 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/trace-geo.mjs.map (2.51 kB) (548 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/trace.mjs (1.25 kB) (562 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/trace.mjs.map (525 B) (218 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/version.mjs (1.03 kB) (457 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/version.mjs.map (353 B) (213 B gzip)
+  ├─ .output/server/chunks/routes/api/intel/whois.mjs (3.12 kB) (1.17 kB gzip)
+  ├─ .output/server/chunks/routes/api/intel/whois.mjs.map (2.4 kB) (628 B gzip)
+  ├─ .output/server/chunks/routes/api/latency.mjs (846 B) (355 B gzip)
+  ├─ .output/server/chunks/routes/api/latency.mjs.map (201 B) (146 B gzip)
+  ├─ .output/server/chunks/routes/api/live/online.get.mjs (1.93 kB) (827 B gzip)
+  ├─ .output/server/chunks/routes/api/live/online.get.mjs.map (1.04 kB) (458 B gzip)
+  ├─ .output/server/chunks/routes/api/live/ping.post.mjs (1.38 kB) (616 B gzip)
+  ├─ .output/server/chunks/routes/api/live/ping.post.mjs.map (775 B) (355 B gzip)
+  ├─ .output/server/chunks/routes/api/location-history/_ip_.mjs (1.58 kB) (682 B gzip)
+  ├─ .output/server/chunks/routes/api/location-history/_ip_.mjs.map (1.26 kB) (346 B gzip)
+  ├─ .output/server/chunks/routes/api/nearby/ingest.post.mjs (4.18 kB) (1.48 kB gzip)
+  ├─ .output/server/chunks/routes/api/nearby/ingest.post.mjs.map (3.11 kB) (844 B gzip)
+  ├─ .output/server/chunks/routes/api/nearby/map.get.mjs (3.96 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/routes/api/nearby/map.get.mjs.map (3.39 kB) (931 B gzip)
+  ├─ .output/server/chunks/routes/api/nearby/wall.get.mjs (4.6 kB) (1.65 kB gzip)
+  ├─ .output/server/chunks/routes/api/nearby/wall.get.mjs.map (3.99 kB) (1.12 kB gzip)
+  ├─ .output/server/chunks/routes/api/nearby/wall.post.mjs (4.95 kB) (1.87 kB gzip)
+  ├─ .output/server/chunks/routes/api/nearby/wall.post.mjs.map (3.19 kB) (945 B gzip)
+  ├─ .output/server/chunks/routes/api/netcheck/globalping.post.mjs (2.24 kB) (919 B gzip)
+  ├─ .output/server/chunks/routes/api/netcheck/globalping.post.mjs.map (1.64 kB) (589 B gzip)
+  ├─ .output/server/chunks/routes/api/netcheck/mtr.post.mjs (2.83 kB) (1.12 kB gzip)
+  ├─ .output/server/chunks/routes/api/netcheck/mtr.post.mjs.map (2.4 kB) (714 B gzip)
+  ├─ .output/server/chunks/routes/api/network/observed-exit.get.mjs (1.42 kB) (608 B gzip)
+  ├─ .output/server/chunks/routes/api/network/observed-exit.get.mjs.map (849 B) (389 B gzip)
+  ├─ .output/server/chunks/routes/api/peer.post.mjs (3.09 kB) (1.27 kB gzip)
+  ├─ .output/server/chunks/routes/api/peer.post.mjs.map (2.38 kB) (631 B gzip)
+  ├─ .output/server/chunks/routes/api/ping.mjs (1.47 kB) (662 B gzip)
+  ├─ .output/server/chunks/routes/api/ping.mjs.map (703 B) (322 B gzip)
+  ├─ .output/server/chunks/routes/api/public-challenge/verify.post.mjs (2.68 kB) (1.14 kB gzip)
+  ├─ .output/server/chunks/routes/api/public-challenge/verify.post.mjs.map (1.93 kB) (685 B gzip)
+  ├─ .output/server/chunks/routes/api/pulse/anomalies.get.mjs (2.58 kB) (994 B gzip)
+  ├─ .output/server/chunks/routes/api/pulse/anomalies.get.mjs.map (1.96 kB) (697 B gzip)
+  ├─ .output/server/chunks/routes/api/pulse/outages.get.mjs (2.59 kB) (1 kB gzip)
+  ├─ .output/server/chunks/routes/api/pulse/outages.get.mjs.map (2.02 kB) (709 B gzip)
+  ├─ .output/server/chunks/routes/api/pulse/traffic.get.mjs (11.6 kB) (3.29 kB gzip)
+  ├─ .output/server/chunks/routes/api/pulse/traffic.get.mjs.map (12.1 kB) (2.6 kB gzip)
+  ├─ .output/server/chunks/routes/api/rank-ip-country.get.mjs (2.84 kB) (1.25 kB gzip)
+  ├─ .output/server/chunks/routes/api/rank-ip-country.get.mjs.map (1.97 kB) (691 B gzip)
+  ├─ .output/server/chunks/routes/api/rank.get.mjs (28 kB) (7.15 kB gzip)
+  ├─ .output/server/chunks/routes/api/rank.get.mjs.map (28.9 kB) (5.54 kB gzip)
+  ├─ .output/server/chunks/routes/api/rdomains/_ip_.mjs (2.35 kB) (1.06 kB gzip)
+  ├─ .output/server/chunks/routes/api/rdomains/_ip_.mjs.map (2.02 kB) (463 B gzip)
+  ├─ .output/server/chunks/routes/api/recaptcha/score.post.mjs (5.18 kB) (2.12 kB gzip)
+  ├─ .output/server/chunks/routes/api/recaptcha/score.post.mjs.map (4.79 kB) (1.18 kB gzip)
+  ├─ .output/server/chunks/routes/api/search/parse.get.mjs (1.52 kB) (694 B gzip)
+  ├─ .output/server/chunks/routes/api/search/parse.get.mjs.map (1.15 kB) (311 B gzip)
+  ├─ .output/server/chunks/routes/api/services/status.get.mjs (43.3 kB) (11.2 kB gzip)
+  ├─ .output/server/chunks/routes/api/services/status.get.mjs.map (31.3 kB) (5.26 kB gzip)
+  ├─ .output/server/chunks/routes/api/site-config.get.mjs (3.44 kB) (1.23 kB gzip)
+  ├─ .output/server/chunks/routes/api/site-config.get.mjs.map (3.62 kB) (946 B gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/download.get.mjs (2.07 kB) (951 B gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/download.get.mjs.map (2.05 kB) (701 B gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/isp-latency.post.mjs (6.45 kB) (2.2 kB gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/isp-latency.post.mjs.map (6.36 kB) (1.6 kB gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/node.get.mjs (1.29 kB) (603 B gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/node.get.mjs.map (1.02 kB) (415 B gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/upload.post.mjs (1.8 kB) (749 B gzip)
+  ├─ .output/server/chunks/routes/api/speedtest/upload.post.mjs.map (1.72 kB) (609 B gzip)
+  ├─ .output/server/chunks/routes/api/status.get.mjs (7.27 kB) (2.3 kB gzip)
+  ├─ .output/server/chunks/routes/api/status.get.mjs.map (6.15 kB) (1.23 kB gzip)
+  ├─ .output/server/chunks/routes/api/trace.mjs (1.21 kB) (548 B gzip)
+  ├─ .output/server/chunks/routes/api/trace.mjs.map (501 B) (266 B gzip)
+  ├─ .output/server/chunks/routes/api/track.post.mjs (992 B) (443 B gzip)
+  ├─ .output/server/chunks/routes/api/track.post.mjs.map (612 B) (225 B gzip)
+  ├─ .output/server/chunks/routes/api/turnstile/verify.post.mjs (4.03 kB) (1.62 kB gzip)
+  ├─ .output/server/chunks/routes/api/turnstile/verify.post.mjs.map (3.42 kB) (923 B gzip)
+  ├─ .output/server/chunks/routes/api/whois.mjs (1.36 kB) (615 B gzip)
+  ├─ .output/server/chunks/routes/api/whois.mjs.map (679 B) (318 B gzip)
+  ├─ .output/server/chunks/routes/c/_code_.get.mjs (23.9 kB) (7.19 kB gzip)
+  ├─ .output/server/chunks/routes/c/_code_.get.mjs.map (28.9 kB) (5.02 kB gzip)
+  ├─ .output/server/chunks/routes/cdn-cgi/trace.get.mjs (1.27 kB) (551 B gzip)
+  ├─ .output/server/chunks/routes/cdn-cgi/trace.get.mjs.map (859 B) (363 B gzip)
+  ├─ .output/server/chunks/routes/ipscopes/maps/zh/9/_tile_.get.mjs (1.22 kB) (585 B gzip)
+  ├─ .output/server/chunks/routes/ipscopes/maps/zh/9/_tile_.get.mjs.map (727 B) (275 B gzip)
+  ├─ .output/server/chunks/routes/renderer.mjs (16.7 kB) (5.51 kB gzip)
+  ├─ .output/server/chunks/routes/renderer.mjs.map (953 B) (274 B gzip)
+  ├─ .output/server/chunks/virtual/_virtual_spa-template.mjs (94 B) (100 B gzip)
+  ├─ .output/server/chunks/virtual/_virtual_spa-template.mjs.map (90 B) (98 B gzip)
+  ├─ .output/server/chunks/virtual/child-sources.mjs (84 B) (86 B gzip)
+  ├─ .output/server/chunks/virtual/child-sources.mjs.map (82 B) (90 B gzip)
+  ├─ .output/server/chunks/virtual/global-sources.mjs (105 kB) (3.5 kB gzip)
+  ├─ .output/server/chunks/virtual/global-sources.mjs.map (3.3 kB) (101 B gzip)
+  ├─ .output/server/index.mjs (553 B) (269 B gzip)
+  └─ .output/server/package.json (1.69 kB) (659 B gzip)
+Σ Total size: 32 MB (11.2 MB gzip)
+[nitro] ✔ You can preview this build using node .output/server/index.mjs

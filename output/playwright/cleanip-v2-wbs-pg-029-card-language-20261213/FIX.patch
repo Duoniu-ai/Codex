@@ -1,0 +1,1333 @@
+diff --git a/app/pages/card.vue b/app/pages/card.vue
+index 36a536a..5ae6201 100644
+--- a/app/pages/card.vue
++++ b/app/pages/card.vue
+@@ -10,11 +10,17 @@
+     tone="var(--color-success)"
+   />
+ 
+-  <section class="section-tools u-legacy-1e537739be" >
+-    <div class="container-tools page-card">
+-      <div class="gen">
+-        <div class="gen__options">
+-          <fieldset class="opt">
++  <section class="section-tools u-legacy-1e537739be">
++    <div class="container-tools page-card card-studio-shell">
++      <div class="gen card-studio">
++        <ResultCard
++          class="card-controls"
++          :kicker="L('CONFIGURE', 'CONFIGURE')"
++          :title="L('配置卡片', 'Configure your card')"
++          :sub="L('版式、主题、尺寸和语言都会同步到预览与嵌入代码。', 'Layout, theme, size and language stay in sync with the preview and embed code.')"
++        >
++          <div class="card-controls__body">
++          <fieldset class="opt card-config-group">
+             <legend class="opt__label">{{ L('版式', 'Layout') }}</legend>
+             <div class="opt__row">
+               <button
+@@ -25,8 +31,8 @@
+             </div>
+           </fieldset>
+ 
+-          <fieldset class="opt">
+-            <legend class="opt__label">{{ L('主题', 'Theme') }}</legend>
++          <fieldset class="opt card-config-group">
++            <legend class="opt__label">{{ L('主题配色', 'Theme palette') }}</legend>
+             <div class="opt__row">
+               <button type="button" class="pill" :aria-pressed="randomTheme" @click="pickRandomTheme">
+                 <i class="fa-solid fa-shuffle text-xs" aria-hidden="true" />{{ L('每次随机', 'Random each time') }}
+@@ -49,10 +55,13 @@
+                 </button>
+               </div>
+             </div>
++            <p class="opt__hint">
++              {{ L('44 个主题均会参与 SVG 绘制，包括其配色、渐变、纹理、边框、圆角和字体。', 'All 44 themes participate in SVG rendering, including their palette, gradients, textures, frames, radii and fonts.') }}
++            </p>
+           </fieldset>
+ 
+-          <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+-            <fieldset class="opt">
++          <div class="card-config-grid">
++            <fieldset class="opt card-config-group">
+               <legend class="opt__label">{{ L('宽度', 'Width') }}</legend>
+               <div class="opt__row">
+                 <button
+@@ -63,16 +72,27 @@
+               <p class="opt__hint">{{ L('高度按版式比例自动计算', 'Height is computed from the layout ratio') }}</p>
+             </fieldset>
+ 
+-            <fieldset class="opt">
++            <fieldset class="opt card-config-group">
+               <legend class="opt__label">{{ L('卡片语言', 'Card language') }}</legend>
+               <div class="opt__row">
+-                <button type="button" class="pill" :aria-pressed="lang === 'zh'" @click="lang = 'zh'">中文</button>
+-                <button type="button" class="pill" :aria-pressed="lang === 'en'" @click="lang = 'en'">English</button>
++                <button type="button" class="pill" lang="zh-CN" :aria-pressed="lang === 'zh'" @click="lang = 'zh'">简体中文</button>
++                <button type="button" class="pill" lang="zh-TW" :aria-pressed="lang === 'zh-TW'" @click="lang = 'zh-TW'">繁體中文</button>
++                <button type="button" class="pill" lang="en" :aria-pressed="lang === 'en'" @click="lang = 'en'">English</button>
+               </div>
+             </fieldset>
+           </div>
+ 
+-          <fieldset class="opt">
++          <div class="card-capability" role="note" aria-label="印章能力状态">
++            <div class="card-capability__head">
++              <span class="opt__label">{{ L('印章', 'Stamps') }}</span>
++              <DnStatusBadge tone="unknown" :label="L('尚未接入', 'Not connected')" />
++            </div>
++            <p class="opt__hint">
++              {{ L('当前 SVG 生成端没有印章参数或绘制实现，因此不提供无效按钮。线路印章是否必须绑定真实线路证据、自动印章采用何种规则，需由负责人确认后再接入。', 'The SVG generator has no stamp parameter or drawing implementation, so this page does not show inert controls. An owner must first decide whether line stamps require real line evidence and how automatic stamps should be selected.') }}
++            </p>
++          </div>
++
++          <fieldset class="opt card-config-group">
+             <legend class="opt__label">{{ L('显示的 IP', 'IP to display') }}</legend>
+             <div class="opt__row">
+               <button type="button" class="pill" :aria-pressed="source === 'visitor'" @click="source = 'visitor'">
+@@ -87,24 +107,33 @@
+                 v-model="ipInput" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+                 :placeholder="L('输入要展示的 IP，如 1.1.1.1', 'Enter the IP to display, e.g. 1.1.1.1')" class="fixed-ip__input"
+               >
+-              <button type="submit" class="btn btn--primary" :disabled="status === 'checking'">{{ L('检测并生成', 'Check and generate') }}</button>
++              <DnButton class="fixed-ip__submit" size="md" :disabled="status === 'checking'" @click="applyFixed">
++                {{ L('检测并生成', 'Check and generate') }}
++              </DnButton>
+             </form>
+           </fieldset>
+ 
+-          <div class="flex flex-wrap gap-2">
+-            <button type="button" class="btn" @click="shuffle">
+-              <i class="fa-solid fa-shuffle text-xs" aria-hidden="true" />{{ L('随机组合', 'Randomise') }}
+-            </button>
+-            <button type="button" class="btn" @click="refresh">
+-              <i class="fa-solid fa-rotate text-xs" aria-hidden="true" />{{ L('刷新预览', 'Refresh preview') }}
+-            </button>
++          <div class="card-actions">
++            <DnButton variant="secondary" size="md" icon="swap" @click="shuffle">
++              {{ L('随机组合', 'Randomise') }}
++            </DnButton>
++            <DnButton variant="secondary" size="md" icon="refresh" @click="refresh">
++              {{ L('刷新预览', 'Refresh preview') }}
++            </DnButton>
+           </div>
+-        </div>
+-
+-        <div class="gen__output">
++          </div>
++        </ResultCard>
++
++        <div class="gen__output card-studio__output">
++          <ResultCard
++            class="card-preview"
++            :kicker="L('LIVE PREVIEW', 'LIVE PREVIEW')"
++            :title="L('实时预览', 'Live preview')"
++            :sub="`${width} × ${height}`"
++          >
+           <div class="preview">
+             <div class="preview__head">
+-              <span class="opt__label">{{ L('实时预览', 'Live preview') }}</span>
++              <span class="preview__label">{{ L('实际 SVG 输出', 'Actual SVG output') }}</span>
+               <span class="preview__meta">
+                 <span class="style-code" :title="styleCodeHint">{{ L('样式码', 'Style code') }} <b>{{ code }}</b></span>
+                 <span class="tabular-nums">{{ width }} × {{ height }}</span>
+@@ -114,9 +143,14 @@
+               <img
+                 :key="previewSrc" :src="previewSrc" :width="width" :height="height"
+                 :alt="L('IP 信息卡片', 'IP info card')" class="preview__img"
++                @load="previewImageFailed = false"
++                @error="previewImageFailed = true"
+               >
++              <p v-if="previewImageFailed" class="preview__image-error" role="alert">
++                {{ L('SVG 预览加载失败；请检查样式码或稍后刷新。', 'The SVG preview could not load; check the style code or refresh shortly.') }}
++              </p>
+             </div>
+-            <p class="preview__note" :data-tone="noteTone">
++            <p class="preview__note" :data-tone="noteTone" aria-live="polite">
+               <template v-if="source === 'fixed'">
+                 <span v-if="status === 'checking'">{{ L(`正在检测 ${appliedIp}…`, `Checking ${appliedIp}…`) }}</span>
+                 <span v-else-if="status === 'done'">{{ L(`${appliedIp} 已检测，预览已更新。`, `${appliedIp} checked, the preview has been updated.`) }}</span>
+@@ -134,10 +168,27 @@
+               
+               <span v-if="view && !view.available"> {{ view.reason }}</span>
+             </p>
++            <p class="preview__code-note">
++              {{ L('当前样式码使用“版式-主题-宽度-语言”长格式；母版四位码尚未建立映射。', 'The current style code uses the readable layout-theme-width-language format; the legacy four-character code has no mapping yet.') }}
++            </p>
+           </div>
+-
++          <DnSection
++            v-if="view"
++            class="card-preview__facts"
++            :fields="previewFields"
++            :columns="2"
++            :locale="isEn ? 'en' : 'zh'"
++          />
++          </ResultCard>
++
++          <ResultCard
++            class="card-codes"
++            :kicker="L('EMBED', 'EMBED')"
++            :title="L('嵌入代码', 'Embed code')"
++            :sub="L('复制后即可用于签名、README 或博客。', 'Copy it into a signature, README or blog.')"
++          >
+           <div class="codes">
+-            <div class="codes__tabs" role="tablist">
++            <div class="codes__tabs" role="tablist" aria-label="嵌入代码格式">
+               <button
+                 v-for="c in CODES" :key="c.id" type="button" role="tab" class="codes__tab"
+                 :aria-selected="tab === c.id" @click="tab = c.id"
+@@ -149,17 +200,21 @@
+                 <span class="codes__count">{{ L(`${activeCode.value.length} 个字符`, `${activeCode.value.length} characters`) }}</span>
+               </p>
+               <pre class="codes__pre">{{ activeCode.value }}</pre>
+-              <button type="button" class="btn btn--primary codes__copy" @click="copy">
+-                <i :class="copied ? 'fa-solid fa-check text-xs' : 'fa-solid fa-copy text-xs'" aria-hidden="true" />{{ copied ? L('已复制', 'Copied') : L('复制', 'Copy') }}
+-              </button>
++              <DnButton class="codes__copy" size="md" :icon="copied ? 'check' : 'copy'" @click="copy">
++                {{ copied ? L('已复制', 'Copied') : L('复制', 'Copy') }}
++              </DnButton>
+             </div>
+           </div>
++          </ResultCard>
+         </div>
+       </div>
+ 
+-      <div class="gallery">
+-        <h2 class="gallery__title">{{ L('全部主题', 'All themes') }}</h2>
+-        <p class="gallery__desc">{{ L(`${variantInfo.zh}版式 · 共 ${CARD_THEMES.length} 套 · 点击即可选用`, `Layout: ${variantInfo.en} · ${CARD_THEMES.length} themes · click to apply`) }}</p>
++      <ResultCard
++        class="gallery"
++        :kicker="L('GALLERY', 'GALLERY')"
++        :title="L('全部主题', 'All themes')"
++        :sub="L(`${variantInfo.zh}版式 · 共 ${CARD_THEMES.length} 套 · 点击即可选用`, `Layout: ${variantInfo.en} · ${CARD_THEMES.length} themes · click to apply`)"
++      >
+         <div class="gallery__grid" :data-layout="variant">
+           <button
+             v-for="t in CARD_THEMES" :key="t.id" type="button" class="tile"
+@@ -169,18 +224,21 @@
+             <span class="tile__name">{{ isEn ? t.en : t.zh }}</span>
+           </button>
+         </div>
+-      </div>
+-
+-      <div class="faq">
+-        
+-        <h2 class="faq__title">{{ L('常见问题', 'Common questions') }}</h2>
++      </ResultCard>
++
++      <ResultCard
++        class="faq"
++        :kicker="L('FIELD NOTES', 'FIELD NOTES')"
++        :title="L('常见问题', 'Common questions')"
++        :sub="L('关于访客地址、评分与缓存语义的说明。', 'How visitor addresses, scoring and caching behave.')"
++      >
+         <div class="faq__list">
+           <details v-for="(item, i) in FAQ" :key="item.q" class="faq__item" :open="i === 0">
+             <summary><span>{{ item.q }}</span><DnIcon class="faq__mark" name="chevron-down" :size="16" /></summary>
+             <p>{{ item.a }}</p>
+           </details>
+         </div>
+-      </div>
++      </ResultCard>
+     </div>
+   </section>
+ </template>
+@@ -191,9 +249,10 @@ import { usePageSeo } from '~/composables/useSeo'
+ import { siteUrl } from '~~/shared/constants/site'
+ import { localizeEnPath } from '~~/shared/constants/locale-routes'
+ import { useLocale } from '~/composables/useLocale'
++import type { DnField } from '~/utils/duoniu-detail-view'
+ import {
+   CARD_THEMES, CARD_THEME_GROUPS, CARD_VARIANTS, cardHeight, cardVariant,
+-  type CardLang, type CardVariant, type CardView,
++  resolveCardLanguage, type CardLang, type CardVariant, type CardView,
+ } from '~~/shared/constants/card'
+ 
+ const seo = usePageSeo('card')
+@@ -240,7 +299,7 @@ const theme = ref<string>(CARD_THEMES.some((t) => t.id === initialTheme) ? initi
+ const randomTheme = ref(initialTheme === 'random')
+ const initialWidth = Number(q('w'))
+ const width = ref<number>(CARD_VARIANTS[0]!.widths.includes(initialWidth) ? initialWidth : 480)
+-const lang = ref<CardLang>(q('lang') === 'en' ? 'en' : 'zh')
++const lang = ref<CardLang>(resolveCardLanguage(q('lang'), isEn.value ? 'en' : 'zh'))
+ 
+ const initialIp = q('ip').trim()
+ const source = ref<'visitor' | 'fixed'>(initialIp ? 'fixed' : 'visitor')
+@@ -248,6 +307,7 @@ const source = ref<'visitor' | 'fixed'>(initialIp ? 'fixed' : 'visitor')
+ const ipInput = ref(initialIp)
+ const appliedIp = ref(isIpLike(initialIp) ? initialIp : '')
+ const status = ref<'idle' | 'checking' | 'done' | 'failed' | 'invalid'>('idle')
++const previewImageFailed = ref(false)
+ 
+ const tab = ref<'markdown' | 'html' | 'bbcode' | 'url'>('markdown')
+ const copied = ref(false)
+@@ -271,7 +331,7 @@ const tileSrc = (id: string) => `/c/${variant.value}-${id}-360-${lang.value}.svg
+ 
+ const CODES = computed(() => [
+   { id: 'markdown' as const, label: 'Markdown', hint: L('可用于论坛、静态博客和笔记工具中的 Markdown 编辑器', 'Works in Markdown editors used by forums, static sites and note tools'), value: `[![](${embedUrl.value})](${siteLink.value})` },
+-  { id: 'html' as const, label: 'HTML', hint: L('个人博客、独立站、WordPress 等', 'Personal blogs, standalone sites, WordPress and similar'), value: `<a href="${siteLink.value}"><img src="${embedUrl.value}"></a>` },
++  { id: 'html' as const, label: 'HTML', hint: L('个人博客、独立站、WordPress 等', 'Personal blogs, standalone sites, WordPress and similar'), value: `<a href="${siteLink.value}"><img src="${embedUrl.value}" width="${width.value}" height="${height.value}" alt="IP information card"></a>` },
+   { id: 'bbcode' as const, label: 'BBCode', hint: L('Discuz、phpBB 等论坛签名档', 'Forum signatures on Discuz, phpBB and similar'), value: `[url=${siteLink.value}][img]${embedUrl.value}[/img][/url]` },
+   { id: 'url' as const, label: L('图片地址', 'Image URL'), hint: L('平台允许插入外链图片即可使用', 'Works anywhere external images are allowed'), value: embedUrl.value },
+ ])
+@@ -279,21 +339,22 @@ const activeCode = computed(() => CODES.value.find((c) => c.id === tab.value) ??
+ 
+ 
+ const styleCodeHint = computed(() => L(
+-  '版式、主题、宽度和语言拼成的编码，嵌入代码里的图片地址就是它',
+-  'A code composed of layout, theme, width and language; it is the image path inside the embed code',
++  '当前可读样式码，格式为“版式-主题-宽度-语言”；母版四位码尚未建立映射',
++  'Readable style code in layout-theme-width-language format; the legacy four-character code has no mapping yet',
+ ))
+ 
+ const view = ref<CardView | null>(null)
+ const viewErr = ref('')
++const viewRequestId = ref(0)
+ 
+-
+-async function loadView() {
++async function loadView(requestId: number) {
+   const p = new URLSearchParams({ variant: variant.value, theme: theme.value, width: String(width.value), lang: lang.value })
+   p.set('uiLang', isEn.value ? 'en' : 'zh')
+   if (fixedIp.value) p.set('ip', fixedIp.value)
+   try {
+     const res = await fetch(`/api/card/view?${p.toString()}`, { cache: 'no-store' })
+     const body = await res.json()
++    if (requestId !== viewRequestId.value) return
+     if (body?.ok && body.data) {
+       view.value = body.data as CardView
+       viewErr.value = ''
+@@ -302,14 +363,17 @@ async function loadView() {
+       viewErr.value = body?.error || L('预览信息读取失败，图片本身不受影响', 'Could not read the preview information; the image itself is unaffected')
+     }
+   } catch {
++    if (requestId !== viewRequestId.value) return
+     view.value = null
+     viewErr.value = L('预览信息读取失败，图片本身不受影响', 'Could not read the preview information; the image itself is unaffected')
+   }
+ }
+ 
+ async function check() {
++  const requestId = ++viewRequestId.value
+   status.value = 'checking'
+-  await loadView()
++  await loadView(requestId)
++  if (requestId !== viewRequestId.value) return
+   status.value = viewErr.value ? 'failed' : 'done'
+   nonce.value++
+ }
+@@ -342,12 +406,20 @@ function pickRandomTheme() {
+ 
+ 
+ function shuffle() {
++  const nextVariant = CARD_VARIANTS[Math.floor(Math.random() * CARD_VARIANTS.length)]!
++  variant.value = nextVariant.id
++  const nextWidths = nextVariant.widths.filter((candidate) => candidate <= 720)
++  width.value = nextWidths[Math.floor(Math.random() * nextWidths.length)] ?? nextVariant.defaultWidth
++  const nextLangs: CardLang[] = ['zh', 'zh-TW', 'en']
++  lang.value = nextLangs[Math.floor(Math.random() * nextLangs.length)]!
+   pickRandomTheme()
++  void check()
+ }
+ 
+ function refresh() {
+   if (randomTheme.value) theme.value = randomThemeId()
+   nonce.value++
++  void check()
+ }
+ 
+ async function copy() {
+@@ -373,16 +445,47 @@ const noteTone = computed(() => (
+     : 'muted'
+ ))
+ 
++const previewFields = computed<DnField[]>(() => {
++  const current = view.value
++  const asn = current?.asn != null
++    ? `AS${current.asn}${current.asnName ? ` · ${current.asnName}` : ''}`
++    : null
++  const purity = current?.purityValue != null
++    ? [
++        `${current.purityValue} / 100`,
++        current.purityGrade,
++        current.purityCategory,
++      ].filter(Boolean).join(' · ')
++    : current?.purityCategory || null
++  return [
++    { k: 'IP', v: current?.ip ?? null, mono: true },
++    { k: L('归属地', 'Location'), v: current?.location ?? null },
++    { k: L('组织', 'Organization'), v: current?.organization ?? null },
++    { k: 'ASN', v: asn, mono: true },
++    { k: L('纯净度', 'Purity'), v: purity, tone: !current?.available ? 'unknown' : current.purityTone === 'bad' ? 'danger' : current.purityTone === 'warn' ? 'caution' : 'safe' },
++    { k: L('风险标记', 'Risk flags'), v: current?.available ? String(current.riskFlags) : null, mono: true },
++    { k: L('生成时间', 'Generated at'), v: current?.checkedAt ? current.checkedAt.replace('T', ' ').replace('Z', ' UTC') : null, mono: true },
++    {
++      k: L('数据状态', 'Data status'),
++      v: current ? (current.available ? L('可用', 'Available') : current.reason || L('情报不可用', 'Intelligence unavailable')) : null,
++      tone: current?.available === false ? 'unknown' : 'safe',
++    },
++  ]
++})
++
+ watch([variant, theme, randomTheme, width, lang, fixedIp], () => {
+   const query: Record<string, string> = {
+     layout: variant.value,
+     theme: randomTheme.value ? 'random' : theme.value,
+     w: String(width.value),
+   }
+-  if (lang.value === 'en') query.lang = 'en'
++  if (lang.value !== (isEn.value ? 'en' : 'zh')) query.lang = lang.value
+   if (fixedIp.value) query.ip = fixedIp.value
+   void router.replace({ query })
+ })
++watch(source, (next) => {
++  if (next === 'visitor') void check()
++})
+ 
+ onMounted(() => { void check() })
+ 
+@@ -489,6 +592,220 @@ const FAQ = computed(() => [
+ }
+ </style>
+ 
++<style scoped>
++.section-tools .page-card.card-studio-shell {
++  padding: 0;
++  border: 0;
++  background: transparent;
++  box-shadow: none;
++}
++
++.section-tools .card-studio {
++  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
++  gap: var(--du-space-5);
++  align-items: start;
++}
++
++.card-controls__body {
++  display: flex;
++  flex-direction: column;
++  gap: var(--du-space-5);
++}
++
++.card-config-group {
++  padding: 0 0 var(--du-space-4);
++  border-bottom: 1px solid var(--du-border-muted);
++}
++
++.card-config-group:last-of-type {
++  padding-bottom: 0;
++  border-bottom: 0;
++}
++
++.card-config-grid {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  gap: var(--du-space-5);
++}
++
++.card-capability {
++  padding: var(--du-space-4);
++  border: 1px dashed var(--du-border-strong);
++  border-radius: var(--du-radius-inner);
++  background: var(--du-surface-inset);
++}
++
++.card-capability__head {
++  display: flex;
++  align-items: center;
++  justify-content: space-between;
++  gap: var(--du-space-3);
++}
++
++.card-capability .opt__label {
++  margin: 0;
++}
++
++.card-capability .opt__hint {
++  margin-top: var(--du-space-2);
++  line-height: var(--du-lh-long-form);
++}
++
++.section-tools .card-studio__output {
++  position: sticky;
++  top: 88px;
++  gap: var(--du-space-5);
++}
++
++.card-preview {
++  border-top: 3px solid var(--du-brand);
++}
++
++.section-tools .card-preview .preview {
++  border: 0;
++  border-radius: 0;
++}
++
++.section-tools .card-preview .preview__head {
++  padding: 0 0 var(--du-space-3);
++  border-bottom: 1px solid var(--du-border-muted);
++}
++
++.preview__label {
++  color: var(--du-text-primary);
++  font-size: var(--du-fs-body-sm);
++  font-weight: var(--du-fw-semibold);
++  line-height: var(--du-lh-body);
++}
++
++.section-tools .card-preview .preview__stage {
++  min-height: 240px;
++  margin: var(--du-space-4) 0 0;
++  padding: var(--du-space-6) var(--du-space-4);
++  border: 1px solid var(--du-border-muted);
++  border-radius: var(--du-radius-inner);
++  background-color: var(--du-surface-inset);
++}
++
++.section-tools .card-preview .preview__note {
++  padding: var(--du-space-3) 0 0;
++  color: var(--du-text-secondary);
++  line-height: var(--du-lh-long-form);
++}
++
++.section-tools .card-preview .preview__code-note {
++  margin-top: var(--du-space-2);
++  color: var(--du-text-muted);
++  font-size: var(--du-fs-micro);
++  line-height: var(--du-lh-body);
++}
++
++.preview__image-error {
++  margin: var(--du-space-3) 0 0;
++  color: var(--du-danger);
++  font-size: var(--du-fs-body-sm);
++  line-height: var(--du-lh-body);
++  text-align: center;
++}
++
++.section-tools .card-preview__facts {
++  margin-top: var(--du-space-5);
++  padding-top: var(--du-space-3);
++  border-top: 1px solid var(--du-border-muted);
++}
++
++.card-actions {
++  display: flex;
++  flex-wrap: wrap;
++  gap: var(--du-space-2);
++}
++
++.section-tools .card-codes .codes {
++  border: 0;
++  border-radius: 0;
++}
++
++.section-tools .card-codes .codes__tabs {
++  border-bottom-color: var(--du-border-muted);
++}
++
++.section-tools .card-codes .codes__body {
++  padding: var(--du-space-4) 0 0;
++}
++
++.section-tools .card-codes .codes__pre {
++  border: 1px solid var(--du-border-muted);
++}
++
++.section-tools .card-codes .codes__pre,
++.section-tools .card-preview .style-code b {
++  overflow-wrap: anywhere;
++  word-break: break-word;
++}
++
++.section-tools .gallery,
++.section-tools .faq {
++  margin-top: var(--du-space-5);
++}
++
++.section-tools .gallery .gallery__grid {
++  margin-top: 0;
++}
++
++.section-tools .faq .faq__list {
++  margin-top: 0;
++}
++
++@media (max-width: 1023px) {
++  .section-tools .card-studio {
++    grid-template-columns: minmax(0, 1fr);
++  }
++
++  .section-tools .card-studio__output {
++    position: static;
++  }
++}
++
++@media (max-width: 640px) {
++  .card-config-grid {
++    grid-template-columns: minmax(0, 1fr);
++    gap: var(--du-space-4);
++  }
++
++  .section-tools .card-preview .preview__stage {
++    min-height: 180px;
++    padding: var(--du-space-4) var(--du-space-3);
++  }
++
++  .section-tools .card-preview .preview__head {
++    align-items: flex-start;
++    flex-direction: column;
++  }
++
++  .section-tools .fixed-ip {
++    flex-direction: column;
++  }
++
++  .section-tools .fixed-ip__input {
++    width: 100%;
++    font-size: 16px;
++  }
++
++  .section-tools .card-controls .pill {
++    min-height: 40px;
++  }
++
++  .card-actions :deep(.dn-button) {
++    flex: 1 1 150px;
++  }
++
++  .section-tools .gallery .gallery__grid,
++  .section-tools .gallery .gallery__grid[data-layout="bar"] {
++    grid-template-columns: repeat(2, minmax(0, 1fr));
++  }
++}
++</style>
++
+ <style scoped>
+ 
+ 
+diff --git a/shared/constants/card.ts b/shared/constants/card.ts
+index 4361ce9..4c90563 100644
+--- a/shared/constants/card.ts
++++ b/shared/constants/card.ts
+@@ -9,9 +9,20 @@ export { CARD_THEME_GROUPS, CARD_LAYOUT_SOURCES, CARD_STAMP_SOURCES }
+ export type { CardStampSource, CardThemeSource }
+ 
+ export type CardVariant = 'report' | 'card' | 'banner' | 'badge'
+-export type CardLang = 'zh' | 'en'
++export type CardLang = 'zh' | 'zh-TW' | 'en'
+ export type PurityTone = 'good' | 'warn' | 'bad'
+ 
++export function resolveCardLanguage(
++  requested: string | null | undefined,
++  routeLocale: 'zh' | 'en',
++): CardLang {
++  const normalized = String(requested ?? '').trim().toLowerCase()
++  if (normalized === 'en') return 'en'
++  if (normalized === 'zh-tw') return 'zh-TW'
++  if (normalized === 'zh') return 'zh'
++  return routeLocale === 'en' ? 'en' : 'zh'
++}
++
+ export interface CardTheme {
+   id: string
+   zh: string
+@@ -147,7 +158,7 @@ export const CARD_VARIANTS: {
+   zhDesc: string
+   enDesc: string
+ }[] = [
+-  { id: 'report', zh: '综合报告', en: 'Report', baseH: 440, widths: [240, 360, 480, 560, 720], defaultWidth: 560, zhDesc: 'IP、纯净度评分与进度条、归属地 / 运营商 / ASN / 风险标记，以及数据获取时间。', enDesc: 'IP, purity score with progress bar, location / ISP / ASN / risk flags, and the data timestamp.' },
++  { id: 'report', zh: '综合报告', en: 'Report', baseH: 442.666, widths: [240, 360, 480, 560, 720], defaultWidth: 560, zhDesc: 'IP、纯净度评分与进度条、归属地 / 运营商 / ASN / 风险标记，以及数据获取时间。', enDesc: 'IP, purity score with progress bar, location / ISP / ASN / risk flags, and the data timestamp.' },
+   { id: 'card', zh: '信息卡', en: 'Card', baseH: 208, widths: [240, 360, 480, 560, 720], defaultWidth: 480, zhDesc: '左右分栏：左侧 IP 与一行归属摘要，右侧大号评分。', enDesc: 'Two columns: the IP and a one-line location summary on the left, a large score on the right.' },
+   { id: 'banner', zh: '签名条', en: 'Banner', baseH: 92, widths: [240, 360, 480, 560, 720], defaultWidth: 540, zhDesc: '一行搞定：品牌、IP、归属摘要与评分徽记，适合论坛签名的高度限制。', enDesc: 'One line: brand, IP, location summary and score badge — sized for forum signature height limits.' },
+   { id: 'badge', zh: '徽章', en: 'Badge', baseH: 44, widths: [240, 360, 480, 560, 720], defaultWidth: 300, zhDesc: '三段式扁徽章，高度最小，可并排放在 README 徽章行里。', enDesc: 'A three-segment flat badge, the shortest layout, fits side by side on a README badge row.' },
+diff --git a/tests/wbs-pg-029-card-upgrade.test.ts b/tests/wbs-pg-029-card-upgrade.test.ts
+new file mode 100644
+index 0000000..7df27c6
+--- /dev/null
++++ b/tests/wbs-pg-029-card-upgrade.test.ts
+@@ -0,0 +1,125 @@
++import { describe, expect, it } from "vitest"
++import { renderCard } from "../server/utils/card-svg"
++import { parseCardCode } from "../server/utils/card-intel"
++import {
++  CARD_THEMES,
++  resolveCardLanguage,
++  type CardView,
++} from "../shared/constants/card"
++
++const VIEW: CardView = {
++  ip: "8.8.8.8",
++  family: "IPv4",
++  available: true,
++  reason: "",
++  organization: "Google LLC",
++  asn: 15169,
++  asnName: "GOOGLE",
++  location: "United States · California · Mountain View",
++  purityValue: 92,
++  purityCategory: "Clean native IP",
++  purityGrade: "S",
++  purityTone: "good",
++  riskFlags: 0,
++  checkedAt: "2026-12-06T07:00:00.000Z",
++  note: "Fixed IP (specified in the URL)",
++}
++
++describe("WBS-PG-029 card generator contract", () => {
++  it("uses the English route default without losing explicit card-language choices", () => {
++    expect(resolveCardLanguage("", "zh")).toBe("zh")
++    expect(resolveCardLanguage("", "en")).toBe("en")
++    expect(resolveCardLanguage("zh", "en")).toBe("zh")
++    expect(resolveCardLanguage("zh-tw", "zh")).toBe("zh-TW")
++    expect(resolveCardLanguage("en", "zh")).toBe("en")
++  })
++
++  it("parses the V2 Traditional Chinese card language without splitting it as the width/theme", () => {
++    expect(parseCardCode("report-clean-480-zh-TW.svg")).toEqual({
++      variant: "report",
++      theme: "clean",
++      width: 480,
++      lang: "zh-TW",
++    })
++    expect(parseCardCode("report-clean-480-zh-tw.svg")).toEqual({
++      variant: "report",
++      theme: "clean",
++      width: 480,
++      lang: "zh-TW",
++    })
++  })
++
++  it("renders declared gradient and texture properties instead of silently using only the first flat color", () => {
++    const svg = renderCard(VIEW, "report", "mist", 480, "zh")
++
++    expect(svg).toContain('<linearGradient id="card-bg"')
++    expect(svg).toContain('<stop offset="0" stop-color="#f3f4f6"/>')
++    expect(svg).toContain('<stop offset="1" stop-color="#e5e7eb"/>')
++    expect(svg).toContain('fill="url(#card-bg)"')
++    expect(svg).toContain('<pattern id="card-pattern"')
++    expect(svg).toContain('fill="url(#card-pattern)"')
++  })
++
++  it("applies the theme font, radius and glow properties to the generated SVG", () => {
++    const svg = renderCard(VIEW, "card", "terminal", 480, "zh")
++
++    expect(svg).toContain('<filter id="card-glow"')
++    expect(svg).toContain("filter=\"url(#card-glow)\"")
++    expect(svg).toContain(".card-mono{font-family:")
++    expect(svg).toContain('class="card-mono"')
++    expect(svg).toContain('rx="10"')
++  })
++
++  it("uses Traditional Chinese labels in the SVG", () => {
++    const svg = renderCard(VIEW, "report", "clean", 480, "zh-TW")
++
++    expect(svg).toContain('width="480" height="443"')
++    expect(svg).toContain("IP 資訊報告")
++    expect(svg).toContain("純淨度評分")
++    expect(svg).toContain("歸屬地")
++    expect(svg).toContain("風險標記")
++  })
++
++  it("uses English labels in the SVG", () => {
++    const svg = renderCard(VIEW, "report", "clean", 480, "en")
++
++    expect(svg).toContain("IP Report · IPSCOPES.COM")
++    expect(svg).toContain("PURITY SCORE")
++    expect(svg).toContain("LOCATION")
++    expect(svg).toContain("RISK FLAGS")
++    expect(svg).not.toContain("IP 信息报告")
++  })
++
++  it("keeps every declared theme property connected to the real SVG renderer", () => {
++    expect(CARD_THEMES).toHaveLength(44)
++
++    for (const theme of CARD_THEMES) {
++      const svg = renderCard(VIEW, "report", theme.id, 480, "zh")
++      expect(svg, theme.id).toContain("class=\"card-text\"")
++
++      if (theme.bgStops.length > 1) {
++        expect(svg, `${theme.id} gradient`).toContain('<linearGradient id="card-bg"')
++      }
++      if (theme.pattern !== "none") {
++        expect(svg, `${theme.id} pattern`).toContain('<pattern id="card-pattern"')
++      }
++      if (theme.frame) {
++        expect(svg, `${theme.id} frame`).toContain(`stroke-width="${theme.frame === "thick" ? 2 : theme.frame === "double" ? 1.5 : 1}"`)
++      }
++      if (theme.radius !== undefined) {
++        expect(svg, `${theme.id} radius`).toContain(`rx="${theme.radius}"`)
++      }
++      if (theme.font) {
++        const family = theme.font === "mono"
++          ? "ui-monospace"
++          : theme.font === "serif"
++            ? "Georgia"
++            : "-apple-system"
++        expect(svg, `${theme.id} font`).toContain(family)
++      }
++      if (theme.glow) {
++        expect(svg, `${theme.id} glow`).toContain('<filter id="card-glow"')
++      }
++    }
++  })
++})
+diff --git a/scripts/ui/verify-wbs-pg-029-card.mjs b/scripts/ui/verify-wbs-pg-029-card.mjs
+new file mode 100644
+index 0000000..3f37dc3
+--- /dev/null
++++ b/scripts/ui/verify-wbs-pg-029-card.mjs
+@@ -0,0 +1,552 @@
++#!/usr/bin/env node
++
++import { createHash } from 'node:crypto'
++import { createRequire } from 'node:module'
++import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
++import path from 'node:path'
++import process from 'node:process'
++
++const DEFAULT_CANDIDATE = 'http://127.0.0.1:3278'
++const DEFAULT_OUTPUT = path.join(
++  process.cwd(),
++  'output/playwright/cleanip-v2-wbs-pg-029-card-20261206',
++)
++const VIEWPORTS = [
++  { width: 1440, height: 1000 },
++  { width: 1280, height: 900 },
++  { width: 1024, height: 900 },
++  { width: 768, height: 900 },
++  { width: 390, height: 844 },
++  { width: 320, height: 844 },
++]
++const SVG_LANGUAGE_MARKERS = {
++  zh: {
++    expected: ['IP 信息报告 · IPSCOPES.COM'],
++    unexpected: ['IP Report · IPSCOPES.COM', 'IP 資訊報告 · IPSCOPES.COM', 'PURITY SCORE'],
++  },
++  'zh-TW': {
++    expected: ['IP 資訊報告 · IPSCOPES.COM'],
++    unexpected: ['IP 信息报告 · IPSCOPES.COM', 'IP Report · IPSCOPES.COM', 'PURITY SCORE'],
++  },
++  en: {
++    expected: ['IP Report · IPSCOPES.COM'],
++    unexpected: ['IP 信息报告 · IPSCOPES.COM', 'IP 資訊報告 · IPSCOPES.COM', '纯净度评分'],
++  },
++}
++
++function parseArgs(argv) {
++  const options = {
++    candidate: DEFAULT_CANDIDATE,
++    output: DEFAULT_OUTPUT,
++  }
++  for (let index = 0; index < argv.length; index += 1) {
++    const argument = argv[index]
++    if (argument === '--candidate') options.candidate = argv[++index] || ''
++    else if (argument === '--output') options.output = path.resolve(argv[++index] || '')
++    else if (argument === '--help' || argument === '-h') {
++      console.log(
++        'Usage: node scripts/ui/verify-wbs-pg-029-card.mjs '
++        + '[--candidate URL] [--output PATH]',
++      )
++      process.exit(0)
++    } else {
++      throw new Error(`Unknown argument: ${argument}`)
++    }
++  }
++  if (!options.candidate || !options.output) {
++    throw new Error('--candidate and --output must not be empty')
++  }
++  options.candidate = options.candidate.replace(/\/+$/, '')
++  return options
++}
++
++async function loadPlaywright() {
++  for (const root of [
++    '/home/ubuntu/tiannet-web/package.json',
++    path.join(process.cwd(), 'package.json'),
++  ]) {
++    try {
++      await readFile(root)
++      return createRequire(root)('playwright')
++    } catch {
++      // Try the next known installation root.
++    }
++  }
++  throw new Error('Playwright is unavailable')
++}
++
++function diagnosticsFor(page) {
++  const state = {
++    consoleErrors: [],
++    pageErrors: [],
++    requestFailures: [],
++    httpErrors: [],
++    svgRequests: 0,
++  }
++  page.on('console', (message) => {
++    if (message.type() === 'error') state.consoleErrors.push(message.text())
++  })
++  page.on('pageerror', (error) => {
++    state.pageErrors.push(String(error?.stack || error))
++  })
++  page.on('requestfailed', (request) => {
++    state.requestFailures.push({
++      url: request.url(),
++      reason: request.failure()?.errorText || 'unknown',
++    })
++  })
++  page.on('request', (request) => {
++    const pathname = new URL(request.url()).pathname
++    if (pathname.startsWith('/c/') && pathname.endsWith('.svg')) state.svgRequests += 1
++  })
++  page.on('response', (response) => {
++    if (response.status() >= 400) {
++      state.httpErrors.push({
++        url: response.url(),
++        status: response.status(),
++        resourceType: response.request().resourceType(),
++      })
++    }
++  })
++  return state
++}
++
++function resetDiagnostics(state) {
++  state.consoleErrors.length = 0
++  state.pageErrors.length = 0
++  state.requestFailures.length = 0
++  state.httpErrors.length = 0
++}
++
++function hashText(value) {
++  return createHash('sha256').update(value).digest('hex')
++}
++
++function previewLanguage(pathname) {
++  return /-(zh-TW|zh|en)\.svg$/.exec(pathname)?.[1] || ''
++}
++
++function inspectSvgLanguage(text, lang) {
++  const markers = SVG_LANGUAGE_MARKERS[lang]
++  if (!markers) throw new Error(`Unsupported SVG language: ${lang}`)
++  const expectedLabelsPresent = markers.expected.every((label) => text.includes(label))
++  const unexpectedLabelsAbsent = markers.unexpected.every((label) => !text.includes(label))
++  return {
++    lang,
++    expectedLabels: markers.expected,
++    unexpectedLabels: markers.unexpected,
++    expectedLabelsPresent,
++    unexpectedLabelsAbsent,
++    matches: expectedLabelsPresent && unexpectedLabelsAbsent,
++  }
++}
++
++async function readPreviewSvg(page) {
++  return page.locator('.preview__img').evaluate(async (image) => {
++    const src = image.getAttribute('src') || ''
++    const url = new URL(src, location.origin)
++    const response = await fetch(src, { cache: 'no-store' })
++    return {
++      src,
++      pathname: url.pathname,
++      search: Object.fromEntries(url.searchParams),
++      status: response.status,
++      cacheControl: response.headers.get('cache-control') || '',
++      robots: response.headers.get('x-robots-tag') || '',
++      text: await response.text(),
++    }
++  })
++}
++
++async function inspectMatrixPage(page, viewport, locale, status, diagnostics) {
++  await page.waitForSelector('.card-studio', { state: 'visible', timeout: 60000 })
++  await page.waitForSelector('.card-preview__facts', { state: 'visible', timeout: 60000 })
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0
++  }, null, { timeout: 60000 })
++
++  const metrics = await page.evaluate(({ width, locale }) => {
++    const visible = (element) => {
++      if (!element) return false
++      const rect = element.getBoundingClientRect()
++      const style = getComputedStyle(element)
++      return rect.width > 0
++        && rect.height > 0
++        && style.display !== 'none'
++        && style.visibility !== 'hidden'
++    }
++    const inputs = [...document.querySelectorAll('input:not([type="hidden"]),select,textarea')]
++      .filter(visible)
++    const stamp = document.querySelector('[aria-label="印章能力状态"]')
++    const stampButtons = stamp
++      ? [...stamp.querySelectorAll('button:not([disabled])')].filter(visible)
++      : []
++    const code = document.querySelector('.style-code b')?.textContent?.trim() || ''
++    const preview = document.querySelector('.preview__img')
++    const expectedToken = locale === 'en' ? 'Configure your card' : '配置卡片'
++    const expectedStamp = locale === 'en' ? 'Not connected' : '尚未接入'
++    return {
++      pathname: location.pathname,
++      documentLang: document.documentElement.lang,
++      h1Count: document.querySelectorAll('h1').length,
++      bodyOverflow: document.body.scrollWidth - document.documentElement.clientWidth,
++      htmlOverflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
++      hasLocaleToken: document.body.innerText.includes(expectedToken),
++      inputFontSizes: width <= 640
++        ? inputs.map((node) => Number.parseFloat(getComputedStyle(node).fontSize))
++        : [],
++      stampVisible: Boolean(stamp && visible(stamp)),
++      stampText: stamp?.textContent?.replace(/\s+/g, ' ').trim() || '',
++      stampHasExpectedStatus: stamp?.textContent?.includes(expectedStamp) || false,
++      enabledStampButtons: stampButtons.length,
++      code,
++      codeIsReadableLongFormat: /^(report|card|banner|badge)-(clean|minimal|mist|graphite|ink|notebook|terminal|amber|matrix|github|dracula|nord|monokai|solar-light|solar-dark|blueprint|circuit|ocean|deepsea|glacier|forest|matcha|desert|sakura|sunset|aurora|starry|rain|snow|firefly|kraft|newspaper|passport|pixel|gameboy|cassette|synthwave|cyberpunk|neon|holo|candy|lava|royal|tangerine)-(240|360|480|560|720)-(zh|zh-TW|en)$/.test(code),
++      previewWidth: preview?.getAttribute('width') || '',
++      previewHeight: preview?.getAttribute('height') || '',
++      previewSrc: preview?.getAttribute('src') || '',
++    }
++  }, { width: viewport.width, locale })
++  const svg = await readPreviewSvg(page)
++  const expectedLang = locale === 'en' ? 'en' : 'zh'
++  const expectedCode = `report-clean-480-${expectedLang}`
++  const actualPreviewLang = previewLanguage(svg.pathname)
++  const svgLanguage = inspectSvgLanguage(svg.text, expectedLang)
++  metrics.previewSrc = svg.src
++  metrics.previewPathname = svg.pathname
++  metrics.previewLanguage = actualPreviewLang
++  metrics.expectedPreviewLanguage = expectedLang
++  metrics.previewLanguageMatches = actualPreviewLang === expectedLang
++  metrics.previewPathnameMatches = svg.pathname === `/c/${expectedCode}.svg`
++  metrics.svgStatus = svg.status
++  metrics.svgCacheControl = svg.cacheControl
++  metrics.svgRobots = svg.robots
++  metrics.svgLanguageEvidence = svgLanguage
++  metrics.svgSha256 = hashText(svg.text)
++
++  const failures = []
++  if (status !== 200) failures.push(`HTTP ${status}`)
++  if (metrics.h1Count !== 1) failures.push(`h1 count ${metrics.h1Count}`)
++  if (metrics.bodyOverflow > 0 || metrics.htmlOverflow > 0) failures.push('page-level horizontal overflow')
++  if (!metrics.hasLocaleToken) failures.push('locale token missing')
++  if (!metrics.stampVisible || !metrics.stampHasExpectedStatus) failures.push('stamp capability truth missing')
++  if (metrics.enabledStampButtons !== 0) failures.push('unsupported stamp controls are enabled')
++  if (!metrics.codeIsReadableLongFormat) failures.push('style code is not the documented long format')
++  if (metrics.previewWidth !== '480' || metrics.previewHeight !== '443') {
++    failures.push(`report preview geometry ${metrics.previewWidth || '?'}x${metrics.previewHeight || '?'}`)
++  }
++  if (metrics.code !== expectedCode) failures.push(`style code ${metrics.code || '?'} does not match ${expectedCode}`)
++  if (!metrics.previewLanguageMatches) {
++    failures.push(`preview language ${metrics.previewLanguage || '?'} does not match ${expectedLang}`)
++  }
++  if (!metrics.previewPathnameMatches) {
++    failures.push(`preview pathname ${metrics.previewPathname || '?'} does not match /c/${expectedCode}.svg`)
++  }
++  if (!metrics.documentLang.toLowerCase().startsWith(expectedLang === 'en' ? 'en' : 'zh')) {
++    failures.push(`document language ${metrics.documentLang || '?'} does not match ${expectedLang}`)
++  }
++  if (metrics.svgStatus !== 200) failures.push(`SVG HTTP ${metrics.svgStatus}`)
++  if (!metrics.svgCacheControl.includes('no-store')) failures.push('SVG cache-control is not no-store')
++  if (metrics.svgRobots !== 'noindex') failures.push('SVG robots header is not noindex')
++  if (!metrics.svgLanguageEvidence.matches) failures.push('SVG content language does not match preview language')
++  if (metrics.inputFontSizes.some((size) => size < 16)) failures.push('input font below 16px')
++  if (diagnostics.pageErrors.length) failures.push('page error')
++  if (diagnostics.httpErrors.length) failures.push('HTTP error')
++
++  return {
++    row: {
++      locale,
++      viewport,
++      status,
++      metrics,
++      diagnostics: structuredClone(diagnostics),
++      failures,
++      pass: failures.length === 0,
++    },
++    svgText: svg.text,
++  }
++}
++
++async function runMatrix(browser, candidate, output) {
++  const rows = []
++  const screenshotDir = path.join(output, 'screenshots')
++  const artifactDir = path.join(output, 'artifacts')
++  await mkdir(screenshotDir, { recursive: true })
++  await mkdir(artifactDir, { recursive: true })
++
++  for (const viewport of VIEWPORTS) {
++    for (const locale of ['zh', 'en']) {
++      const context = await browser.newContext({
++        viewport,
++        locale: locale === 'zh' ? 'zh-CN' : 'en-US',
++        colorScheme: 'light',
++        reducedMotion: 'reduce',
++      })
++      const page = await context.newPage()
++      const diagnostics = diagnosticsFor(page)
++      const route = locale === 'en' ? '/en/card' : '/card'
++      const response = await page.goto(candidate + route, {
++        waitUntil: 'domcontentloaded',
++        timeout: 60000,
++      })
++      const inspected = await inspectMatrixPage(
++        page,
++        viewport,
++        locale,
++        response?.status() ?? 0,
++        diagnostics,
++      )
++      const row = inspected.row
++      const artifactName = `matrix-${locale}-${viewport.width}.svg`
++      await writeFile(path.join(artifactDir, artifactName), inspected.svgText)
++      row.metrics.svgArtifact = `artifacts/${artifactName}`
++      rows.push(row)
++      await page.screenshot({
++        path: path.join(screenshotDir, `${locale}-${viewport.width}.png`),
++        fullPage: true,
++      })
++      await context.close()
++    }
++  }
++
++  const summary = {
++    candidate,
++    generatedAt: new Date().toISOString(),
++    viewports: VIEWPORTS,
++    routes: ['/card', '/en/card'],
++    rows: rows.length,
++    passed: rows.filter((row) => row.pass).length,
++    failed: rows.filter((row) => !row.pass).length,
++    results: rows,
++  }
++  await writeJson(path.join(output, 'MATRIX.json'), summary)
++  return summary
++}
++
++async function runFunctional(browser, candidate, output) {
++  const context = await browser.newContext({
++    viewport: { width: 390, height: 844 },
++    locale: 'zh-CN',
++    colorScheme: 'light',
++    reducedMotion: 'reduce',
++  })
++  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: candidate })
++  const page = await context.newPage()
++  const diagnostics = diagnosticsFor(page)
++  await page.goto(`${candidate}/card?layout=report&theme=clean&w=480`, {
++    waitUntil: 'domcontentloaded',
++    timeout: 60000,
++  })
++  await page.waitForSelector('.card-studio', { state: 'visible', timeout: 60000 })
++  await page.waitForSelector('.card-preview__facts', { state: 'visible', timeout: 60000 })
++
++  const controls = page.locator('.card-controls')
++  const initialPreview = await readPreviewSvg(page)
++  const initialLanguage = inspectSvgLanguage(initialPreview.text, 'zh')
++
++  await controls.getByRole('button', { name: '指定 IP', exact: true }).click()
++  const fixedInput = page.locator('input.fixed-ip__input')
++  await fixedInput.fill('10.0.0.1')
++  await controls.getByRole('button', { name: '检测并生成', exact: true }).click()
++  await page.waitForFunction(() => {
++    const facts = document.querySelector('.card-preview__facts')?.textContent || ''
++    return facts.includes('10.0.0.1')
++      && /暂无数据|情报不可用/.test(facts)
++  }, null, { timeout: 60000 })
++  const fixedInputFont = await fixedInput.evaluate(
++    (node) => Number.parseFloat(getComputedStyle(node).fontSize),
++  )
++
++  await controls.getByRole('button', { name: '雾灰', exact: true }).click()
++  await controls.getByRole('button', { name: '繁體中文', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('-mist-480-zh-TW.svg')
++  })
++  const traditionalPreview = await readPreviewSvg(page)
++  const traditionalLanguage = inspectSvgLanguage(traditionalPreview.text, 'zh-TW')
++
++  await controls.getByRole('button', { name: 'English', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('-mist-480-en.svg')
++  })
++  const englishPreview = await readPreviewSvg(page)
++  const englishLanguage = inspectSvgLanguage(englishPreview.text, 'en')
++
++  await controls.getByRole('button', { name: '简体中文', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('-mist-480-zh.svg')
++  })
++  const simplifiedPreview = await readPreviewSvg(page)
++  const simplifiedLanguage = inspectSvgLanguage(simplifiedPreview.text, 'zh')
++
++  await controls.getByRole('button', { name: '繁體中文', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('-mist-480-zh-TW.svg')
++  })
++
++  await controls.getByRole('button', { name: '信息卡', exact: true }).click()
++  await controls.getByRole('button', { name: '终端', exact: true }).click()
++  await page.waitForFunction(() => {
++    const image = document.querySelector('.preview__img')
++    return image?.getAttribute('src')?.includes('/c/card-terminal-480-zh-TW.svg')
++  })
++  const glowSvg = await page.locator('.preview__img').evaluate(async (image) => {
++    const response = await fetch(image.getAttribute('src'))
++    return { status: response.status, text: await response.text() }
++  })
++  const artifactDir = path.join(output, 'artifacts')
++  await mkdir(artifactDir, { recursive: true })
++  await writeFile(path.join(artifactDir, 'report-mist-zh-TW.svg'), traditionalPreview.text)
++  await writeFile(path.join(artifactDir, 'card-terminal-zh-TW.svg'), glowSvg.text)
++
++  await page.getByRole('tab', { name: 'HTML', exact: true }).click()
++  const htmlCode = await page.locator('.codes__pre').textContent()
++
++  const svgRequestsBeforeRefresh = diagnostics.svgRequests
++  await page.getByRole('button', { name: '刷新预览', exact: true }).click()
++  await page.waitForFunction(
++    (count) => document.querySelectorAll('.preview__img').length === 1
++      && count !== undefined,
++    svgRequestsBeforeRefresh,
++  )
++  await page.waitForTimeout(1000)
++  const svgRequestsAfterRefresh = diagnostics.svgRequests
++
++  await page.getByRole('button', { name: '随机组合', exact: true }).click()
++  await page.waitForFunction(() => {
++    const code = document.querySelector('.style-code b')?.textContent?.trim() || ''
++    return /^(report|card|banner|badge)-.+-(240|360|480|560|720)-(zh|zh-TW|en)$/.test(code)
++  })
++  const randomCode = await page.locator('.style-code b').textContent()
++
++  await page.getByRole('button', { name: '复制', exact: true }).click()
++  await page.waitForFunction(() => document.body.innerText.includes('已复制'))
++  const copied = await page.getByRole('button', { name: '已复制', exact: true }).isVisible()
++
++  await page.screenshot({
++    path: path.join(output, 'screenshots', 'functional-390.png'),
++    fullPage: true,
++  })
++
++  const checks = {
++    initialDefaultLanguage: initialPreview.pathname === '/c/report-clean-480-zh.svg'
++      && initialLanguage.matches,
++    fixedInputTouchFont: fixedInputFont >= 16,
++    traditionalRequest: traditionalPreview.pathname === '/c/report-mist-480-zh-TW.svg'
++      && traditionalPreview.status === 200
++      && traditionalPreview.cacheControl.includes('no-store')
++      && traditionalPreview.robots === 'noindex'
++      && traditionalLanguage.matches,
++    englishSwitch: englishPreview.pathname === '/c/report-mist-480-en.svg'
++      && englishPreview.status === 200
++      && englishLanguage.matches,
++    simplifiedSwitch: simplifiedPreview.pathname === '/c/report-mist-480-zh.svg'
++      && simplifiedPreview.status === 200
++      && simplifiedLanguage.matches,
++    gradientRendered: traditionalPreview.text.includes('<linearGradient id="card-bg"'),
++    textureRendered: traditionalPreview.text.includes('<pattern id="card-pattern"'),
++    traditionalLabels: traditionalPreview.text.includes('IP 資訊報告')
++      && traditionalPreview.text.includes('固定展示指定的 IP'),
++    glowRendered: glowSvg.status === 200
++      && glowSvg.text.includes('<filter id="card-glow"')
++      && glowSvg.text.includes('class="card-mono"')
++      && glowSvg.text.includes('rx="10"'),
++    htmlHasDimensions: Boolean(htmlCode?.includes('width="480"'))
++      && Boolean(htmlCode?.includes('height="208"')),
++    refreshRequestedSvg: svgRequestsAfterRefresh > svgRequestsBeforeRefresh,
++    randomLongCode: Boolean(randomCode?.trim()),
++    copied,
++    noPageErrors: diagnostics.pageErrors.length === 0,
++    noHttpErrors: diagnostics.httpErrors.length === 0,
++  }
++  const report = {
++    candidate,
++    generatedAt: new Date().toISOString(),
++    checks,
++    randomCode: randomCode?.trim() || '',
++    htmlCode: htmlCode?.trim() || '',
++    fixedInputComputedFontSizePx: fixedInputFont,
++    previewLanguageEvidence: {
++      initial: {
++        pathname: initialPreview.pathname,
++        sha256: hashText(initialPreview.text),
++        ...initialLanguage,
++      },
++      traditional: {
++        pathname: traditionalPreview.pathname,
++        sha256: hashText(traditionalPreview.text),
++        ...traditionalLanguage,
++      },
++      english: {
++        pathname: englishPreview.pathname,
++        sha256: hashText(englishPreview.text),
++        ...englishLanguage,
++      },
++      simplified: {
++        pathname: simplifiedPreview.pathname,
++        sha256: hashText(simplifiedPreview.text),
++        ...simplifiedLanguage,
++      },
++    },
++    svgRequestsBeforeRefresh,
++    svgRequestsAfterRefresh,
++    diagnostics,
++    pass: Object.values(checks).every(Boolean),
++  }
++  await writeJson(path.join(output, 'FUNCTIONAL.json'), report)
++  await context.close()
++  return report
++}
++
++async function writeJson(file, value) {
++  await writeFile(file, `${JSON.stringify(value, null, 2)}\n`)
++}
++
++async function hashFile(file) {
++  return createHash('sha256').update(await readFile(file)).digest('hex')
++}
++
++async function writeChecksums(output) {
++  const files = []
++  const walk = async (directory) => {
++    for (const entry of await readdir(directory, { withFileTypes: true })) {
++      const fullPath = path.join(directory, entry.name)
++      if (entry.isDirectory()) await walk(fullPath)
++      else if (entry.name !== 'SHA256SUMS') files.push(path.relative(output, fullPath))
++    }
++  }
++  await walk(output)
++  files.sort()
++  const lines = []
++  for (const file of files) {
++    lines.push(`${await hashFile(path.join(output, file))}  ${file}`)
++  }
++  await writeFile(path.join(output, 'SHA256SUMS'), `${lines.join('\n')}\n`)
++}
++
++async function main() {
++  const options = parseArgs(process.argv.slice(2))
++  await mkdir(options.output, { recursive: true })
++  const { chromium } = await loadPlaywright()
++  const browser = await chromium.launch({ headless: true })
++  try {
++    const matrix = await runMatrix(browser, options.candidate, options.output)
++    const functional = await runFunctional(browser, options.candidate, options.output)
++    await writeChecksums(options.output)
++    console.log(JSON.stringify({
++      output: options.output,
++      matrix: { passed: matrix.passed, failed: matrix.failed },
++      functional: functional.pass ? 'PASS' : 'FAIL',
++      checks: functional.checks,
++    }, null, 2))
++    if (matrix.failed || !functional.pass) process.exitCode = 1
++  } finally {
++    await browser.close()
++  }
++}
++
++await main()

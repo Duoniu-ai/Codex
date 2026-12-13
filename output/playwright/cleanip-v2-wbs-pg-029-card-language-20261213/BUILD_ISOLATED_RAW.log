@@ -1,0 +1,8 @@
+
+> duoniu-new-vue@0.1.0 build:isolated
+> node scripts/release/build-isolated.mjs --lane wbs-pg-029-card-language-20261213 --skip-install
+
+[isolated-build] FAIL: Error: npm run build failed with exit 1
+    at runLogged (file:///home/ubuntu/IPScopes/scripts/release/build-isolated.mjs:211:13)
+    at async build (file:///home/ubuntu/IPScopes/scripts/release/build-isolated.mjs:331:5)
+    at async main (file:///home/ubuntu/IPScopes/scripts/release/build-isolated.mjs:254:5)
