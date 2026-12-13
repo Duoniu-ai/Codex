@@ -41,6 +41,8 @@
 - `shared/constants/card.ts`
 - `tests/wbs-pg-029-card-upgrade.test.ts`
 - `scripts/ui/verify-wbs-pg-029-card.mjs`
+- `PROJECT_STATE.md`
+- `tasks/current.md`
 
 修复补丁：`FIX.patch`
 

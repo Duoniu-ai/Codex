@@ -1,4 +1,6 @@
  M app/pages/card.vue
  M shared/constants/card.ts
+ M PROJECT_STATE.md
+ M tasks/current.md
 ?? tests/wbs-pg-029-card-upgrade.test.ts
 ?? scripts/ui/verify-wbs-pg-029-card.mjs
